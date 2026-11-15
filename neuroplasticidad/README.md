@@ -4,6 +4,12 @@ Video educativo de **7:56 min** en español (1920×1080, 30 fps) hecho con **Rem
 Explica qué es la neuroplasticidad, cómo influyen los hábitos en el aprendizaje y qué cambia
 en el cerebro al adoptar rutinas saludables.
 
+## Video final
+
+▶️ [`video/neuroplasticidad.mp4`](video/neuroplasticidad.mp4) — 7:56 min, 1920×1080, 30 fps, audio estéreo
+normalizado a −16 LUFS, subtítulos en pantalla. Es una versión comprimida (≈95 MB) para el repositorio;
+`node tools/render.mjs` genera la versión de máxima calidad (≈245 MB) en `out/`.
+
 ## Contenido
 
 | # | Sección | Qué se ve |
@@ -60,6 +66,7 @@ python3 tools/music.py
 
 # Render final (sin GPU se usa SwiftShader vía --gl=swangle)
 node tools/render.mjs             # → out/neuroplasticidad.mp4
+bash tools/compress.sh            # → video/neuroplasticidad.mp4 (≈90 MB)
 ```
 
 Si Remotion no puede descargar su navegador, define `REMOTION_BROWSER` con la ruta a un
