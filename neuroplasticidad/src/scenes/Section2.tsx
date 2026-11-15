@@ -854,7 +854,7 @@ export const S2Stress: React.FC = () => {
   const f = useCurrentFrame();
   const c = useCues();
   const t = f / 30;
-  const cam = orbit([0, 0, 0], 4.6, -1.0 + t * 0.04, 0.18, 35, [-0.7, 0]);
+  const cam = orbit([0, 0, 0], 4.6, -1.4 + t * 0.015, 0.18, 35, [-0.7, -0.05]);
   const chronic = prog(f, c.chronic, 50);
   const cortisol = interpolate(f, [c.acute, c.acute + 30, c.acute + 70, c.chronic, c.chronic + 40], [0, 0.8, 0.25, 0.25, 1], {
     extrapolateLeft: "clamp",
@@ -912,7 +912,7 @@ export const S2Stress: React.FC = () => {
         </Panel>
       </Reveal>
       <Callout x={hx} y={hy} tx={hx - 120} ty={hy + 170} at={c.chronic + 50} color={C.red} title="Hipocampo" align="right" />
-      <Callout x={px} y={py} tx={px + 150} ty={Math.min(py - 190, 240)} at={c.chronic + 70} color={C.red} title="Corteza prefrontal" />
+      <Callout x={px} y={py} tx={Math.min(px, 940)} ty={190} at={c.chronic + 70} color={C.red} title="Corteza prefrontal" align="right" />
       <Reveal at={c.sedentary} dy={30}>
         <div style={{ position: "absolute", left: 1000, top: 740, display: "flex", gap: 18 }}>
           {[
