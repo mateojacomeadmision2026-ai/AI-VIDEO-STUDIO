@@ -228,14 +228,14 @@ export const S1Synapse: React.FC = () => {
               <>
                 <Callout x={bx} y={by} tx={bx + 190} ty={by + 10} at={c.synapse + 10} color={C.amber} title="Terminal del axón" sub="Neurona presináptica" />
                 <Callout x={vx} y={vy} tx={vx - 330} ty={vy + 60} at={c.synapse + 30} color="#ffe3c2" title="Vesículas" sub="Guardan neurotransmisores" align="right" />
-                <Callout x={cx} y={cy} tx={cx + 230} ty={cy + 30} at={c.synapse + 70} color={C.cyan} title="Sinapsis" sub="Espacio entre dos neuronas" />
+                <Callout x={cx} y={cy} tx={cx + 230} ty={cy + 30} at={c.synapse + 70} until={c.receptors + 76} color={C.cyan} title="Sinapsis" sub="Espacio entre dos neuronas" />
                 <Callout x={rx} y={ry} tx={rx - 300} ty={ry + 30} at={c.receptors + 15} color={C.teal} title="Receptores" sub="Reconocen al neurotransmisor" align="right" />
-                <Callout x={px} y={py} tx={px - 240} ty={py + 120} at={c.receptors + 40} color={C.violet} title="Neurona siguiente" sub="Postsináptica" align="right" />
+                <Callout x={px} y={py} tx={px - 260} ty={py - 30} at={c.receptors + 40} color={C.violet} title="Neurona siguiente" sub="Postsináptica" align="right" />
               </>
             );
           })()}
           <Reveal at={c.receptors + 80} dx={40} dy={0}>
-            <Panel x={1300} y={640} w={560} accent={C.teal} pad={28}>
+            <Panel x={1300} y={560} w={560} accent={C.teal} pad={28}>
               <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 12 }}>
                 <Icon name="arrowUp" size={40} color={C.green} />
                 <Body size={28}>Más probable que se active</Body>
