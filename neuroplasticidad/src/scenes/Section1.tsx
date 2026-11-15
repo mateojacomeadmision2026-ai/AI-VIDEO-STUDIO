@@ -21,7 +21,7 @@ export const S1Brain: React.FC = () => {
   const c = useCues();
   const t = f / 30;
   const dive = prog(f, c.count + 20, 120, Easing.inOut(Easing.cubic));
-  const brainCam = orbit([0, 0.05, 0.2 * dive], lerp(4.6, 1.5, dive), 0.9 + t * 0.05, lerp(0.25, 0.35, dive));
+  const brainCam = orbit([0, 0.05, 0.2 * dive], lerp(4.6, 1.5, dive), 0.9 + t * 0.05, lerp(0.25, 0.35, dive), 35, [lerp(0.55, 0.25, dive), 0]);
   const brainO = 1 - prog(f, c.network - 12, 34);
   const netO = prog(f, c.network - 16, 40);
   const netCam = orbit([0, 0, 0], lerp(9, 12.5, prog(f, c.network - 40, 300)), 0.4 + t * 0.06, 0.18);
@@ -52,7 +52,7 @@ export const S1Brain: React.FC = () => {
             <Neuron3D
               seed={11}
               axonLength={5}
-              position={[-0.6, -2.4, 2.4]}
+              position={[4.2, -2.4, -1.2]}
               rotation={[0.2, 0.6, 0.3]}
               scale={0.5}
               pulses={[((f + 20) % 70) / 60]}
