@@ -8,7 +8,7 @@ import { mulberry32 } from "./random";
 /** Partículas que viajan del hipocampo a la corteza (reactivación durante el sueño). */
 export const ReplayFlow: React.FC<{ intensity: number; count?: number; color?: string }> = ({
   intensity,
-  count = 90,
+  count = 130,
   color = "#ffd27a",
 }) => {
   const frame = useCurrentFrame();
@@ -35,8 +35,8 @@ export const ReplayFlow: React.FC<{ intensity: number; count?: number; color?: s
             b.pos[j * 3] = v * v * d.s.x + 2 * v * u * d.ctrl.x + u * u * d.e.x;
             b.pos[j * 3 + 1] = v * v * d.s.y + 2 * v * u * d.ctrl.y + u * u * d.e.y;
             b.pos[j * 3 + 2] = v * v * d.s.z + 2 * v * u * d.ctrl.z + u * u * d.e.z;
-            b.size[j] = k === 0 ? 0.07 : 0.045;
-            b.alpha[j] = intensity * Math.sin(u * Math.PI) * (k === 0 ? 1 : 0.5);
+            b.size[j] = k === 0 ? 0.14 : 0.08;
+            b.alpha[j] = intensity * Math.sin(u * Math.PI) * (k === 0 ? 1.3 : 0.6);
             setColor(b, j, color, 1);
           }
         });
