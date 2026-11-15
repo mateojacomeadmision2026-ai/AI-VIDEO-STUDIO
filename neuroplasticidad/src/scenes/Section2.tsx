@@ -769,7 +769,7 @@ export const S2Dopamine: React.FC = () => {
               <SpikeRow label="Peor de lo esperado" kind="down" at={c.rpe + 130} color={C.red} />
             </div>
           </div>
-          <Reveal at={c.learn} dx={30} dy={0}>
+          <Reveal at={c.learn} dx={30} dy={0} fill>
             <div style={{ position: "absolute", right: 50, top: 300, width: 380 }}>
               <IconCircle icon="bulb" color={C.gold} size={96} />
               <Title size={38} style={{ marginTop: 18 }}>
