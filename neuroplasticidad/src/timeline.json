@@ -1,0 +1,1593 @@
+{
+ "fps": 30,
+ "durationInFrames": 14270,
+ "scenes": [
+  {
+   "id": "intro",
+   "section": 0,
+   "title": "Neuroplasticidad y el cerebro del estudiante",
+   "from": 0,
+   "durationInFrames": 988,
+   "lines": [
+    {
+     "text": "Cada vez que aprendes algo nuevo, algo cambia dentro de tu cerebro.",
+     "cue": "hook",
+     "tag": null,
+     "from": 90,
+     "to": 194
+    },
+    {
+     "text": "No lo sientes, pero ocurre a nivel microscópico, en las conexiones entre tus neuronas.",
+     "cue": null,
+     "tag": null,
+     "from": 203,
+     "to": 332
+    },
+    {
+     "text": "Veremos cómo funciona ese cambio, qué hábitos lo frenan, cuáles lo impulsan y por qué la constancia vale más que los trucos rápidos.",
+     "cue": "plan",
+     "tag": null,
+     "from": 341,
+     "to": 540
+    },
+    {
+     "text": "Y para ser rigurosos, verás tres tipos de etiquetas:",
+     "cue": "legend",
+     "tag": null,
+     "from": 549,
+     "to": 633
+    },
+    {
+     "text": "evidencia sólida, cuando muchos estudios coinciden;",
+     "cue": "legend1",
+     "tag": null,
+     "from": 639,
+     "to": 725
+    },
+    {
+     "text": "evidencia en desarrollo o hipótesis, cuando la ciencia aún debate;",
+     "cue": "legend2",
+     "tag": null,
+     "from": 731,
+     "to": 834
+    },
+    {
+     "text": "y simplificación visual, cuando una animación muestra algo más sencillo de lo que es.",
+     "cue": "legend3",
+     "tag": null,
+     "from": 840,
+     "to": 969
+    }
+   ]
+  },
+  {
+   "id": "s1_brain",
+   "section": 1,
+   "title": "¿Qué es la neuroplasticidad?",
+   "from": 988,
+   "durationInFrames": 602,
+   "lines": [
+    {
+     "text": "Tu cerebro tiene unos 86 000 millones de neuronas.",
+     "cue": "count",
+     "tag": {
+      "type": "evidencia",
+      "note": "Azevedo et al., 2009"
+     },
+     "from": 78,
+     "to": 177
+    },
+    {
+     "text": "Y cada una puede conectarse con miles de otras.",
+     "cue": "network",
+     "tag": null,
+     "from": 186,
+     "to": 259
+    },
+    {
+     "text": "La neuroplasticidad es la capacidad del cerebro de cambiar su estructura y su funcionamiento con la experiencia y el aprendizaje.",
+     "cue": "definition",
+     "tag": {
+      "type": "evidencia",
+      "note": "Definición aceptada en neurociencia"
+     },
+     "from": 268,
+     "to": 471
+    },
+    {
+     "text": "Es más intensa en la infancia, pero se mantiene durante toda la vida.",
+     "cue": "lifelong",
+     "tag": null,
+     "from": 480,
+     "to": 587
+    }
+   ]
+  },
+  {
+   "id": "s1_synapse",
+   "section": 1,
+   "title": "Neuronas y sinapsis",
+   "from": 1590,
+   "durationInFrames": 618,
+   "lines": [
+    {
+     "text": "Las neuronas se comunican con señales eléctricas y químicas.",
+     "cue": "neuron",
+     "tag": {
+      "type": "simplificacion",
+      "note": "Neurona estilizada: las reales son más ramificadas"
+     },
+     "from": 15,
+     "to": 114
+    },
+    {
+     "text": "Un impulso eléctrico, el potencial de acción, recorre el axón hasta sus terminales.",
+     "cue": "ap",
+     "tag": null,
+     "from": 123,
+     "to": 244
+    },
+    {
+     "text": "Allí, pequeñas vesículas liberan neurotransmisores en la sinapsis, el diminuto espacio entre dos neuronas.",
+     "cue": "synapse",
+     "tag": null,
+     "from": 253,
+     "to": 417
+    },
+    {
+     "text": "Estas moléculas se unen a receptores de la siguiente neurona y aumentan o reducen la probabilidad de que se active.",
+     "cue": "receptors",
+     "tag": {
+      "type": "simplificacion",
+      "note": "Escala exagerada: la hendidura mide unos 20 nanómetros"
+     },
+     "from": 426,
+     "to": 602
+    }
+   ]
+  },
+  {
+   "id": "s1_ltp",
+   "section": 1,
+   "title": "Potenciación sináptica",
+   "from": 2208,
+   "durationInFrames": 753,
+   "lines": [
+    {
+     "text": "Cuando dos neuronas se activan juntas una y otra vez, su conexión puede fortalecerse.",
+     "cue": "repeat",
+     "tag": null,
+     "from": 15,
+     "to": 146
+    },
+    {
+     "text": "Se llama potenciación a largo plazo, y es uno de los mecanismos más estudiados del aprendizaje y la memoria.",
+     "cue": "ltp",
+     "tag": {
+      "type": "evidencia",
+      "note": "Bliss y Lømo, 1973"
+     },
+     "from": 155,
+     "to": 325
+    },
+    {
+     "text": "La neurona receptora incorpora más receptores, y sus espinas dendríticas pueden crecer.",
+     "cue": "grow",
+     "tag": {
+      "type": "evidencia",
+      "note": "Matsuzaki et al., 2004"
+     },
+     "from": 334,
+     "to": 478
+    },
+    {
+     "text": "También existe lo contrario, la depresión a largo plazo, que debilita conexiones poco usadas.",
+     "cue": "ltd",
+     "tag": null,
+     "from": 487,
+     "to": 635
+    },
+    {
+     "text": "Aprender no es solo sumar conexiones: también es ajustarlas.",
+     "cue": "adjust",
+     "tag": {
+      "type": "simplificacion",
+      "note": "En el cerebro real participan miles de sinapsis a la vez"
+     },
+     "from": 644,
+     "to": 737
+    }
+   ]
+  },
+  {
+   "id": "s1_regions",
+   "section": 1,
+   "title": "Hipocampo y corteza prefrontal",
+   "from": 2961,
+   "durationInFrames": 624,
+   "lines": [
+    {
+     "text": "Dos regiones son protagonistas cuando estudias.",
+     "cue": "two",
+     "tag": null,
+     "from": 15,
+     "to": 85
+    },
+    {
+     "text": "El hipocampo, en el lóbulo temporal, es clave para formar nuevos recuerdos y consolidarlos.",
+     "cue": "hippo",
+     "tag": {
+      "type": "evidencia",
+      "note": "Squire, 1992 · Eichenbaum, 2017"
+     },
+     "from": 94,
+     "to": 236
+    },
+    {
+     "text": "La corteza prefrontal, detrás de tu frente, sostiene la atención y la memoria de trabajo, planifica y ayuda a controlar impulsos.",
+     "cue": "pfc",
+     "tag": {
+      "type": "evidencia",
+      "note": "Miller y Cohen, 2001"
+     },
+     "from": 245,
+     "to": 444
+    },
+    {
+     "text": "Y sigue madurando durante la adolescencia y la primera adultez: una etapa con muchísimo potencial.",
+     "cue": "mature",
+     "tag": {
+      "type": "evidencia",
+      "note": "Gogtay et al., 2004"
+     },
+     "from": 453,
+     "to": 606
+    }
+   ]
+  },
+  {
+   "id": "s2_phone",
+   "section": 2,
+   "title": "¿Cómo afectan los malos hábitos?",
+   "from": 3585,
+   "durationInFrames": 970,
+   "lines": [
+    {
+     "text": "Ahora, los hábitos que juegan en contra. Ojo: no destruyen neuronas ni dañan tu cerebro para siempre.",
+     "cue": "disclaimer",
+     "tag": {
+      "type": "evidencia",
+      "note": "No hay evidencia de daño neuronal por usar redes"
+     },
+     "from": 78,
+     "to": 231
+    },
+    {
+     "text": "Lo que hacen es dificultar las condiciones para aprender.",
+     "cue": "conditions",
+     "tag": null,
+     "from": 240,
+     "to": 329
+    },
+    {
+     "text": "Empecemos por el celular y los videos cortos, como TikTok: novedad constante y recompensas impredecibles.",
+     "cue": "phone",
+     "tag": null,
+     "from": 338,
+     "to": 510
+    },
+    {
+     "text": "Nunca sabes si el próximo video será increíble, y ese patrón de recompensa variable hace que cueste mucho detenerse.",
+     "cue": "variable",
+     "tag": {
+      "type": "evidencia",
+      "note": "Refuerzo variable: psicología del aprendizaje"
+     },
+     "from": 519,
+     "to": 696
+    },
+    {
+     "text": "Muchos estudios asocian el uso intenso del celular con más distracción y peor rendimiento, aunque la mayoría son correlacionales: no prueban que sea la causa.",
+     "cue": "correlation",
+     "tag": {
+      "type": "desarrollo",
+      "note": "La mayoría de estudios son correlacionales"
+     },
+     "from": 705,
+     "to": 954
+    }
+   ]
+  },
+  {
+   "id": "s2_multitask",
+   "section": 2,
+   "title": "Interrupciones y multitarea",
+   "from": 4555,
+   "durationInFrames": 684,
+   "lines": [
+    {
+     "text": "Luego está la multitarea. El cerebro no hace dos tareas complejas a la vez: alterna entre ellas.",
+     "cue": "switch",
+     "tag": {
+      "type": "evidencia",
+      "note": "Monsell, 2003"
+     },
+     "from": 15,
+     "to": 165
+    },
+    {
+     "text": "Y cada cambio cuesta: más tiempo, más errores y atención que se queda pegada a la tarea anterior.",
+     "cue": "cost",
+     "tag": null,
+     "from": 174,
+     "to": 325
+    },
+    {
+     "text": "Incluso una notificación puede romper tu concentración, aunque no la abras.",
+     "cue": "notif",
+     "tag": {
+      "type": "evidencia",
+      "note": "Stothart et al., 2015"
+     },
+     "from": 334,
+     "to": 448
+    },
+    {
+     "text": "Además, la memoria de trabajo, el espacio mental donde manejas lo que estudias, es muy limitada, y cada interrupción ocupa parte de ella.",
+     "cue": "wm",
+     "tag": {
+      "type": "evidencia",
+      "note": "Cowan, 2001"
+     },
+     "from": 457,
+     "to": 669
+    }
+   ]
+  },
+  {
+   "id": "s2_sleep",
+   "section": 2,
+   "title": "Dormir poco",
+   "from": 5239,
+   "durationInFrames": 532,
+   "lines": [
+    {
+     "text": "Dormir poco afecta directamente al aprendizaje.",
+     "cue": "sleep",
+     "tag": null,
+     "from": 15,
+     "to": 94
+    },
+    {
+     "text": "Mientras duermes, el hipocampo y la corteza reactivan lo aprendido en el día y ayudan a consolidarlo.",
+     "cue": "replay",
+     "tag": {
+      "type": "evidencia",
+      "note": "Diekelmann y Born, 2010"
+     },
+     "from": 103,
+     "to": 259
+    },
+    {
+     "text": "Tras una noche corta, suele bajar la atención y también la capacidad de formar recuerdos nuevos.",
+     "cue": "deprived",
+     "tag": {
+      "type": "evidencia",
+      "note": "Yoo et al., 2007"
+     },
+     "from": 268,
+     "to": 412
+    },
+    {
+     "text": "Y los horarios irregulares desajustan tu reloj biológico.",
+     "cue": "irregular",
+     "tag": null,
+     "from": 421,
+     "to": 516
+    }
+   ]
+  },
+  {
+   "id": "s2_dopamine",
+   "section": 2,
+   "title": "Procrastinación y dopamina",
+   "from": 5771,
+   "durationInFrames": 907,
+   "lines": [
+    {
+     "text": "Hablemos de la dopamina. No es solo la molécula del placer, ni un depósito que se vacía al usar el celular.",
+     "cue": "myths",
+     "tag": null,
+     "from": 15,
+     "to": 174
+    },
+    {
+     "text": "Una de sus funciones mejor estudiadas es señalar el error de predicción de recompensa: la diferencia entre lo que esperabas y lo que obtuviste.",
+     "cue": "rpe",
+     "tag": {
+      "type": "evidencia",
+      "note": "Schultz, Dayan y Montague, 1997"
+     },
+     "from": 183,
+     "to": 395
+    },
+    {
+     "text": "Así nos ayuda a aprender qué vale la pena buscar.",
+     "cue": "learn",
+     "tag": null,
+     "from": 404,
+     "to": 482
+    },
+    {
+     "text": "Con recompensas inmediatas a mano, estudiar, cuyo beneficio llega después, parece menos atractivo, y eso alimenta la procrastinación.",
+     "cue": "discount",
+     "tag": {
+      "type": "evidencia",
+      "note": "Steel, 2007"
+     },
+     "from": 491,
+     "to": 704
+    },
+    {
+     "text": "Y que el exceso de estímulos altere la sensibilidad del sistema de recompensa es, por ahora, una hipótesis en estudio.",
+     "cue": "hypothesis",
+     "tag": {
+      "type": "hipotesis",
+      "note": "Sin conclusión firme en humanos"
+     },
+     "from": 713,
+     "to": 892
+    }
+   ]
+  },
+  {
+   "id": "s2_stress",
+   "section": 2,
+   "title": "Sedentarismo y estrés crónico",
+   "from": 6678,
+   "durationInFrames": 490,
+   "lines": [
+    {
+     "text": "Por último, el estrés crónico y el sedentarismo.",
+     "cue": "intro",
+     "tag": null,
+     "from": 15,
+     "to": 90
+    },
+    {
+     "text": "Un estrés breve puede ayudarte a reaccionar ante un reto.",
+     "cue": "acute",
+     "tag": null,
+     "from": 99,
+     "to": 186
+    },
+    {
+     "text": "Pero si dura semanas, el cortisol elevado puede afectar al hipocampo y a la corteza prefrontal.",
+     "cue": "chronic",
+     "tag": {
+      "type": "evidencia",
+      "note": "Lupien et al., 2009 · gran parte en estudios con animales"
+     },
+     "from": 195,
+     "to": 344
+    },
+    {
+     "text": "Y sin movimiento ni descansos, perdemos factores que favorecen la plasticidad.",
+     "cue": "sedentary",
+     "tag": null,
+     "from": 353,
+     "to": 471
+    }
+   ]
+  },
+  {
+   "id": "s3_sleep_ex",
+   "section": 3,
+   "title": "Hábitos para mejorar el rendimiento académico",
+   "from": 7168,
+   "durationInFrames": 880,
+   "lines": [
+    {
+     "text": "La buena noticia: muchos de estos factores dependen de ti.",
+     "cue": "good",
+     "tag": null,
+     "from": 78,
+     "to": 171
+    },
+    {
+     "text": "Primero, el sueño: entre 8 y 10 horas en la adolescencia, y entre 7 y 9 en la adultez.",
+     "cue": "sleep",
+     "tag": {
+      "type": "evidencia",
+      "note": "Hirshkowitz et al., 2015 · Paruthi et al., 2016"
+     },
+     "from": 180,
+     "to": 327
+    },
+    {
+     "text": "Dormir después de estudiar no es perder el tiempo: es parte del aprendizaje.",
+     "cue": "sleepPart",
+     "tag": null,
+     "from": 336,
+     "to": 453
+    },
+    {
+     "text": "Segundo, el ejercicio. Aumenta el flujo sanguíneo cerebral y se asocia con más BDNF, una proteína que favorece la plasticidad.",
+     "cue": "exercise",
+     "tag": {
+      "type": "evidencia",
+      "note": "Szuhany et al., 2015"
+     },
+     "from": 462,
+     "to": 669
+    },
+    {
+     "text": "Una sesión breve puede mejorar la atención un rato, y la práctica regular se asocia con mejores funciones ejecutivas.",
+     "cue": "acute",
+     "tag": {
+      "type": "evidencia",
+      "note": "Chang et al., 2012 · efectos moderados"
+     },
+     "from": 678,
+     "to": 865
+    }
+   ]
+  },
+  {
+   "id": "s3_study",
+   "section": 3,
+   "title": "Técnicas de estudio con evidencia",
+   "from": 8048,
+   "durationInFrames": 794,
+   "lines": [
+    {
+     "text": "Tercero, cómo estudias. Releer y subrayar da sensación de dominio, pero rinde poco.",
+     "cue": "reread",
+     "tag": {
+      "type": "evidencia",
+      "note": "Dunlosky et al., 2013"
+     },
+     "from": 15,
+     "to": 143
+    },
+    {
+     "text": "La recuperación activa es intentar recordar sin mirar: hacerte preguntas, explicar con tus palabras, resolver ejercicios.",
+     "cue": "retrieval",
+     "tag": {
+      "type": "evidencia",
+      "note": "Roediger y Karpicke, 2006"
+     },
+     "from": 152,
+     "to": 345
+    },
+    {
+     "text": "Cada intento de recordar fortalece el acceso a esa información.",
+     "cue": "strength",
+     "tag": null,
+     "from": 354,
+     "to": 458
+    },
+    {
+     "text": "Y la repetición espaciada es repasar en varios días, con intervalos crecientes, en lugar de todo en una sola noche.",
+     "cue": "spaced",
+     "tag": {
+      "type": "evidencia",
+      "note": "Cepeda et al., 2006"
+     },
+     "from": 467,
+     "to": 646
+    },
+    {
+     "text": "Ambas están entre las técnicas mejor respaldadas por la psicología cognitiva.",
+     "cue": "best",
+     "tag": null,
+     "from": 655,
+     "to": 779
+    }
+   ]
+  },
+  {
+   "id": "s3_focus",
+   "section": 3,
+   "title": "Atención, alimentación y estrés",
+   "from": 8842,
+   "durationInFrames": 855,
+   "lines": [
+    {
+     "text": "Cuarto, protege tu atención: bloques de concentración, por ejemplo de 25 a 50 minutos, con el celular en otra habitación.",
+     "cue": "focus",
+     "tag": {
+      "type": "recomendacion",
+      "note": "La duración ideal varía según la persona"
+     },
+     "from": 15,
+     "to": 226
+    },
+    {
+     "text": "Luego, un descanso real: camina o estírate, sin entrar a redes.",
+     "cue": "break",
+     "tag": null,
+     "from": 235,
+     "to": 334
+    },
+    {
+     "text": "Quinto, la alimentación: el cerebro usa cerca del 20 % de la energía del cuerpo en reposo. Come equilibrado, hidrátate y no te saltes comidas.",
+     "cue": "food",
+     "tag": {
+      "type": "evidencia",
+      "note": "Raichle y Gusnard, 2002"
+     },
+     "from": 343,
+     "to": 582
+    },
+    {
+     "text": "Y sexto, regula el estrés y mantén horarios constantes: respirar lento, ver a tus amigos, salir al aire libre y dormir a horas parecidas te dan estabilidad.",
+     "cue": "stress",
+     "tag": {
+      "type": "recomendacion",
+      "note": "La evidencia varía según la técnica"
+     },
+     "from": 591,
+     "to": 836
+    }
+   ]
+  },
+  {
+   "id": "s4_change",
+   "section": 4,
+   "title": "¿Qué sucede en el cerebro al cambiar nuestros hábitos?",
+   "from": 9697,
+   "durationInFrames": 956,
+   "lines": [
+    {
+     "text": "¿Y qué pasa en tu cerebro cuando cambias tus hábitos? Separemos lo inmediato de lo que toma tiempo.",
+     "cue": "q",
+     "tag": null,
+     "from": 78,
+     "to": 224
+    },
+    {
+     "text": "Algunos efectos son rápidos: tras dormir bien o hacer ejercicio, la atención y el ánimo pueden mejorar ese mismo día, y estudiar sin interrupciones rinde desde la primera sesión.",
+     "cue": "now",
+     "tag": {
+      "type": "evidencia",
+      "note": "Efectos agudos del sueño y el ejercicio"
+     },
+     "from": 233,
+     "to": 514
+    },
+    {
+     "text": "Con semanas de práctica, las conductas repetidas se vuelven más automáticas.",
+     "cue": "weeks",
+     "tag": null,
+     "from": 523,
+     "to": 645
+    },
+    {
+     "text": "En un estudio, formar un hábito tomó en promedio unos dos meses, pero con enormes diferencias: de semanas a casi un año.",
+     "cue": "lally",
+     "tag": {
+      "type": "evidencia",
+      "note": "Lally et al., 2010 · de 18 a 254 días"
+     },
+     "from": 654,
+     "to": 845
+    },
+    {
+     "text": "Así que no: el cerebro no se reinicia en 21 días.",
+     "cue": "myth",
+     "tag": null,
+     "from": 854,
+     "to": 941
+    }
+   ]
+  },
+  {
+   "id": "s4_circuits",
+   "section": 4,
+   "title": "Circuitos más eficientes",
+   "from": 10653,
+   "durationInFrames": 897,
+   "lines": [
+    {
+     "text": "Con meses de práctica, los circuitos que más usas pueden volverse más eficientes: la señal viaja más coordinada y la tarea cuesta menos esfuerzo.",
+     "cue": "months",
+     "tag": {
+      "type": "simplificacion",
+      "note": "Representa cambios en sinapsis y mielina"
+     },
+     "from": 15,
+     "to": 249
+    },
+    {
+     "text": "Incluso se han medido cambios estructurales en personas que aprendieron malabares durante tres meses, y que en parte se revirtieron al dejar de practicar.",
+     "cue": "juggling",
+     "tag": {
+      "type": "evidencia",
+      "note": "Draganski et al., 2004 · Scholz et al., 2009"
+     },
+     "from": 258,
+     "to": 494
+    },
+    {
+     "text": "Con el repaso, la memoria se estabiliza; con menos interrupciones, la atención se sostiene; y las rutinas reducen la lucha constante contra las tentaciones.",
+     "cue": "domains",
+     "tag": {
+      "type": "evidencia",
+      "note": "Wood y Rünger, 2016"
+     },
+     "from": 503,
+     "to": 740
+    },
+    {
+     "text": "Eso sí: los cambios varían mucho entre personas, y no hay un plazo exacto para todos.",
+     "cue": "vary",
+     "tag": {
+      "type": "desarrollo",
+      "note": "Gran variabilidad individual"
+     },
+     "from": 749,
+     "to": 878
+    }
+   ]
+  },
+  {
+   "id": "s5_compare",
+   "section": 5,
+   "title": "Ejemplo práctico: dos estudiantes",
+   "from": 11550,
+   "durationInFrames": 1251,
+   "lines": [
+    {
+     "text": "Veamos un ejemplo: dos estudiantes, el mismo examen, dos rutinas.",
+     "cue": "intro",
+     "tag": {
+      "type": "ilustrativo",
+      "note": "Caso hipotético para comparar rutinas"
+     },
+     "from": 78,
+     "to": 183
+    },
+    {
+     "text": "El estudiante A duerme cinco horas, revisa TikTok cada pocos minutos, estudia entre notificaciones y memoriza todo la noche anterior.",
+     "cue": "a",
+     "tag": null,
+     "from": 192,
+     "to": 403
+    },
+    {
+     "text": "Probablemente llegue cansado y disperso. Siente que se lo sabía, pero le cuesta recordarlo, y en pocos días olvida gran parte.",
+     "cue": "aResult",
+     "tag": {
+      "type": "evidencia",
+      "note": "Estudiar todo de golpe: peor retención a largo plazo · Cepeda et al., 2006"
+     },
+     "from": 412,
+     "to": 615
+    },
+    {
+     "text": "La estudiante B duerme lo suficiente, hace ejercicio, deja el celular lejos y estudia con preguntas de práctica repartidas en varios días.",
+     "cue": "b",
+     "tag": null,
+     "from": 624,
+     "to": 844
+    },
+    {
+     "text": "Lo esperable es que sostenga mejor la atención y recuerde más, por más tiempo.",
+     "cue": "bResult",
+     "tag": {
+      "type": "ilustrativo",
+      "note": "Barras cualitativas, no datos reales"
+     },
+     "from": 853,
+     "to": 969
+    },
+    {
+     "text": "Pero cada persona es distinta: la salud, el contexto y el apoyo también influyen. Las buenas rutinas no garantizan resultados, pero aumentan las probabilidades.",
+     "cue": "caveat",
+     "tag": null,
+     "from": 978,
+     "to": 1236
+    }
+   ]
+  },
+  {
+   "id": "s6_conclusion",
+   "section": 6,
+   "title": "Conclusión",
+   "from": 12801,
+   "durationInFrames": 641,
+   "lines": [
+    {
+     "text": "Entonces, ¿por dónde empezar? No intentes cambiarlo todo de golpe.",
+     "cue": "start",
+     "tag": null,
+     "from": 78,
+     "to": 181
+    },
+    {
+     "text": "Elige un solo hábito: dejar el celular fuera del cuarto al dormir, o empezar cada sesión con cinco preguntas de repaso.",
+     "cue": "one",
+     "tag": {
+      "type": "recomendacion",
+      "note": "Empieza por algo pequeño"
+     },
+     "from": 190,
+     "to": 381
+    },
+    {
+     "text": "Hazlo pequeño y a la misma hora. Cuando sea automático, suma otro.",
+     "cue": "small",
+     "tag": null,
+     "from": 390,
+     "to": 494
+    },
+    {
+     "text": "Si un día fallas, retoma al siguiente: la constancia pesa más que la perfección.",
+     "cue": "streak",
+     "tag": {
+      "type": "evidencia",
+      "note": "Saltarse un día no impidió formar el hábito · Lally et al., 2010"
+     },
+     "from": 503,
+     "to": 626
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "section": 6,
+   "title": "Mensaje final",
+   "from": 13442,
+   "durationInFrames": 528,
+   "lines": [
+    {
+     "text": "Tu cerebro conserva su capacidad de adaptarse a lo largo de la vida.",
+     "cue": "adapt",
+     "tag": null,
+     "from": 18,
+     "to": 125
+    },
+    {
+     "text": "Tus hábitos no determinan para siempre tu inteligencia, pero sí pueden facilitar o dificultar las condiciones que tu cerebro necesita para aprender.",
+     "cue": "message",
+     "tag": null,
+     "from": 134,
+     "to": 366
+    },
+    {
+     "text": "Cada día de práctica es una nueva oportunidad.",
+     "cue": "end",
+     "tag": null,
+     "from": 375,
+     "to": 450
+    }
+   ]
+  },
+  {
+   "id": "credits",
+   "section": null,
+   "title": "Referencias",
+   "from": 13970,
+   "durationInFrames": 300,
+   "lines": []
+  }
+ ],
+ "captions": [
+  {
+   "text": "Cada vez que aprendes algo nuevo, algo cambia dentro de tu cerebro.",
+   "from": 90,
+   "to": 194
+  },
+  {
+   "text": "No lo sientes, pero ocurre a nivel microscópico,",
+   "from": 203,
+   "to": 276
+  },
+  {
+   "text": "en las conexiones entre tus neuronas.",
+   "from": 276,
+   "to": 332
+  },
+  {
+   "text": "Veremos cómo funciona ese cambio, qué hábitos lo frenan,",
+   "from": 341,
+   "to": 426
+  },
+  {
+   "text": "cuáles lo impulsan y por qué la constancia vale más que los trucos rápidos.",
+   "from": 426,
+   "to": 540
+  },
+  {
+   "text": "Y para ser rigurosos, verás tres tipos de etiquetas:",
+   "from": 549,
+   "to": 633
+  },
+  {
+   "text": "evidencia sólida, cuando muchos estudios coinciden;",
+   "from": 639,
+   "to": 725
+  },
+  {
+   "text": "evidencia en desarrollo o hipótesis, cuando la ciencia aún debate;",
+   "from": 731,
+   "to": 834
+  },
+  {
+   "text": "y simplificación visual,",
+   "from": 840,
+   "to": 877
+  },
+  {
+   "text": "cuando una animación muestra algo más sencillo de lo que es.",
+   "from": 877,
+   "to": 969
+  },
+  {
+   "text": "Tu cerebro tiene unos 86 000 millones de neuronas.",
+   "from": 1066,
+   "to": 1165
+  },
+  {
+   "text": "Y cada una puede conectarse con miles de otras.",
+   "from": 1174,
+   "to": 1247
+  },
+  {
+   "text": "La neuroplasticidad es la capacidad del cerebro de cambiar su",
+   "from": 1256,
+   "to": 1353
+  },
+  {
+   "text": "estructura y su funcionamiento con la experiencia y el aprendizaje.",
+   "from": 1353,
+   "to": 1459
+  },
+  {
+   "text": "Es más intensa en la infancia, pero se mantiene durante toda la vida.",
+   "from": 1468,
+   "to": 1575
+  },
+  {
+   "text": "Las neuronas se comunican con señales eléctricas y químicas.",
+   "from": 1605,
+   "to": 1704
+  },
+  {
+   "text": "Un impulso eléctrico, el potencial de acción,",
+   "from": 1713,
+   "to": 1779
+  },
+  {
+   "text": "recorre el axón hasta sus terminales.",
+   "from": 1779,
+   "to": 1834
+  },
+  {
+   "text": "Allí, pequeñas vesículas liberan neurotransmisores en la sinapsis,",
+   "from": 1843,
+   "to": 1946
+  },
+  {
+   "text": "el diminuto espacio entre dos neuronas.",
+   "from": 1946,
+   "to": 2007
+  },
+  {
+   "text": "Estas moléculas se unen a receptores de la siguiente",
+   "from": 2016,
+   "to": 2096
+  },
+  {
+   "text": "neurona y aumentan o reducen la probabilidad de que se active.",
+   "from": 2096,
+   "to": 2192
+  },
+  {
+   "text": "Cuando dos neuronas se activan juntas una y otra vez,",
+   "from": 2223,
+   "to": 2306
+  },
+  {
+   "text": "su conexión puede fortalecerse.",
+   "from": 2306,
+   "to": 2354
+  },
+  {
+   "text": "Se llama potenciación a largo plazo,",
+   "from": 2363,
+   "to": 2420
+  },
+  {
+   "text": "y es uno de los mecanismos más estudiados del aprendizaje y la memoria.",
+   "from": 2420,
+   "to": 2533
+  },
+  {
+   "text": "La neurona receptora incorpora más receptores,",
+   "from": 2542,
+   "to": 2619
+  },
+  {
+   "text": "y sus espinas dendríticas pueden crecer.",
+   "from": 2619,
+   "to": 2686
+  },
+  {
+   "text": "También existe lo contrario, la depresión a largo plazo,",
+   "from": 2695,
+   "to": 2785
+  },
+  {
+   "text": "que debilita conexiones poco usadas.",
+   "from": 2785,
+   "to": 2843
+  },
+  {
+   "text": "Aprender no es solo sumar conexiones: también es ajustarlas.",
+   "from": 2852,
+   "to": 2945
+  },
+  {
+   "text": "Dos regiones son protagonistas cuando estudias.",
+   "from": 2976,
+   "to": 3046
+  },
+  {
+   "text": "El hipocampo, en el lóbulo temporal,",
+   "from": 3055,
+   "to": 3112
+  },
+  {
+   "text": "es clave para formar nuevos recuerdos y consolidarlos.",
+   "from": 3112,
+   "to": 3197
+  },
+  {
+   "text": "La corteza prefrontal, detrás de tu frente,",
+   "from": 3206,
+   "to": 3274
+  },
+  {
+   "text": "sostiene la atención y la memoria de trabajo,",
+   "from": 3274,
+   "to": 3344
+  },
+  {
+   "text": "planifica y ayuda a controlar impulsos.",
+   "from": 3344,
+   "to": 3405
+  },
+  {
+   "text": "Y sigue madurando durante la adolescencia y la primera adultez:",
+   "from": 3414,
+   "to": 3513
+  },
+  {
+   "text": "una etapa con muchísimo potencial.",
+   "from": 3513,
+   "to": 3567
+  },
+  {
+   "text": "Ahora, los hábitos que juegan en contra. Ojo:",
+   "from": 3663,
+   "to": 3732
+  },
+  {
+   "text": "no destruyen neuronas ni dañan tu cerebro para siempre.",
+   "from": 3732,
+   "to": 3816
+  },
+  {
+   "text": "Lo que hacen es dificultar las condiciones para aprender.",
+   "from": 3825,
+   "to": 3914
+  },
+  {
+   "text": "Empecemos por el celular y los videos cortos, como TikTok:",
+   "from": 3923,
+   "to": 4019
+  },
+  {
+   "text": "novedad constante y recompensas impredecibles.",
+   "from": 4019,
+   "to": 4095
+  },
+  {
+   "text": "Nunca sabes si el próximo video será increíble,",
+   "from": 4104,
+   "to": 4176
+  },
+  {
+   "text": "y ese patrón de recompensa variable hace que cueste mucho detenerse.",
+   "from": 4176,
+   "to": 4281
+  },
+  {
+   "text": "Muchos estudios asocian el uso intenso del celular con más distracción y peor rendimiento,",
+   "from": 4290,
+   "to": 4433
+  },
+  {
+   "text": "aunque la mayoría son correlacionales: no prueban que sea la causa.",
+   "from": 4433,
+   "to": 4539
+  },
+  {
+   "text": "Luego está la multitarea. El cerebro no hace dos tareas complejas a la vez:",
+   "from": 4570,
+   "to": 4689
+  },
+  {
+   "text": "alterna entre ellas.",
+   "from": 4689,
+   "to": 4720
+  },
+  {
+   "text": "Y cada cambio cuesta: más tiempo,",
+   "from": 4729,
+   "to": 4781
+  },
+  {
+   "text": "más errores y atención que se queda pegada a la tarea anterior.",
+   "from": 4781,
+   "to": 4880
+  },
+  {
+   "text": "Incluso una notificación puede romper tu concentración, aunque no la abras.",
+   "from": 4889,
+   "to": 5003
+  },
+  {
+   "text": "Además, la memoria de trabajo,",
+   "from": 5012,
+   "to": 5059
+  },
+  {
+   "text": "el espacio mental donde manejas lo que estudias, es muy limitada,",
+   "from": 5059,
+   "to": 5161
+  },
+  {
+   "text": "y cada interrupción ocupa parte de ella.",
+   "from": 5161,
+   "to": 5224
+  },
+  {
+   "text": "Dormir poco afecta directamente al aprendizaje.",
+   "from": 5254,
+   "to": 5333
+  },
+  {
+   "text": "Mientras duermes,",
+   "from": 5342,
+   "to": 5369
+  },
+  {
+   "text": "el hipocampo y la corteza reactivan lo aprendido en el día y ayudan a consolidarlo.",
+   "from": 5369,
+   "to": 5498
+  },
+  {
+   "text": "Tras una noche corta,",
+   "from": 5507,
+   "to": 5539
+  },
+  {
+   "text": "suele bajar la atención y también la capacidad de formar recuerdos nuevos.",
+   "from": 5539,
+   "to": 5651
+  },
+  {
+   "text": "Y los horarios irregulares desajustan tu reloj biológico.",
+   "from": 5660,
+   "to": 5755
+  },
+  {
+   "text": "Hablemos de la dopamina. No es solo la molécula del placer,",
+   "from": 5786,
+   "to": 5875
+  },
+  {
+   "text": "ni un depósito que se vacía al usar el celular.",
+   "from": 5875,
+   "to": 5945
+  },
+  {
+   "text": "Una de sus funciones mejor estudiadas es señalar el error de predicción de recompensa:",
+   "from": 5954,
+   "to": 6083
+  },
+  {
+   "text": "la diferencia entre lo que esperabas y lo que obtuviste.",
+   "from": 6083,
+   "to": 6166
+  },
+  {
+   "text": "Así nos ayuda a aprender qué vale la pena buscar.",
+   "from": 6175,
+   "to": 6253
+  },
+  {
+   "text": "Con recompensas inmediatas a mano, estudiar, cuyo beneficio llega después,",
+   "from": 6262,
+   "to": 6381
+  },
+  {
+   "text": "parece menos atractivo, y eso alimenta la procrastinación.",
+   "from": 6381,
+   "to": 6475
+  },
+  {
+   "text": "Y que el exceso de estímulos altere la sensibilidad del sistema de recompensa es,",
+   "from": 6484,
+   "to": 6608
+  },
+  {
+   "text": "por ahora, una hipótesis en estudio.",
+   "from": 6608,
+   "to": 6663
+  },
+  {
+   "text": "Por último, el estrés crónico y el sedentarismo.",
+   "from": 6693,
+   "to": 6768
+  },
+  {
+   "text": "Un estrés breve puede ayudarte a reaccionar ante un reto.",
+   "from": 6777,
+   "to": 6864
+  },
+  {
+   "text": "Pero si dura semanas,",
+   "from": 6873,
+   "to": 6906
+  },
+  {
+   "text": "el cortisol elevado puede afectar al hipocampo y a la corteza prefrontal.",
+   "from": 6906,
+   "to": 7022
+  },
+  {
+   "text": "Y sin movimiento ni descansos, perdemos factores que favorecen la plasticidad.",
+   "from": 7031,
+   "to": 7149
+  },
+  {
+   "text": "La buena noticia: muchos de estos factores dependen de ti.",
+   "from": 7246,
+   "to": 7339
+  },
+  {
+   "text": "Primero, el sueño: entre 8 y 10 horas en la adolescencia,",
+   "from": 7348,
+   "to": 7447
+  },
+  {
+   "text": "y entre 7 y 9 en la adultez.",
+   "from": 7447,
+   "to": 7495
+  },
+  {
+   "text": "Dormir después de estudiar no es perder el tiempo: es parte del aprendizaje.",
+   "from": 7504,
+   "to": 7621
+  },
+  {
+   "text": "Segundo, el ejercicio.",
+   "from": 7630,
+   "to": 7667
+  },
+  {
+   "text": "Aumenta el flujo sanguíneo cerebral y se asocia con más BDNF,",
+   "from": 7667,
+   "to": 7769
+  },
+  {
+   "text": "una proteína que favorece la plasticidad.",
+   "from": 7769,
+   "to": 7837
+  },
+  {
+   "text": "Una sesión breve puede mejorar la atención un rato,",
+   "from": 7846,
+   "to": 7928
+  },
+  {
+   "text": "y la práctica regular se asocia con mejores funciones ejecutivas.",
+   "from": 7928,
+   "to": 8033
+  },
+  {
+   "text": "Tercero, cómo estudias. Releer y subrayar da sensación de dominio,",
+   "from": 8063,
+   "to": 8166
+  },
+  {
+   "text": "pero rinde poco.",
+   "from": 8166,
+   "to": 8191
+  },
+  {
+   "text": "La recuperación activa es intentar recordar sin mirar: hacerte preguntas,",
+   "from": 8200,
+   "to": 8317
+  },
+  {
+   "text": "explicar con tus palabras, resolver ejercicios.",
+   "from": 8317,
+   "to": 8393
+  },
+  {
+   "text": "Cada intento de recordar fortalece el acceso a esa información.",
+   "from": 8402,
+   "to": 8506
+  },
+  {
+   "text": "Y la repetición espaciada es repasar en varios días,",
+   "from": 8515,
+   "to": 8596
+  },
+  {
+   "text": "con intervalos crecientes, en lugar de todo en una sola noche.",
+   "from": 8596,
+   "to": 8694
+  },
+  {
+   "text": "Ambas están entre las técnicas mejor respaldadas por la psicología cognitiva.",
+   "from": 8703,
+   "to": 8827
+  },
+  {
+   "text": "Cuarto, protege tu atención: bloques de concentración,",
+   "from": 8857,
+   "to": 8952
+  },
+  {
+   "text": "por ejemplo de 25 a 50 minutos, con el celular en otra habitación.",
+   "from": 8952,
+   "to": 9068
+  },
+  {
+   "text": "Luego, un descanso real: camina o estírate, sin entrar a redes.",
+   "from": 9077,
+   "to": 9176
+  },
+  {
+   "text": "Quinto, la alimentación:",
+   "from": 9185,
+   "to": 9226
+  },
+  {
+   "text": "el cerebro usa cerca del 20 % de la energía del cuerpo en reposo.",
+   "from": 9226,
+   "to": 9337
+  },
+  {
+   "text": "Come equilibrado, hidrátate y no te saltes comidas.",
+   "from": 9337,
+   "to": 9424
+  },
+  {
+   "text": "Y sexto, regula el estrés y mantén horarios constantes: respirar lento,",
+   "from": 9433,
+   "to": 9546
+  },
+  {
+   "text": "ver a tus amigos,",
+   "from": 9546,
+   "to": 9573
+  },
+  {
+   "text": "salir al aire libre y dormir a horas parecidas te dan estabilidad.",
+   "from": 9573,
+   "to": 9678
+  },
+  {
+   "text": "¿Y qué pasa en tu cerebro cuando cambias tus hábitos?",
+   "from": 9775,
+   "to": 9854
+  },
+  {
+   "text": "Separemos lo inmediato de lo que toma tiempo.",
+   "from": 9854,
+   "to": 9921
+  },
+  {
+   "text": "Algunos efectos son rápidos: tras dormir bien o hacer ejercicio,",
+   "from": 9930,
+   "to": 10032
+  },
+  {
+   "text": "la atención y el ánimo pueden mejorar ese mismo día,",
+   "from": 10032,
+   "to": 10115
+  },
+  {
+   "text": "y estudiar sin interrupciones rinde desde la primera sesión.",
+   "from": 10115,
+   "to": 10211
+  },
+  {
+   "text": "Con semanas de práctica, las conductas repetidas se vuelven más automáticas.",
+   "from": 10220,
+   "to": 10342
+  },
+  {
+   "text": "En un estudio, formar un hábito tomó en promedio unos dos meses,",
+   "from": 10351,
+   "to": 10453
+  },
+  {
+   "text": "pero con enormes diferencias: de semanas a casi un año.",
+   "from": 10453,
+   "to": 10542
+  },
+  {
+   "text": "Así que no: el cerebro no se reinicia en 21 días.",
+   "from": 10551,
+   "to": 10638
+  },
+  {
+   "text": "Con meses de práctica,",
+   "from": 10668,
+   "to": 10704
+  },
+  {
+   "text": "los circuitos que más usas pueden volverse más eficientes:",
+   "from": 10704,
+   "to": 10799
+  },
+  {
+   "text": "la señal viaja más coordinada y la tarea cuesta menos esfuerzo.",
+   "from": 10799,
+   "to": 10902
+  },
+  {
+   "text": "Incluso se han medido cambios estructurales en",
+   "from": 10911,
+   "to": 10982
+  },
+  {
+   "text": "personas que aprendieron malabares durante tres meses,",
+   "from": 10982,
+   "to": 11066
+  },
+  {
+   "text": "y que en parte se revirtieron al dejar de practicar.",
+   "from": 11066,
+   "to": 11147
+  },
+  {
+   "text": "Con el repaso, la memoria se estabiliza; con menos interrupciones,",
+   "from": 11156,
+   "to": 11258
+  },
+  {
+   "text": "la atención se sostiene;",
+   "from": 11258,
+   "to": 11295
+  },
+  {
+   "text": "y las rutinas reducen la lucha constante contra las tentaciones.",
+   "from": 11295,
+   "to": 11393
+  },
+  {
+   "text": "Eso sí: los cambios varían mucho entre personas,",
+   "from": 11402,
+   "to": 11476
+  },
+  {
+   "text": "y no hay un plazo exacto para todos.",
+   "from": 11476,
+   "to": 11531
+  },
+  {
+   "text": "Veamos un ejemplo: dos estudiantes, el mismo examen, dos rutinas.",
+   "from": 11628,
+   "to": 11733
+  },
+  {
+   "text": "El estudiante A duerme cinco horas, revisa TikTok cada pocos minutos,",
+   "from": 11742,
+   "to": 11852
+  },
+  {
+   "text": "estudia entre notificaciones y memoriza todo la noche anterior.",
+   "from": 11852,
+   "to": 11953
+  },
+  {
+   "text": "Probablemente llegue cansado y disperso. Siente que se lo sabía,",
+   "from": 11962,
+   "to": 12066
+  },
+  {
+   "text": "pero le cuesta recordarlo, y en pocos días olvida gran parte.",
+   "from": 12066,
+   "to": 12165
+  },
+  {
+   "text": "La estudiante B duerme lo suficiente, hace ejercicio,",
+   "from": 12174,
+   "to": 12259
+  },
+  {
+   "text": "deja el celular lejos y estudia con preguntas de práctica repartidas en varios días.",
+   "from": 12259,
+   "to": 12394
+  },
+  {
+   "text": "Lo esperable es que sostenga mejor la atención y recuerde más, por más tiempo.",
+   "from": 12403,
+   "to": 12519
+  },
+  {
+   "text": "Pero cada persona es distinta: la salud,",
+   "from": 12528,
+   "to": 12593
+  },
+  {
+   "text": "el contexto y el apoyo también influyen.",
+   "from": 12593,
+   "to": 12659
+  },
+  {
+   "text": "Las buenas rutinas no garantizan resultados, pero aumentan las probabilidades.",
+   "from": 12659,
+   "to": 12786
+  },
+  {
+   "text": "Entonces, ¿por dónde empezar? No intentes cambiarlo todo de golpe.",
+   "from": 12879,
+   "to": 12982
+  },
+  {
+   "text": "Elige un solo hábito: dejar el celular fuera del cuarto al dormir,",
+   "from": 12991,
+   "to": 13098
+  },
+  {
+   "text": "o empezar cada sesión con cinco preguntas de repaso.",
+   "from": 13098,
+   "to": 13182
+  },
+  {
+   "text": "Hazlo pequeño y a la misma hora. Cuando sea automático, suma otro.",
+   "from": 13191,
+   "to": 13295
+  },
+  {
+   "text": "Si un día fallas, retoma al siguiente:",
+   "from": 13304,
+   "to": 13363
+  },
+  {
+   "text": "la constancia pesa más que la perfección.",
+   "from": 13363,
+   "to": 13427
+  },
+  {
+   "text": "Tu cerebro conserva su capacidad de adaptarse a lo largo de la vida.",
+   "from": 13460,
+   "to": 13567
+  },
+  {
+   "text": "Tus hábitos no determinan para siempre tu inteligencia,",
+   "from": 13576,
+   "to": 13663
+  },
+  {
+   "text": "pero sí pueden facilitar o dificultar las condiciones que tu cerebro necesita para aprender.",
+   "from": 13663,
+   "to": 13808
+  },
+  {
+   "text": "Cada día de práctica es una nueva oportunidad.",
+   "from": 13817,
+   "to": 13892
+  }
+ ]
+}

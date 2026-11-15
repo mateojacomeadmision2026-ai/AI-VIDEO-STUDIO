@@ -1,0 +1,5 @@
+node_modules/
+out/
+narration/.cache/
+tools/models/
+*.log

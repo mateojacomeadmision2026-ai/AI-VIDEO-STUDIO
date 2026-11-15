@@ -1,0 +1,35 @@
+{
+  "name": "neuroplasticidad-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video educativo (Remotion + Three.js): Neuroplasticidad y el cerebro del estudiante",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Neuroplasticidad out/neuroplasticidad.mp4",
+    "still": "remotion still Neuroplasticidad out/still.png",
+    "tts": "python3 tools/tts.py",
+    "music": "python3 tools/music.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/space-grotesk": "^5.2.10",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.543",
+    "@remotion/fonts": "^4.0.543",
+    "@remotion/google-fonts": "^4.0.543",
+    "@remotion/three": "^4.0.543",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "^4.0.543",
+    "simplex-noise": "^4.0.3",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.543",
+    "@remotion/renderer": "^4.0.543",
+    "@types/react": "^19.2.2",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3"
+  }
+}
