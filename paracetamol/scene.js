@@ -424,7 +424,8 @@ function scene2(t) {
 
   // panel derecho
   const X = 1120;
-  const pA = 1 - seg(t, 19.6, 20.6);
+  const qa = win(n, 14.6, 19.0, 0.5);
+  const pA = (1 - seg(t, 19.6, 20.6)) * (1 - qa);
   text('Paracetamol', X, 330, { size: 84, weight: 700, alpha: sego(t, 1.2, 2.4) * pA, color: '#fff' });
   text('también llamado acetaminofén', X, 385, { size: 32, weight: 300, alpha: sego(n, 2.0, 3.0) * pA, color: DIM });
   // fórmula tecleada
@@ -445,7 +446,6 @@ function scene2(t) {
     text(`× ${cnt}`, X + 330, y + 11, { size: 30, weight: 600, font: 'JetBrains Mono', color: ACC, alpha: a });
   });
   // pregunta
-  const qa = win(n, 14.6, 19.0, 0.5);
   if (qa > 0) {
     ctx.save(); ctx.globalAlpha = qa * 0.85; ctx.fillStyle = 'rgba(2,8,18,0.7)'; rrect(X - 30, 250, 700, 520, 24); ctx.fill(); ctx.restore();
     text('¿Cómo construimos', X + 320, 470, { size: 58, weight: 300, align: 'center', alpha: qa });
