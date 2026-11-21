@@ -1,0 +1,6 @@
+node_modules/
+build/seg_*.mp4
+build/segs.txt
+build/render.log
+build/video_silent.mp4
+audio/*.wav
