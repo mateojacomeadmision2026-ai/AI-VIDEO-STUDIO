@@ -1,0 +1,22 @@
+{
+  "name": "ai-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI video generation and editing with Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "music": "python3 scripts/generate_music.py public/actua-music.wav",
+    "render:actua": "remotion render Actua renders/actua.mp4 --codec=h264 --crf=18",
+    "still:actua": "remotion still Actua renders/actua-still.png --frame=300"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
