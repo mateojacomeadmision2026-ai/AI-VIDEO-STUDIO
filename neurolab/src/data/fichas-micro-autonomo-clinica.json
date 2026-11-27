@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mic.neurona", "kind": "celula", "nameEs": "Neurona", "nameLa": "Neuronum",
+    "block": "micro", "region": "Tejido nervioso", "level": "basico",
+    "description": "Célula excitable formada por soma (con núcleo y sustancia de Nissl), dendritas (reciben señales) y un axón (conduce potenciales de acción desde el cono axónico hasta los botones terminales). Tipos morfológicos: multipolar (motoneuronas, piramidales), bipolar (retina, epitelio olfatorio), seudounipolar (ganglios de la raíz posterior) y anaxónica.",
+    "function": "Recepción, integración y transmisión de información eléctrica y química.",
+    "histology": "Sustancia de Nissl (retículo endoplasmático rugoso) en soma y dendritas, ausente en el cono axónico. Neurofilamentos y microtúbulos para el transporte axónico anterógrado (cinesina) y retrógrado (dineína).",
+    "embryology": "Derivan del neuroectodermo (tubo neural) o de la cresta neural (neuronas de ganglios periféricos). En su mayoría son posmitóticas.",
+    "clinical": "Degeneración walleriana del axón distal tras una sección; cromatólisis del soma.",
+    "related": ["mic.glia", "mic.mielina", "mic.potencial-accion", "mic.sinapsis"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.glia", "kind": "celula", "nameEs": "Neuroglía", "nameLa": "Neuroglia",
+    "block": "micro", "region": "Tejido nervioso", "level": "basico",
+    "description": "SNC: astrocitos (soporte, homeostasis iónica y de glutamato, BHE, cicatriz glial), oligodendrocitos (mielina de varios axones), microglía (fagocitos residentes, origen mesodérmico/del saco vitelino) y células ependimarias (revisten ventrículos y canal central). SNP: células de Schwann (mielina de un internodo de un solo axón) y células satélite (rodean somas en los ganglios).",
+    "function": "Soporte, aislamiento eléctrico, defensa, regulación sináptica y metabólica.",
+    "histology": "La GFAP es un marcador de astrocitos. Sin tinciones especiales la glía se identifica solo por sus núcleos.",
+    "clinical": "Los gliomas (astrocitoma, glioblastoma, oligodendroglioma) son los tumores primarios cerebrales más frecuentes en el adulto. Schwannoma vestibular.",
+    "related": ["mic.neurona", "mic.mielina", "pro.bhe"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.mielina", "kind": "concepto", "nameEs": "Mielina y nodo de Ranvier", "nameLa": "Myelinum; nodus fibrae nervosae",
+    "block": "micro", "region": "Axones", "level": "intermedio",
+    "description": "Vaina lipoproteica de múltiples capas de membrana glial enrolladas alrededor del axón, interrumpida en los nodos de Ranvier, donde se concentran los canales de Na⁺ dependientes de voltaje.",
+    "function": "Aumenta la resistencia y reduce la capacitancia de la membrana: conducción saltatoria, mucho más rápida y eficiente. La velocidad aumenta con el diámetro y la mielinización (Aα hasta ~120 m/s; fibras C ~0,5–2 m/s).",
+    "histology": "Proteínas: MBP y PLP (SNC); P0 y PMP22 (SNP).",
+    "clinical": "Desmielinización central (esclerosis múltiple) y periférica (síndrome de Guillain-Barré, Charcot-Marie-Tooth tipo 1): conducción lenta o bloqueada.",
+    "related": ["mic.glia", "mic.potencial-accion", "snc.sustancia-blanca"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.potencial-membrana", "kind": "concepto", "nameEs": "Potencial de membrana en reposo", "nameLa": "",
+    "block": "micro", "region": "Membrana neuronal", "level": "intermedio",
+    "description": "Diferencia de potencial de unos −65 a −70 mV (interior negativo) generada por gradientes iónicos (K⁺ alto dentro, Na⁺ y Cl⁻ altos fuera) mantenidos por la Na⁺/K⁺-ATPasa (3 Na⁺ fuera, 2 K⁺ dentro) y por la mayor permeabilidad en reposo al K⁺ (canales de fuga).",
+    "function": "Base de la excitabilidad. Ecuación de Nernst para un ion; ecuación de Goldman-Hodgkin-Katz para varios iones según sus permeabilidades.",
+    "clinical": "Hiperpotasemia: despolariza la membrana en reposo e inactiva canales de Na⁺ (riesgo de arritmias y debilidad).",
+    "related": ["mic.potencial-accion"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.potencial-accion", "kind": "concepto", "nameEs": "Potencial de acción", "nameLa": "",
+    "block": "micro", "region": "Membrana axónica", "level": "intermedio",
+    "description": "Despolarización transitoria «todo o nada» que se inicia en el segmento inicial del axón al alcanzar el umbral (~−55 mV): apertura rápida de canales de Na⁺ (despolarización hasta ~+30/+40 mV), inactivación de Na⁺ y apertura retardada de canales de K⁺ (repolarización), seguida de hiperpolarización posterior. Periodo refractario absoluto (inactivación de Na⁺) y relativo.",
+    "function": "Transmisión de información a distancia sin decremento; la intensidad se codifica por frecuencia.",
+    "clinical": "Tetrodotoxina (bloquea canales de Na⁺), anestésicos locales (bloqueo de Na⁺ dependiente de uso), tetraetilamonio (bloquea K⁺). Canalopatías: algunas epilepsias y miotonías.",
+    "related": ["mic.potencial-membrana", "mic.mielina", "mic.sinapsis"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.sinapsis", "kind": "concepto", "nameEs": "Sinapsis", "nameLa": "Synapsis",
+    "block": "micro", "region": "Unión entre neuronas o neurona-efector", "level": "intermedio",
+    "description": "Química: el potencial de acción abre canales de Ca²⁺ dependientes de voltaje en el botón presináptico → fusión de vesículas (complejo SNARE) → liberación del neurotransmisor en la hendidura (~20 nm) → unión a receptores ionotrópicos (rápidos) o metabotrópicos (acoplados a proteína G) → potencial postsináptico excitador (PPSE) o inhibidor (PPSI) → terminación por recaptación, degradación enzimática o difusión. Eléctrica: uniones en hendidura (conexinas), bidireccionales y casi instantáneas.",
+    "function": "Integración mediante sumación temporal y espacial en el cono axónico.",
+    "clinical": "Toxina botulínica (impide la liberación de ACh al escindir proteínas SNARE), miastenia grave (anticuerpos contra el receptor nicotínico), síndrome de Lambert-Eaton (anticuerpos contra canales de Ca²⁺ presinápticos), inhibidores de acetilcolinesterasa, ISRS.",
+    "related": ["mic.neurotransmisores", "mic.potencial-accion", "mic.plasticidad"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.neurotransmisores", "kind": "concepto", "nameEs": "Neurotransmisores", "nameLa": "",
+    "block": "micro", "region": "Sinapsis", "level": "intermedio",
+    "description": "Aminoácidos: glutamato (principal excitador; receptores AMPA, NMDA, kainato y metabotrópicos), GABA (principal inhibidor del encéfalo; GABA-A canal de Cl⁻, GABA-B metabotrópico) y glicina (inhibidor en médula y tronco). Acetilcolina (placa motora, ganglios autonómicos, parasimpático posganglionar; núcleo basal de Meynert). Monoaminas: dopamina (SNc, área tegmental ventral), noradrenalina (locus coeruleus; simpático posganglionar), serotonina (núcleos del rafe), histamina (hipotálamo tuberomamilar). Neuropéptidos (sustancia P, opioides endógenos), purinas y gases (NO).",
+    "function": "Señalización química; el efecto depende del receptor, no solo del transmisor.",
+    "clinical": "Enfermedad de Parkinson (dopamina), depresión (monoaminas, hipótesis simplificada), Alzheimer (déficit colinérgico; inhibidores de colinesterasa), excitotoxicidad por glutamato en la isquemia; benzodiacepinas (modulan GABA-A); estricnina (antagoniza glicina); tétanos (bloquea liberación de glicina/GABA).",
+    "related": ["mic.sinapsis", "snc.sustancia-negra", "aut.snav"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.reflejos", "kind": "concepto", "nameEs": "Reflejos y arco reflejo", "nameLa": "Reflexus",
+    "block": "micro", "region": "Médula espinal y tronco", "level": "basico",
+    "description": "Arco reflejo: receptor → neurona aferente → centro integrador (una o más sinapsis) → neurona eferente → efector. Reflejo miotático (de estiramiento): monosináptico; huso muscular → fibra Ia → motoneurona α del mismo músculo, con inhibición recíproca del antagonista por interneurona inhibidora. Reflejo tendinoso de Golgi (Ib, inhibición autógena), reflejo flexor de retirada y extensor cruzado (polisinápticos).",
+    "function": "Respuestas automáticas rápidas; exploración de la integridad de raíces, segmentos y vías descendentes.",
+    "clinical": "Reflejos osteotendinosos: bicipital C5–C6, braquiorradial C5–C6, tricipital C7–C8, rotuliano L2–L4, aquíleo S1–S2. Hiporreflexia: lesión del arco (raíz, nervio, motoneurona inferior). Hiperreflexia, clonus y signo de Babinski: lesión de motoneurona superior.",
+    "related": ["snc.sustancia-gris-medular", "via.corticoespinal-lateral"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.plasticidad", "kind": "concepto", "nameEs": "Plasticidad sináptica", "nameLa": "",
+    "block": "micro", "region": "Sinapsis y circuitos", "level": "universitario",
+    "description": "Cambios dependientes de la actividad en la fuerza sináptica y en la estructura de los circuitos. Potenciación a largo plazo (LTP): la despolarización libera el bloqueo de Mg²⁺ del receptor NMDA → entrada de Ca²⁺ → CaMKII → inserción de receptores AMPA; fase tardía con síntesis proteica y cambios estructurales. Depresión a largo plazo (LTD). Plasticidad homeostática y estructural (espinas dendríticas).",
+    "function": "Sustrato celular del aprendizaje y la memoria; recuperación tras lesiones (reorganización cortical).",
+    "clinical": "Base de la rehabilitación tras ictus; los periodos críticos del desarrollo (ambliopía) reflejan plasticidad limitada en el tiempo.",
+    "related": ["mic.sinapsis", "mic.memoria", "snc.hipocampo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.memoria", "kind": "concepto", "nameEs": "Memoria y aprendizaje", "nameLa": "",
+    "block": "micro", "region": "Redes corticosubcorticales", "level": "intermedio",
+    "description": "Memoria declarativa o explícita (episódica y semántica; lóbulo temporal medial, diencéfalo, neocorteza) y no declarativa o implícita (procedimental: ganglios basales y cerebelo; condicionamiento: amígdala y cerebelo; priming: neocorteza). Memoria de trabajo: corteza prefrontal. Fases: codificación, consolidación (el sueño contribuye) y recuperación.",
+    "function": "Adquisición, almacenamiento y evocación de información.",
+    "clinical": "Amnesia anterógrada por lesión hipocampal bilateral o diencefálica (Korsakoff); amnesia retrógrada con gradiente temporal; Alzheimer: afectación precoz de la memoria episódica.",
+    "related": ["snc.hipocampo", "mic.plasticidad", "snc.sistema-limbico"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "mic.desarrollo", "kind": "concepto", "nameEs": "Desarrollo del sistema nervioso", "nameLa": "",
+    "block": "micro", "region": "Embrión y feto", "level": "intermedio",
+    "description": "Inducción de la placa neural por la notocorda (3.ª semana) → pliegues y surco neural → cierre del tubo neural (neuropóro anterior hacia el día 25, posterior hacia el día 27–28) → cresta neural (ganglios sensitivos y autonómicos, células de Schwann, melanocitos, médula suprarrenal). Vesículas encefálicas, proliferación en la zona ventricular, migración radial y tangencial, diferenciación, sinaptogénesis, apoptosis y poda sináptica, mielinización (continúa en la adolescencia).",
+    "function": "Formación del sistema nervioso y de sus circuitos.",
+    "clinical": "Defectos del tubo neural (anencefalia, espina bífida, mielomeningocele) — el ácido fólico periconcepcional reduce el riesgo. Alteraciones de la migración (lisencefalia, heterotopias).",
+    "related": ["snc.encefalo", "snc.medula-espinal", "mic.neurona"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "snp.nervio-espinal", "kind": "nervio-espinal", "nameEs": "Nervio espinal (estructura general)", "nameLa": "Nervus spinalis",
+    "block": "periferico", "region": "Foramen intervertebral", "level": "basico",
+    "description": "Hay 31 pares: 8 cervicales, 12 torácicos, 5 lumbares, 5 sacros y 1 coccígeo. Cada nervio se forma por la unión de la raíz posterior (sensitiva, con ganglio) y la anterior (motora) y se divide en ramo posterior (músculos y piel del dorso), ramo anterior (miembros y pared anterolateral; forma los plexos, salvo T2–T11) y ramo meníngeo; los ramos comunicantes blanco (T1–L2) y gris lo conectan con el tronco simpático.",
+    "relations": "C1–C7 salen por encima de su vértebra homónima; C8 entre C7 y T1; desde T1 todos salen por debajo de su vértebra homónima.",
+    "function": "Nervios mixtos: sensitivos somáticos, motores somáticos y autonómicos.",
+    "histology": "Endoneuro (alrededor de cada fibra), perineuro (fascículos; barrera hematonerviosa) y epineuro (nervio completo).",
+    "clinical": "Distinguir lesión radicular (dermatoma/miotoma) de lesión de nervio periférico (territorio del nervio) y de plexo (varias raíces y nervios).",
+    "related": ["snc.sustancia-gris-medular", "pl.cervical", "pl.braquial", "pl.lumbar", "pl.sacro", "aut.simpatico"],
+    "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "aut.snav", "kind": "concepto", "nameEs": "Sistema nervioso autónomo", "nameLa": "Divisio autonomica systematis nervosi",
+    "block": "autonomo", "region": "SNC y SNP", "level": "basico",
+    "description": "Control involuntario de músculo liso, músculo cardíaco y glándulas mediante una cadena de dos neuronas (preganglionar en el SNC y posganglionar en un ganglio). Divisiones simpática (toracolumbar), parasimpática (craneosacra) y entérica. Control central por hipotálamo, tronco y corteza límbica/insular.",
+    "function": "Homeostasis: frecuencia cardíaca, tono vascular, respiración, digestión, micción, termorregulación, función sexual.",
+    "clinical": "Disautonomías (hipotensión ortostática neurogénica, neuropatía diabética autonómica), síndrome de Horner, disreflexia autonómica en lesiones medulares por encima de T6.",
+    "related": ["aut.simpatico", "aut.parasimpatico", "aut.enterico", "snc.hipotalamo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "aut.simpatico", "kind": "concepto", "nameEs": "División simpática", "nameLa": "Pars sympathica",
+    "block": "autonomo", "region": "Toracolumbar (T1–L2)", "level": "intermedio",
+    "description": "Neuronas preganglionares en el núcleo intermediolateral (asta lateral) de T1–L2 → raíz anterior → ramo comunicante blanco → tronco simpático (ganglios paravertebrales: cervical superior, medio, cervicotorácico/estrellado, torácicos, lumbares, sacros) o nervios esplácnicos → ganglios prevertebrales (celíaco, mesentérico superior e inferior) → posganglionares (ramo comunicante gris a nervios espinales). Médula suprarrenal: equivalente a un ganglio (secreta adrenalina).",
+    "function": "Respuesta de «lucha o huida»: midriasis, taquicardia, broncodilatación, vasoconstricción cutánea y esplácnica, glucogenólisis, inhibición digestiva, sudoración.",
+    "histology": "Preganglionares cortas (mielinizadas, ACh, nicotínico); posganglionares largas (amielínicas, noradrenalina; excepto glándulas sudoríparas: ACh muscarínico).",
+    "clinical": "Síndrome de Horner (lesión de la vía óculo-simpática en cualquiera de sus tres neuronas): ptosis leve, miosis, anhidrosis ipsilateral. Simpatectomía en hiperhidrosis.",
+    "related": ["aut.snav", "aut.parasimpatico", "snp.nervio-espinal"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "aut.parasimpatico", "kind": "concepto", "nameEs": "División parasimpática", "nameLa": "Pars parasympathica",
+    "block": "autonomo", "region": "Craneosacra", "level": "intermedio",
+    "description": "Craneal: III (Edinger-Westphal → ganglio ciliar → pupila y músculo ciliar), VII (salivatorio superior → ganglios pterigopalatino y submandibular), IX (salivatorio inferior → ganglio ótico → parótida), X (núcleo motor dorsal y ambiguo → ganglios intramurales de vísceras torácicas y abdominales). Sacra: S2–S4 → nervios esplácnicos pélvicos → colon descendente, recto, vejiga, órganos genitales.",
+    "function": "Respuesta de «reposo y digestión»: miosis, acomodación, bradicardia, broncoconstricción, secreción y motilidad digestiva, micción (detrusor), erección.",
+    "histology": "Preganglionares largas; posganglionares cortas en ganglios cercanos o dentro del órgano; ACh en ambas sinapsis (nicotínico en el ganglio, muscarínico en el efector).",
+    "clinical": "Atropina (antagonista muscarínico): midriasis, taquicardia, sequedad. Vejiga neurógena en lesiones sacras o de la cola de caballo.",
+    "related": ["aut.snav", "nc.III", "nc.VII", "nc.IX", "nc.X", "snc.cono-medular"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "aut.enterico", "kind": "concepto", "nameEs": "Sistema nervioso entérico", "nameLa": "Systema nervosum entericum",
+    "block": "autonomo", "region": "Pared del tubo digestivo", "level": "universitario",
+    "description": "Red de ~100–500 millones de neuronas (cifras citadas en la literatura con amplia variación) organizada en el plexo mientérico (de Auerbach, entre las capas musculares: motilidad) y el plexo submucoso (de Meissner: secreción y flujo sanguíneo local). Puede funcionar de forma autónoma, modulado por simpático y parasimpático.",
+    "function": "Reflejo peristáltico, secreción, absorción y control vascular intestinal.",
+    "embryology": "Deriva de la cresta neural vagal y sacra que coloniza el intestino en sentido craneocaudal.",
+    "clinical": "Enfermedad de Hirschsprung (aganglionosis congénita del colon distal), acalasia (pérdida de neuronas inhibitorias del plexo mientérico esofágico), enfermedad de Chagas.",
+    "related": ["aut.snav", "aut.parasimpatico", "nc.X"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "cli.ictus", "kind": "concepto", "nameEs": "Ictus (accidente cerebrovascular)", "nameLa": "",
+    "block": "clinica", "region": "Circulación cerebral", "level": "intermedio",
+    "description": "Déficit neurológico focal de instauración brusca por isquemia (~80–85 %) o hemorragia (intraparenquimatosa o subaracnoidea). La localización del déficit permite inferir el territorio vascular: ACM (facio-braquial contralateral, afasia o negligencia), ACA (crural contralateral), ACP (hemianopsia), lagunar (motor puro, sensitivo puro), vertebrobasilar (síndromes cruzados, ataxia, diplopía).",
+    "function": "Correlación anatomoclínica educativa.",
+    "clinical": "Contenido educativo: el diagnóstico real requiere valoración urgente y neuroimagen. «El tiempo es cerebro»: ante síntomas sugestivos se debe activar a los servicios de emergencia.",
+    "related": ["vas.acm", "vas.aca", "vas.acp", "vas.vertebrobasilar", "snc.capsula-interna"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "cli.epilepsia", "kind": "concepto", "nameEs": "Epilepsia", "nameLa": "",
+    "block": "clinica", "region": "Corteza cerebral", "level": "intermedio",
+    "description": "Enfermedad caracterizada por predisposición a crisis epilépticas recurrentes no provocadas, debidas a actividad neuronal excesiva e hipersincrónica. Crisis de inicio focal (con o sin alteración de la conciencia; pueden evolucionar a bilaterales tónico-clónicas), generalizado o desconocido.",
+    "function": "La semiología de la crisis orienta a la región de inicio: motora focal (giro precentral), sensitiva (poscentral), visual (occipital), auras epigástricas y automatismos (temporal mesial).",
+    "clinical": "Contenido educativo. Causas: genéticas, estructurales (esclerosis mesial temporal, malformaciones, tumores, cicatrices), metabólicas, infecciosas, inmunes. Una crisis de más de 5 minutos es una urgencia (estado epiléptico).",
+    "related": ["snc.hipocampo", "snc.lobulo-temporal", "mic.neurotransmisores"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "cli.neurodegenerativas", "kind": "concepto", "nameEs": "Enfermedades neurodegenerativas", "nameLa": "",
+    "block": "clinica", "region": "SNC", "level": "intermedio",
+    "description": "Pérdida progresiva de poblaciones neuronales selectivas con agregados proteicos. Alzheimer (placas de β-amiloide y ovillos de tau; hipocampo y corteza asociativa: memoria episódica). Parkinson (α-sinucleína, cuerpos de Lewy; SNc: bradicinesia, rigidez, temblor de reposo). Huntington (expansión CAG en HTT; caudado: corea, alteraciones cognitivas y psiquiátricas; herencia autosómica dominante). Esclerosis lateral amiotrófica (TDP-43 en la mayoría; motoneurona superior e inferior). Demencia frontotemporal.",
+    "function": "Correlación entre la localización de la degeneración y los síntomas.",
+    "clinical": "Contenido educativo; el diagnóstico es clínico con apoyo de pruebas complementarias.",
+    "related": ["snc.hipocampo", "snc.sustancia-negra", "snc.caudado", "via.corticoespinal-lateral"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  }
+]

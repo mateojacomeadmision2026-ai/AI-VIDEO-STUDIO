@@ -1,0 +1,172 @@
+[
+  {
+    "id": "via.columna-dorsal-lemnisco-medial", "nameEs": "Vía de la columna dorsal–lemnisco medial", "nameLa": "Fasciculus gracilis et cuneatus; lemniscus medialis",
+    "direction": "ascendente", "modality": "Tacto discriminativo, vibración, propiocepción consciente (sensibilidad epicrítica)",
+    "receptors": "Corpúsculos de Meissner y Pacini, discos de Merkel, husos musculares, órganos tendinosos",
+    "neurons": [
+      { "order": 1, "soma": "Ganglio de la raíz posterior", "axon": "Asciende IPSILATERAL por el fascículo grácil (miembro inferior, medial) o cuneiforme (miembro superior, desde T6 hacia arriba, lateral)" },
+      { "order": 2, "soma": "Núcleos grácil y cuneiforme (bulbo caudal)", "axon": "Fibras arcuatas internas que DECUSAN en el bulbo → lemnisco medial contralateral" },
+      { "order": 3, "soma": "Núcleo ventral posterolateral (VPL) del tálamo", "axon": "Brazo posterior de la cápsula interna → corteza somatosensorial primaria (giro poscentral, áreas 3, 1, 2)" }
+    ],
+    "decussation": { "level": "bulbo", "structure": "Decusación sensitiva (fibras arcuatas internas) en el bulbo" },
+    "funiculus": "Funículo posterior",
+    "course": ["Raíz posterior", "Funículo posterior ipsilateral", "Núcleos grácil/cuneiforme", "Decusación en el bulbo", "Lemnisco medial", "Tálamo VPL", "Cápsula interna", "Giro poscentral"],
+    "termination": "Corteza somatosensorial primaria",
+    "somatotopy": "En la médula: grácil (sacro-lumbar) medial, cuneiforme (torácico alto-cervical) lateral. En el giro poscentral: homúnculo con miembro inferior en la cara medial.",
+    "lesion": "Médula: pérdida IPSILATERAL de vibración y propiocepción por debajo de la lesión (Romberg positivo). Por encima de la decusación (tronco alto, tálamo, cápsula, corteza): pérdida CONTRALATERAL.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.espinotalamica", "nameEs": "Vía espinotalámica (sistema anterolateral)", "nameLa": "Tractus spinothalamicus",
+    "direction": "ascendente", "modality": "Dolor, temperatura, tacto grosero (protopático) y presión",
+    "receptors": "Terminaciones nerviosas libres (nociceptores, termorreceptores)",
+    "neurons": [
+      { "order": 1, "soma": "Ganglio de la raíz posterior", "axon": "Entra por la raíz posterior, puede ascender o descender 1–2 segmentos por el tracto posterolateral (de Lissauer)" },
+      { "order": 2, "soma": "Asta posterior (láminas I y V)", "axon": "DECUSA por la comisura blanca anterior en 1–2 segmentos → funículo lateral/anterior contralateral → asciende como lemnisco espinal" },
+      { "order": 3, "soma": "Núcleo VPL del tálamo (y núcleos intralaminares)", "axon": "Cápsula interna → giro poscentral; otras proyecciones a ínsula y corteza cingulada" }
+    ],
+    "decussation": { "level": "medula-segmentaria", "structure": "Comisura blanca anterior, 1–2 segmentos por encima del nivel de entrada" },
+    "funiculus": "Funículo lateral y anterior (anterolateral)",
+    "course": ["Raíz posterior", "Tracto de Lissauer", "Asta posterior", "Comisura blanca anterior (decusación)", "Funículo anterolateral contralateral", "Lemnisco espinal en el tronco", "Tálamo VPL", "Corteza somatosensorial"],
+    "termination": "Corteza somatosensorial primaria, ínsula, cingulado",
+    "somatotopy": "En la médula, las fibras sacras quedan laterales y las cervicales mediales (respeto sacro en lesiones centromedulares).",
+    "lesion": "Médula: pérdida CONTRALATERAL de dolor y temperatura comenzando 1–2 segmentos por debajo de la lesión. Siringomielia (lesión de la comisura): pérdida bilateral «en esclavina» limitada a los segmentos afectados. Tronco/tálamo: pérdida contralateral.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.espinocerebelosa-posterior", "nameEs": "Tracto espinocerebeloso posterior", "nameLa": "Tractus spinocerebellaris posterior",
+    "direction": "ascendente", "modality": "Propiocepción inconsciente del tronco y miembro inferior",
+    "neurons": [
+      { "order": 1, "soma": "Ganglio de la raíz posterior", "axon": "Asta posterior" },
+      { "order": 2, "soma": "Núcleo dorsal (columna de Clarke), C8–L2/L3", "axon": "Asciende IPSILATERAL por el funículo lateral → pedúnculo cerebeloso inferior" }
+    ],
+    "decussation": { "level": "ninguna", "structure": "No decusa" },
+    "funiculus": "Funículo lateral (periferia posterior)",
+    "course": ["Raíz posterior", "Núcleo dorsal de Clarke", "Funículo lateral ipsilateral", "Pedúnculo cerebeloso inferior", "Corteza del vermis y paravermis"],
+    "termination": "Cerebelo ipsilateral (espinocerebelo)",
+    "lesion": "Ataxia IPSILATERAL del miembro inferior sin pérdida de la propiocepción consciente.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.espinocerebelosa-anterior", "nameEs": "Tracto espinocerebeloso anterior", "nameLa": "Tractus spinocerebellaris anterior",
+    "direction": "ascendente", "modality": "Propiocepción inconsciente y actividad de interneuronas del miembro inferior",
+    "neurons": [
+      { "order": 1, "soma": "Ganglio de la raíz posterior", "axon": "Asta posterior" },
+      { "order": 2, "soma": "Células del borde del asta anterior (lumbosacras)", "axon": "Cruza en la médula, asciende y entra por el pedúnculo cerebeloso superior, donde vuelve a cruzar" }
+    ],
+    "decussation": { "level": "doble", "structure": "Cruza en la médula y recruza en el cerebelo: efecto neto ipsilateral" },
+    "funiculus": "Funículo lateral (periferia anterior)",
+    "course": ["Raíz posterior", "Células del borde", "Comisura blanca anterior", "Funículo lateral contralateral", "Pedúnculo cerebeloso superior", "Recruce en el cerebelo"],
+    "termination": "Cerebelo ipsilateral al origen (efecto neto)",
+    "lesion": "Contribuye a ataxia del miembro inferior ipsilateral (efecto neto).",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.trigeminotalamica", "nameEs": "Vía trigeminotalámica", "nameLa": "Tractus trigeminothalamicus",
+    "direction": "ascendente", "modality": "Tacto, dolor y temperatura de la cara",
+    "neurons": [
+      { "order": 1, "soma": "Ganglio trigeminal", "axon": "Raíz sensitiva del V; las fibras de dolor y temperatura descienden ipsilaterales por el tracto espinal del trigémino" },
+      { "order": 2, "soma": "Núcleo sensitivo principal (tacto) y núcleo espinal (dolor/temperatura)", "axon": "Cruzan en el tronco y ascienden como lemnisco trigeminal" },
+      { "order": 3, "soma": "Núcleo ventral posteromedial (VPM) del tálamo", "axon": "Cápsula interna → porción lateral del giro poscentral" }
+    ],
+    "decussation": { "level": "bulbo", "structure": "Cruce en el tronco a la altura del núcleo de origen (bulbo/protuberancia)" },
+    "course": ["Ganglio trigeminal", "Tracto espinal del V (ipsilateral)", "Núcleo espinal / principal", "Cruce en el tronco", "Lemnisco trigeminal", "Tálamo VPM", "Giro poscentral (cara)"],
+    "termination": "Área facial de la corteza somatosensorial primaria",
+    "lesion": "Lesión del tracto/núcleo espinal (bulbo lateral): pérdida IPSILATERAL de dolor y temperatura facial. Por encima del cruce (tálamo, cápsula, corteza): pérdida CONTRALATERAL facial.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.corticoespinal-lateral", "nameEs": "Tracto corticoespinal lateral", "nameLa": "Tractus corticospinalis lateralis",
+    "direction": "descendente", "modality": "Control motor voluntario fino de la musculatura distal (motoneurona superior)",
+    "neurons": [
+      { "order": 1, "soma": "Corteza motora primaria (área 4; células piramidales, incluidas las de Betz), premotora (6) y parietal", "axon": "Corona radiada → brazo posterior de la cápsula interna → pilares cerebrales (3/5 medios) → porción basilar de la protuberancia → pirámides bulbares → DECUSACIÓN PIRAMIDAL (≈85–90 %) → funículo lateral contralateral" },
+      { "order": 2, "soma": "Motoneurona inferior (α) del asta anterior, o interneuronas", "axon": "Raíz anterior → nervio periférico → músculo esquelético" }
+    ],
+    "decussation": { "level": "bulbo-caudal", "structure": "Decusación de las pirámides, unión bulbomedular" },
+    "funiculus": "Funículo lateral",
+    "course": ["Corteza motora", "Corona radiada", "Cápsula interna (brazo posterior)", "Pedúnculo cerebral", "Base de la protuberancia", "Pirámide bulbar", "Decusación piramidal", "Funículo lateral contralateral", "Asta anterior"],
+    "termination": "Motoneuronas del asta anterior de todos los niveles medulares",
+    "somatotopy": "Corteza: homúnculo motor (miembro inferior en la cara medial, mano y cara en la convexidad). Cápsula interna: cara anterior → miembro superior → miembro inferior posterior.",
+    "lesion": "Por encima de la decusación (corteza, cápsula, mesencéfalo, protuberancia, bulbo rostral): debilidad CONTRALATERAL de motoneurona superior (espasticidad, hiperreflexia, Babinski). Por debajo (médula): debilidad IPSILATERAL por debajo de la lesión. Fase aguda: puede haber flacidez e hiporreflexia (shock medular).",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.corticoespinal-anterior", "nameEs": "Tracto corticoespinal anterior", "nameLa": "Tractus corticospinalis anterior",
+    "direction": "descendente", "modality": "Control motor de la musculatura axial y proximal",
+    "neurons": [
+      { "order": 1, "soma": "Corteza motora", "axon": "≈10–15 % de las fibras que NO cruzan en las pirámides → funículo anterior ipsilateral → la mayoría cruza por la comisura blanca anterior en el segmento de destino" },
+      { "order": 2, "soma": "Motoneurona inferior del asta anterior (grupo medial)", "axon": "Raíz anterior → músculos axiales" }
+    ],
+    "decussation": { "level": "medula-segmentaria", "structure": "Comisura blanca anterior en el segmento de terminación (inervación axial en gran parte bilateral)" },
+    "funiculus": "Funículo anterior",
+    "course": ["Corteza motora", "Cápsula interna", "Pirámide (no decusa)", "Funículo anterior ipsilateral", "Cruce segmentario", "Asta anterior medial"],
+    "termination": "Segmentos cervicales y torácicos altos",
+    "lesion": "Déficits axiales leves por inervación bilateral.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.corticobulbar", "nameEs": "Tracto corticonuclear (corticobulbar)", "nameLa": "Tractus corticonuclearis",
+    "direction": "descendente", "modality": "Control motor voluntario de los núcleos motores de los pares craneales",
+    "neurons": [
+      { "order": 1, "soma": "Corteza motora, región de la cara (porción lateral del giro precentral)", "axon": "Rodilla de la cápsula interna → tronco → núcleos motores de los pares craneales, en su mayoría de forma BILATERAL" },
+      { "order": 2, "soma": "Núcleos motores de los pares craneales (V, VII, IX–X ambiguo, XI, XII)", "axon": "Nervio craneal correspondiente" }
+    ],
+    "decussation": { "level": "bilateral", "structure": "Proyección mayoritariamente bilateral; la porción inferior del núcleo facial y, en parte, el hipogloso reciben sobre todo fibras contralaterales" },
+    "course": ["Corteza motora (cara)", "Rodilla de la cápsula interna", "Pedúnculo cerebral", "Núcleos motores del tronco"],
+    "termination": "Núcleos motores de los pares craneales",
+    "lesion": "Lesión unilateral: debilidad de la hemicara INFERIOR CONTRALATERAL con frente respetada; lengua desviada hacia el lado débil (contralateral a la lesión). Lesiones bilaterales: parálisis seudobulbar.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.rubroespinal", "nameEs": "Tracto rubroespinal", "nameLa": "Tractus rubrospinalis",
+    "direction": "descendente", "modality": "Facilitación de flexores del miembro superior",
+    "neurons": [
+      { "order": 1, "soma": "Núcleo rojo (porción magnocelular), mesencéfalo", "axon": "Decusa en la decusación tegmental ventral → funículo lateral contralateral" },
+      { "order": 2, "soma": "Interneuronas/motoneuronas cervicales", "axon": "Músculos flexores" }
+    ],
+    "decussation": { "level": "mesencefalo", "structure": "Decusación tegmental ventral" },
+    "course": ["Núcleo rojo", "Decusación tegmental ventral", "Funículo lateral contralateral"],
+    "termination": "Médula cervical",
+    "lesion": "Relevancia limitada en humanos; implicado clásicamente en la postura de decorticación (lesión por encima del núcleo rojo).",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.vestibuloespinal", "nameEs": "Tracto vestibuloespinal lateral", "nameLa": "Tractus vestibulospinalis lateralis",
+    "direction": "descendente", "modality": "Facilitación de extensores antigravitatorios; equilibrio postural",
+    "neurons": [
+      { "order": 1, "soma": "Núcleo vestibular lateral (de Deiters)", "axon": "Desciende IPSILATERAL por el funículo anterior" },
+      { "order": 2, "soma": "Motoneuronas e interneuronas de todos los niveles", "axon": "Músculos extensores" }
+    ],
+    "decussation": { "level": "ninguna", "structure": "Ipsilateral" },
+    "course": ["Núcleo vestibular lateral", "Funículo anterior ipsilateral", "Asta anterior"],
+    "termination": "Toda la médula",
+    "lesion": "Implicado en la postura de descerebración (lesión por debajo del núcleo rojo con vestibuloespinal intacto).",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.reticuloespinal", "nameEs": "Tractos reticuloespinales", "nameLa": "Tractus reticulospinales",
+    "direction": "descendente", "modality": "Control postural, tono y locomoción",
+    "neurons": [
+      { "order": 1, "soma": "Formación reticular pontina (medial) y bulbar", "axon": "Pontino: ipsilateral por el funículo anterior. Bulbar: bilateral por el funículo lateral" },
+      { "order": 2, "soma": "Interneuronas/motoneuronas", "axon": "Musculatura axial y proximal" }
+    ],
+    "decussation": { "level": "ninguna", "structure": "Principalmente ipsilateral (el bulbar es parcialmente bilateral)" },
+    "course": ["Formación reticular", "Funículos anterior y lateral", "Asta anterior"],
+    "termination": "Toda la médula",
+    "lesion": "Alteraciones del tono postural.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "via.tectoespinal", "nameEs": "Tracto tectoespinal", "nameLa": "Tractus tectospinalis",
+    "direction": "descendente", "modality": "Orientación refleja de cabeza y cuello ante estímulos visuales y auditivos",
+    "neurons": [
+      { "order": 1, "soma": "Colículo superior", "axon": "Decusa en la decusación tegmental dorsal → funículo anterior contralateral" },
+      { "order": 2, "soma": "Motoneuronas cervicales", "axon": "Musculatura cervical" }
+    ],
+    "decussation": { "level": "mesencefalo", "structure": "Decusación tegmental dorsal" },
+    "course": ["Colículo superior", "Decusación tegmental dorsal", "Funículo anterior contralateral", "Médula cervical"],
+    "termination": "Médula cervical",
+    "lesion": "Sin síndrome clínico aislado característico.",
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  }
+]

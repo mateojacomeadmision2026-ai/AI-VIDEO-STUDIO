@@ -1,0 +1,203 @@
+[
+  {
+    "id": "l.intro", "title": "Organización general del sistema nervioso", "level": "basico", "block": "central", "minutes": 10,
+    "summary": "Divisiones del sistema nervioso, sustancia gris y blanca, y vocabulario de orientación y planos de corte.",
+    "objectives": ["Distinguir SNC y SNP, y división somática y autónoma", "Usar los términos rostral, caudal, dorsal, ventral, ipsilateral y contralateral", "Reconocer los planos axial, sagital y coronal"],
+    "sections": [
+      { "heading": "Divisiones", "body": ["El sistema nervioso central (SNC) está formado por el encéfalo y la médula espinal. El sistema nervioso periférico (SNP) incluye los 12 pares craneales, los 31 pares espinales, sus ganglios y plexos.", "Funcionalmente se distingue una división somática (relación con el medio, músculo esquelético) y una división autónoma (vísceras, músculo liso y cardíaco, glándulas), con sus porciones simpática, parasimpática y entérica."], "fichas": ["snc.encefalo", "snc.medula-espinal", "snp.nervio-espinal", "aut.snav"] },
+      { "heading": "Sustancia gris y blanca", "body": ["La sustancia gris contiene somas neuronales, dendritas y sinapsis; la blanca, sobre todo axones mielinizados. En el encéfalo la corteza es gris y externa; en la médula la gris es central (en forma de «H») y la blanca periférica.", "Un núcleo es una agrupación de somas en el SNC; un ganglio, en el SNP. Un tracto o fascículo es un haz de axones en el SNC; un nervio, en el SNP."] },
+      { "heading": "Orientación y planos", "body": ["En el encéfalo, el eje se acoda a la altura del diencéfalo-mesencéfalo: «dorsal» en el cerebro equivale a superior, mientras que en el tronco y la médula equivale a posterior.", "Plano axial (horizontal/transversal), sagital (divide en derecha e izquierda; mediosagital en la línea media) y coronal (frontal). Ipsilateral: mismo lado; contralateral: lado opuesto. Estos términos son clave para entender decusaciones y lesiones."] }
+    ],
+    "labs": ["cortes"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.neurona-glia", "title": "Neuronas, glía y mielina", "level": "basico", "block": "micro", "minutes": 12,
+    "summary": "Estructura de la neurona, tipos de glía y función de la mielina.",
+    "objectives": ["Describir las partes de una neurona", "Asociar cada célula glial con su función", "Explicar la conducción saltatoria"],
+    "sections": [
+      { "heading": "La neurona", "body": ["Soma, dendritas y axón. El cono axónico y el segmento inicial tienen la mayor densidad de canales de Na⁺: allí se inicia el potencial de acción.", "Según el número de prolongaciones: multipolares (la mayoría), bipolares (retina, olfato) y seudounipolares (ganglios sensitivos)."], "fichas": ["mic.neurona"] },
+      { "heading": "La glía", "body": ["En el SNC: astrocitos, oligodendrocitos, microglía y ependimocitos. En el SNP: células de Schwann y satélite.", "Un oligodendrocito mieliniza segmentos de varios axones; una célula de Schwann mieliniza un solo internodo de un axón y favorece la regeneración periférica."], "fichas": ["mic.glia"] },
+      { "heading": "Mielina", "body": ["La mielina aísla el axón y concentra los canales de Na⁺ en los nodos de Ranvier: el impulso «salta» de nodo en nodo, aumentando la velocidad y ahorrando energía.", "Histología: en las preparaciones de rutina la mielina se disuelve y aparece como espacio claro; las imágenes de microscopía reales no están incluidas en esta app (consulta recursos externos con licencia adecuada)."], "fichas": ["mic.mielina"] }
+    ],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.potencial", "title": "Potencial de membrana y potencial de acción", "level": "intermedio", "block": "micro", "minutes": 15,
+    "summary": "Bases iónicas del reposo y del potencial de acción, con el modelo de Hodgkin-Huxley.",
+    "objectives": ["Calcular un potencial de equilibrio con la ecuación de Nernst", "Describir las fases del potencial de acción", "Predecir el efecto de TTX y TEA"],
+    "sections": [
+      { "heading": "Reposo", "body": ["El interior de la neurona es negativo (~−70 mV) porque en reposo la membrana es mucho más permeable al K⁺, que tiende a salir siguiendo su gradiente químico, mantenido por la bomba Na⁺/K⁺.", "Nernst: E = (RT/zF)·ln([ion]ext/[ion]int). A 37 °C, con K⁺ext = 5 mM y K⁺int = 140 mM, E_K ≈ −89 mV."], "fichas": ["mic.potencial-membrana"] },
+      { "heading": "El potencial de acción", "body": ["Al alcanzar el umbral se abren los canales de Na⁺ (retroalimentación positiva) y el potencial se acerca a E_Na. Después, la inactivación de Na⁺ y la apertura de canales de K⁺ repolarizan e hiperpolarizan la membrana.", "El periodo refractario absoluto impide la sumación de potenciales de acción y garantiza la propagación unidireccional."], "fichas": ["mic.potencial-accion"] },
+      { "heading": "Modelo de Hodgkin-Huxley", "body": ["En el laboratorio de potencial de acción se resuelven numéricamente las ecuaciones de Hodgkin y Huxley (1952) para el axón gigante de calamar. Sus valores (reposo ≈ −65 mV) difieren de una neurona humana: es un modelo didáctico."] }
+    ],
+    "labs": ["potencial"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.sinapsis", "title": "Sinapsis y neurotransmisores", "level": "intermedio", "block": "micro", "minutes": 14,
+    "summary": "Secuencia de la transmisión sináptica química, receptores y fármacos que la modifican.",
+    "objectives": ["Ordenar los pasos de la transmisión sináptica", "Diferenciar receptores ionotrópicos y metabotrópicos", "Relacionar toxinas y fármacos con su diana"],
+    "sections": [
+      { "heading": "Secuencia", "body": ["Potencial de acción → entrada de Ca²⁺ → exocitosis → unión al receptor → PPSE/PPSI → terminación de la señal.", "La neurona postsináptica integra miles de entradas: sumación espacial (varias sinapsis a la vez) y temporal (la misma sinapsis repetidamente)."], "fichas": ["mic.sinapsis"] },
+      { "heading": "Neurotransmisores", "body": ["Glutamato y GABA son los principales excitador e inhibidor del encéfalo; la glicina, inhibidora en médula y tronco. La acetilcolina actúa en la placa motora y en el sistema autónomo.", "Los sistemas monoaminérgicos se originan en núcleos del tronco y del mesencéfalo y proyectan ampliamente."], "fichas": ["mic.neurotransmisores"] }
+    ],
+    "labs": ["sinapsis"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.hemisferios", "title": "Hemisferios, lóbulos y áreas funcionales", "level": "basico", "block": "central", "minutes": 15,
+    "summary": "Surcos principales, lóbulos y localización de las áreas motoras, sensitivas y del lenguaje.",
+    "objectives": ["Localizar los surcos central y lateral", "Nombrar los lóbulos y su función principal", "Situar M1, S1, V1, A1, Broca y Wernicke"],
+    "sections": [
+      { "heading": "Surcos y lóbulos", "body": ["El surco central separa el lóbulo frontal del parietal; el surco lateral separa el temporal de los anteriores y oculta la ínsula; el surco parietooccipital marca el límite posterior en la cara medial.", "Seis lóbulos: frontal, parietal, temporal, occipital, insular y límbico (cara medial)."], "fichas": ["snc.surco-central", "snc.surco-lateral", "snc.lobulo-frontal", "snc.lobulo-parietal", "snc.lobulo-temporal", "snc.lobulo-occipital", "snc.insula"] },
+      { "heading": "Áreas primarias", "body": ["Giro precentral (M1, área 4) y poscentral (S1, áreas 3-1-2), con homúnculo: pierna en la cara medial, cara junto al surco lateral. V1 en el surco calcarino; A1 en los giros de Heschl."], "fichas": ["snc.giro-precentral", "snc.giro-poscentral", "af.v1", "af.a1"] },
+      { "heading": "Lenguaje", "body": ["En la mayoría de personas el hemisferio izquierdo es dominante para el lenguaje. Broca (frontal inferior) produce; Wernicke (temporal superior posterior) comprende; el fascículo arqueado los conecta."], "fichas": ["af.broca", "af.wernicke"] }
+    ],
+    "labs": ["cortes"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.profundas", "title": "Sustancia blanca, ganglios basales y sistema límbico", "level": "intermedio", "block": "central", "minutes": 18,
+    "summary": "Fibras de asociación, comisurales y de proyección; circuitos de los ganglios basales; circuito de Papez.",
+    "objectives": ["Clasificar las fibras de la sustancia blanca", "Describir las vías directa e indirecta", "Enumerar los componentes del sistema límbico"],
+    "sections": [
+      { "heading": "Sustancia blanca", "body": ["La cápsula interna concentra las fibras de proyección: una lesión pequeña en el brazo posterior puede causar una hemiparesia completa contralateral.", "El cuerpo calloso conecta áreas homólogas de ambos hemisferios."], "fichas": ["snc.sustancia-blanca", "snc.capsula-interna", "snc.cuerpo-calloso"] },
+      { "heading": "Ganglios basales", "body": ["Vía directa: corteza → estriado → GPi/SNr ⊣ tálamo: desinhibe el tálamo y facilita el movimiento. Vía indirecta: estriado ⊣ GPe ⊣ subtalámico → GPi: aumenta la inhibición del tálamo.", "La dopamina facilita la directa (D1) e inhibe la indirecta (D2); su déficit en el Parkinson produce hipocinesia. Este esquema es una simplificación útil, no un modelo completo."], "fichas": ["snc.ganglios-basales", "snc.caudado", "snc.putamen", "snc.globo-palido", "snc.subtalamico", "snc.sustancia-negra"] },
+      { "heading": "Sistema límbico", "body": ["Hipocampo (memoria), amígdala (emoción), cíngulo, fórnix, cuerpos mamilares y núcleo anterior del tálamo forman el circuito de Papez."], "fichas": ["snc.sistema-limbico", "snc.hipocampo", "snc.amigdala", "snc.giro-cingulado", "snc.fornix"] }
+    ],
+    "labs": ["cortes"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.diencefalo", "title": "Diencéfalo: tálamo, hipotálamo y epitálamo", "level": "intermedio", "block": "central", "minutes": 12,
+    "summary": "Relevos talámicos, control homeostático hipotalámico y glándula pineal.",
+    "objectives": ["Asociar núcleos talámicos con su modalidad", "Enumerar funciones del hipotálamo", "Describir el epitálamo"],
+    "sections": [
+      { "heading": "Tálamo", "body": ["VPL (cuerpo), VPM (cara y gusto), geniculado lateral (visión), geniculado medial (audición), VA/VL (motor), anterior (límbico), dorsomedial (prefrontal)."], "fichas": ["snc.talamo"] },
+      { "heading": "Hipotálamo y epitálamo", "body": ["El hipotálamo integra el sistema autónomo y endocrino. El epitálamo contiene la pineal (melatonina) y las habénulas."], "fichas": ["snc.hipotalamo", "snc.epitalamo"] }
+    ],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.cerebelo-tronco", "title": "Tronco encefálico y cerebelo", "level": "intermedio", "block": "central", "minutes": 16,
+    "summary": "Organización del mesencéfalo, protuberancia y bulbo; síndromes cruzados; función cerebelosa.",
+    "objectives": ["Ubicar los núcleos de los pares craneales por nivel", "Explicar por qué los síndromes del tronco son «cruzados»", "Explicar por qué los signos cerebelosos son ipsilaterales"],
+    "sections": [
+      { "heading": "Tronco", "body": ["Mesencéfalo: III y IV. Protuberancia: V, VI, VII, VIII. Bulbo: IX, X, XII (y XI desde la médula cervical).", "Una lesión unilateral del tronco afecta al núcleo o nervio craneal del mismo lado (antes de salir) y a vías largas que aún no han cruzado (motora) o ya han cruzado: déficit craneal ipsilateral con déficit corporal contralateral."], "fichas": ["snc.tronco", "snc.mesencefalo", "snc.protuberancia", "snc.bulbo"] },
+      { "heading": "Cerebelo", "body": ["El cerebelo coordina el hemicuerpo ipsilateral: sus vías cruzan dos veces (p. ej., núcleo dentado → tálamo contralateral → corteza motora → tracto corticoespinal que vuelve a cruzar)."], "fichas": ["snc.cerebelo"] }
+    ],
+    "labs": ["pares", "lesiones"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.medula", "title": "Médula espinal: segmentos y niveles vertebrales", "level": "intermedio", "block": "central", "minutes": 14,
+    "summary": "Anatomía externa e interna de la médula y discordancia entre segmento medular y vértebra.",
+    "objectives": ["Distinguir segmento medular de nivel vertebral", "Explicar la salida de C8 y de los nervios torácicos", "Localizar el cono medular y la cola de caballo"],
+    "sections": [
+      { "heading": "Segmento ≠ vértebra", "body": ["La médula del adulto termina en L1–L2, pero hay 31 pares de nervios: las raíces lumbares y sacras descienden por el conducto formando la cola de caballo. Por eso el segmento medular L1 está aproximadamente a la altura de la vértebra T10 y los segmentos sacros a la altura de L1.", "Regla aproximada (varía entre personas): segmentos cervicales ≈ vértebra +1; torácicos altos ≈ +2; torácicos bajos ≈ +3; lumbares en T10–T12; sacros en T12–L1."], "fichas": ["snc.medula-espinal", "snc.cono-medular"] },
+      { "heading": "Salida de los nervios", "body": ["Hay 7 vértebras cervicales y 8 nervios cervicales: C1–C7 salen por encima de su vértebra, C8 entre C7 y T1, y a partir de T1 cada nervio sale por debajo de su vértebra homónima."], "fichas": ["snp.nervio-espinal", "snc.sustancia-gris-medular"] }
+    ],
+    "labs": ["vias"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.pares-craneales", "title": "Los 12 pares craneales", "level": "intermedio", "block": "periferico", "minutes": 25,
+    "summary": "Origen real y aparente, salida del cráneo, componentes funcionales, exploración y lesión de cada par.",
+    "objectives": ["Enumerar los 12 pares en orden", "Asociar cada par con su orificio de salida", "Interpretar los signos de lesión de cada par"],
+    "sections": [
+      { "heading": "Visión de conjunto", "body": ["I y II son prolongaciones del prosencéfalo (el II es un tracto del SNC). III–XII se relacionan con núcleos del tronco, salvo el XI, cuyo núcleo principal está en la médula cervical.", "Puramente sensitivos: I, II, VIII. Predominantemente motores: III, IV, VI, XI, XII. Mixtos: V, VII, IX, X. Con parasimpático: III, VII, IX, X."], "fichas": ["nc.I", "nc.II", "nc.III", "nc.IV", "nc.V", "nc.VI"] },
+      { "heading": "Pares bulbares y del ángulo pontocerebeloso", "body": ["VII y VIII entran juntos en el conducto auditivo interno. IX, X y XI salen por el agujero yugular; XII por su canal propio."], "fichas": ["nc.VII", "nc.VIII", "nc.IX", "nc.X", "nc.XI", "nc.XII"] },
+      { "heading": "Origen real frente a aparente", "body": ["El origen real es el núcleo (motor) o el ganglio (sensitivo) donde están los somas. El origen aparente es el lugar de la superficie del encéfalo por donde emerge el nervio. El IV es el único que emerge por la cara dorsal."] }
+    ],
+    "labs": ["pares"], "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.nervios-espinales", "title": "Nervios espinales, dermatomas y plexos", "level": "intermedio", "block": "periferico", "minutes": 22,
+    "summary": "Los 31 pares espinales, dermatomas y miotomas clave, plexos cervical, braquial, lumbar y sacro.",
+    "objectives": ["Recordar los 31 pares por región", "Asociar dermatomas y miotomas clave", "Diferenciar lesión de raíz, plexo y nervio periférico"],
+    "sections": [
+      { "heading": "31 pares", "body": ["8 cervicales + 12 torácicos + 5 lumbares + 5 sacros + 1 coccígeo = 31.", "Dermatomas de referencia: C6 pulgar, C7 dedo medio, C8 meñique, T4 pezón, T10 ombligo, L4 maléolo medial, L5 dorso del pie, S1 borde lateral del pie."], "fichas": ["snp.nervio-espinal"] },
+      { "heading": "Plexos", "body": ["Cervical (C1–C4): frénico (C3–C5). Braquial (C5–T1): musculocutáneo, axilar, radial, mediano, cubital. Lumbar (L1–L4): femoral y obturador. Sacro (L4–S4): ciático, glúteos, pudendo."], "fichas": ["pl.cervical", "pl.braquial", "pl.lumbar", "pl.sacro"] },
+      { "heading": "Territorio", "body": ["Una lesión radicular sigue un dermatoma y su miotoma; la de un nervio periférico sigue su territorio, que suele recibir varias raíces. Los mapas de dermatomas tienen solapamiento y variabilidad: son esquemas."] }
+    ],
+    "labs": ["reflejo"], "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.autonomo", "title": "Sistema nervioso autónomo", "level": "intermedio", "block": "autonomo", "minutes": 16,
+    "summary": "Divisiones simpática, parasimpática y entérica; neurotransmisores y receptores.",
+    "objectives": ["Localizar las neuronas preganglionares de cada división", "Comparar sus efectos sobre los órganos", "Identificar los neurotransmisores en cada sinapsis"],
+    "sections": [
+      { "heading": "Simpático", "body": ["Toracolumbar (T1–L2), ganglios paravertebrales y prevertebrales, posganglionares noradrenérgicas (excepto sudoríparas)."], "fichas": ["aut.simpatico"] },
+      { "heading": "Parasimpático", "body": ["Craneosacro: III, VII, IX, X y S2–S4; ganglios terminales; acetilcolina."], "fichas": ["aut.parasimpatico"] },
+      { "heading": "Entérico", "body": ["Plexos mientérico y submucoso, capaces de controlar reflejos intestinales de forma autónoma."], "fichas": ["aut.enterico", "aut.snav"] }
+    ],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.meninges-lcr", "title": "Meninges, ventrículos y LCR", "level": "basico", "block": "proteccion", "minutes": 14,
+    "summary": "Capas meníngeas, espacios, sistema ventricular y circulación del líquido cefalorraquídeo.",
+    "objectives": ["Ordenar las meninges y espacios", "Recorrer el sistema ventricular", "Predecir qué ventrículos se dilatan según el punto de obstrucción"],
+    "sections": [
+      { "heading": "Meninges", "body": ["Dura, aracnoides y pía. El LCR circula por el espacio subaracnoideo. Hematomas epidural, subdural y hemorragia subaracnoidea se diferencian por el espacio afectado."], "fichas": ["pro.meninges"] },
+      { "heading": "Ventrículos y LCR", "body": ["Laterales → agujeros interventriculares → III → acueducto → IV → aperturas media y laterales → espacio subaracnoideo → granulaciones aracnoideas → seno sagital superior.", "Una obstrucción dilata los ventrículos situados ANTES del punto bloqueado."], "fichas": ["pro.ventriculos-laterales", "pro.ventriculo-iii", "pro.acueducto", "pro.ventriculo-iv", "pro.plexo-coroideo", "pro.lcr", "pro.granulaciones"] },
+      { "heading": "Barrera hematoencefálica", "body": ["Endotelio con uniones estrechas, membrana basal, pericitos y astrocitos. Algunos órganos circunventriculares carecen de ella."], "fichas": ["pro.bhe"] }
+    ],
+    "labs": ["lcr"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.vascular", "title": "Vascularización del encéfalo y de la médula", "level": "intermedio", "block": "proteccion", "minutes": 15,
+    "summary": "Polígono de Willis, territorios de las arterias cerebrales y drenaje venoso.",
+    "objectives": ["Dibujar el polígono de Willis", "Asociar cada arteria cerebral con su territorio", "Predecir el patrón de déficit de un infarto"],
+    "sections": [
+      { "heading": "Arterias", "body": ["ACA: cara medial (pierna). ACM: cara lateral (cara y brazo, lenguaje). ACP: occipital y temporal inferior. Vertebrobasilar: tronco y cerebelo."], "fichas": ["vas.poligono-willis", "vas.aca", "vas.acm", "vas.acp", "vas.vertebrobasilar"] },
+      { "heading": "Venas", "body": ["Venas superficiales y profundas drenan a los senos durales y estos a las yugulares internas."], "fichas": ["pro.senos-venosos"] }
+    ],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.vias", "title": "Vías ascendentes y descendentes: decusaciones", "level": "universitario", "block": "vias", "minutes": 25,
+    "summary": "Neuronas, decusación y lateralidad de las principales vías, aplicadas a la localización de lesiones.",
+    "objectives": ["Indicar dónde decusa cada vía", "Predecir el lado del déficit según el nivel de lesión", "Explicar el síndrome de Brown-Séquard"],
+    "sections": [
+      { "heading": "Tres vías clave", "body": ["Columna dorsal–lemnisco medial: decusa en el bulbo. Espinotalámica: decusa en la médula, 1–2 segmentos por encima de la entrada. Corticoespinal lateral: decusa en la unión bulbomedular.", "Regla: si la lesión está ANTES de la decusación (según el sentido de la vía), el déficit es ipsilateral; si está DESPUÉS, contralateral."], "fichas": ["via.columna-dorsal-lemnisco-medial", "via.espinotalamica", "via.corticoespinal-lateral"] },
+      { "heading": "Hemisección medular", "body": ["Brown-Séquard: debajo de la lesión, debilidad de motoneurona superior y pérdida de vibración/propiocepción IPSILATERALES, y pérdida de dolor/temperatura CONTRALATERAL; en el nivel de la lesión, signos de motoneurona inferior y anestesia segmentaria ipsilaterales."] },
+      { "heading": "Otras vías", "body": ["Corticobulbar (bilateral salvo cara inferior), espinocerebelosas (ipsilaterales en efecto neto), vías extrapiramidales del tronco."], "fichas": ["via.corticobulbar", "via.espinocerebelosa-posterior", "via.trigeminotalamica"] }
+    ],
+    "labs": ["vias", "lesiones"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.sentidos", "title": "Sentidos especiales y sensibilidad somática", "level": "intermedio", "block": "sentidos", "minutes": 18,
+    "summary": "Vías de la visión, audición, equilibrio, olfato, gusto y sensibilidad somática.",
+    "objectives": ["Correlacionar lesiones de la vía visual con defectos campimétricos", "Describir la vía auditiva y su carácter bilateral", "Identificar los pares craneales del gusto"],
+    "sections": [
+      { "heading": "Visión", "body": ["Las fibras nasales cruzan en el quiasma: por detrás del quiasma los defectos son homónimos contralaterales."], "fichas": ["sen.vision", "nc.II"] },
+      { "heading": "Audición y equilibrio", "body": ["La vía auditiva es bilateral desde el complejo olivar superior. El sistema vestibular conecta con los núcleos oculomotores y el cerebelo."], "fichas": ["sen.audicion", "sen.equilibrio"] },
+      { "heading": "Olfato, gusto, somestesia", "body": ["Olfato sin relevo talámico obligatorio; gusto por VII, IX y X al núcleo solitario; receptores somáticos y tipos de fibras."], "fichas": ["sen.olfato", "sen.gusto", "sen.somatica"] }
+    ],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.reflejos", "title": "Reflejos", "level": "basico", "block": "micro", "minutes": 10,
+    "summary": "El arco reflejo, el reflejo miotático y su valor exploratorio.",
+    "objectives": ["Nombrar los cinco componentes del arco reflejo", "Asociar reflejos con sus segmentos", "Diferenciar hipo e hiperreflexia"],
+    "sections": [
+      { "heading": "Arco reflejo", "body": ["Receptor, aferente, centro, eferente, efector. El rotuliano (L2–L4) es monosináptico, con inhibición recíproca de los isquiotibiales."], "fichas": ["mic.reflejos"] }
+    ],
+    "labs": ["reflejo"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.plasticidad", "title": "Plasticidad, memoria, aprendizaje y desarrollo", "level": "universitario", "block": "micro", "minutes": 18,
+    "summary": "LTP y LTD, sistemas de memoria y etapas del desarrollo neural.",
+    "objectives": ["Explicar el papel del receptor NMDA en la LTP", "Clasificar los sistemas de memoria", "Describir el cierre del tubo neural y sus defectos"],
+    "sections": [
+      { "heading": "Plasticidad", "body": ["El receptor NMDA actúa como detector de coincidencia: necesita glutamato y despolarización postsináptica para liberar el bloqueo de Mg²⁺."], "fichas": ["mic.plasticidad"] },
+      { "heading": "Memoria", "body": ["Declarativa (hipocampo) frente a no declarativa (ganglios basales, cerebelo, amígdala)."], "fichas": ["mic.memoria", "snc.hipocampo"] },
+      { "heading": "Desarrollo", "body": ["Tubo neural, vesículas encefálicas, cresta neural, migración y mielinización."], "fichas": ["mic.desarrollo"] }
+    ],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "l.clinica", "title": "Correlación clínica: método de localización", "level": "universitario", "block": "clinica", "minutes": 20,
+    "summary": "Razonamiento anatómico aplicado a ictus, epilepsia y enfermedades neurodegenerativas. Contenido educativo, no diagnóstico.",
+    "objectives": ["Aplicar las preguntas «¿dónde?» antes de «¿qué?»", "Reconocer patrones de motoneurona superior e inferior", "Relacionar enfermedades con su sustrato anatómico"],
+    "sections": [
+      { "heading": "¿Dónde está la lesión?", "body": ["1) ¿Es focal, multifocal o difusa? 2) ¿SNC o SNP? 3) Si es SNC: ¿hay pares craneales afectados (tronco)? ¿del mismo lado o del contrario que el déficit corporal? 4) ¿Hay nivel sensitivo (médula)? 5) ¿Hay signos corticales (afasia, negligencia, hemianopsia)?", "Motoneurona superior: debilidad con espasticidad, hiperreflexia y Babinski. Motoneurona inferior: debilidad con atrofia, fasciculaciones, hipotonía e hiporreflexia."] },
+      { "heading": "Patologías", "body": ["Ictus: territorio vascular. Epilepsia: semiología de la región de inicio. Neurodegenerativas: vulnerabilidad selectiva."], "fichas": ["cli.ictus", "cli.epilepsia", "cli.neurodegenerativas"] }
+    ],
+    "labs": ["lesiones"], "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  }
+]

@@ -1,0 +1,204 @@
+[
+  {
+    "id": "pro.meninges", "kind": "meninge", "nameEs": "Meninges", "nameLa": "Meninges",
+    "block": "proteccion", "region": "Cráneo y conducto vertebral", "level": "basico",
+    "description": "Tres membranas que envuelven el SNC: duramadre (externa, fibrosa), aracnoides (intermedia, avascular) y piamadre (interna, adherida al tejido nervioso). Duramadre craneal con dos capas (perióstica y meníngea) que se separan para formar los senos venosos y los repliegues: hoz del cerebro, tienda del cerebelo, hoz del cerebelo y diafragma de la silla.",
+    "relations": "Espacios: epidural (virtual en el cráneo; real en el raquis, con grasa y venas), subdural (virtual), subaracnoideo (real, con LCR y vasos; se ensancha en cisternas). En la médula: ligamentos dentados (pía) y saco dural hasta S2.",
+    "function": "Protección mecánica, soporte de vasos, contención del LCR.",
+    "irrigation": "Duramadre craneal: arteria meníngea media (rama de la maxilar) principalmente.",
+    "innervation": "Duramadre supratentorial: trigémino; infratentorial: ramas de C1–C3 y vago. El tejido cerebral carece de nociceptores: la cefalea procede de meninges y vasos.",
+    "embryology": "Duramadre de origen mesodérmico; leptomeninges (aracnoides y pía) con contribución de la cresta neural.",
+    "clinical": "Hematoma epidural (arteria meníngea media, fractura temporal, intervalo lúcido, forma biconvexa), hematoma subdural (venas puente, forma de semiluna, ancianos y alcohólicos), hemorragia subaracnoidea (aneurisma; «peor cefalea de su vida»), meningitis (rigidez de nuca).",
+    "related": ["pro.lcr", "pro.senos-venosos", "snc.medula-espinal"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.ventriculos-laterales", "kind": "ventriculo", "nameEs": "Ventrículos laterales", "nameLa": "Ventriculi laterales",
+    "block": "proteccion", "region": "Hemisferios cerebrales", "level": "basico",
+    "description": "Una cavidad en forma de «C» en cada hemisferio: asta frontal (anterior), cuerpo, atrio (trígono), asta occipital (posterior) y asta temporal (inferior).",
+    "relations": "Techo: cuerpo calloso. Pared medial del asta frontal: septo pelúcido. Pared lateral: cabeza del caudado. Suelo del asta temporal: hipocampo.",
+    "function": "Contienen plexo coroideo (cuerpo, atrio y asta temporal; no en las astas frontal y occipital) y LCR.",
+    "clinical": "Comunican con el III ventrículo por los agujeros interventriculares (de Monro); su obstrucción (quiste coloide) dilata el ventrículo homolateral o ambos.",
+    "related": ["pro.ventriculo-iii", "pro.plexo-coroideo", "pro.lcr", "snc.caudado"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.ventriculo-iii", "kind": "ventriculo", "nameEs": "Tercer ventrículo", "nameLa": "Ventriculus tertius",
+    "block": "proteccion", "region": "Diencéfalo", "level": "basico",
+    "description": "Cavidad estrecha en la línea media entre los dos tálamos e hipotálamos. Recesos óptico, infundibular, pineal y suprapineal.",
+    "relations": "Paredes laterales: tálamo e hipotálamo. Techo: tela coroidea con plexo coroideo, fórnix. Comunica arriba con los ventrículos laterales (agujeros de Monro) y abajo con el acueducto mesencefálico.",
+    "clinical": "Tercer ventriculostomía endoscópica en la hidrocefalia obstructiva.",
+    "related": ["pro.ventriculos-laterales", "pro.acueducto", "snc.talamo", "snc.hipotalamo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.acueducto", "kind": "ventriculo", "nameEs": "Acueducto mesencefálico", "nameLa": "Aqueductus mesencephali", "synonyms": ["Acueducto de Silvio", "Acueducto cerebral"],
+    "block": "proteccion", "region": "Mesencéfalo", "level": "basico",
+    "description": "Conducto estrecho (1–2 mm) que comunica el III con el IV ventrículo, rodeado por la sustancia gris periacueductal.",
+    "clinical": "Punto más estrecho del sistema ventricular: su estenosis (congénita o por tumores pineales/tectales) produce hidrocefalia obstructiva con dilatación de ventrículos laterales y III, con IV de tamaño normal.",
+    "related": ["pro.ventriculo-iii", "pro.ventriculo-iv", "snc.mesencefalo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.ventriculo-iv", "kind": "ventriculo", "nameEs": "Cuarto ventrículo", "nameLa": "Ventriculus quartus",
+    "block": "proteccion", "region": "Rombencéfalo", "level": "basico",
+    "description": "Cavidad romboidal entre el tronco (suelo: fosa romboidea) y el cerebelo (techo: velos medulares). Se abre al espacio subaracnoideo por una apertura media (de Magendie) y dos laterales (de Luschka) y se continúa caudalmente con el canal central de la médula.",
+    "relations": "En su suelo: colículo facial, trígonos del hipogloso y del vago, área postrema (zona quimiorreceptora del vómito, sin barrera hematoencefálica).",
+    "clinical": "Malformación de Dandy-Walker; tumores de fosa posterior (meduloblastoma, ependimoma) con hidrocefalia.",
+    "related": ["pro.acueducto", "snc.cerebelo", "snc.protuberancia", "snc.bulbo", "pro.lcr"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.plexo-coroideo", "kind": "concepto", "nameEs": "Plexos coroideos", "nameLa": "Plexus choroidei",
+    "block": "proteccion", "region": "Ventrículos", "level": "intermedio",
+    "description": "Estructuras vellosas formadas por capilares fenestrados cubiertos por epitelio coroideo (ependimario modificado), presentes en los ventrículos laterales, III y IV.",
+    "function": "Producción de la mayor parte del LCR (~500 mL/día); barrera hemato-LCR (uniones estrechas entre células epiteliales).",
+    "irrigation": "Arterias coroideas anterior (carótida interna) y posteriores (cerebral posterior); PICA para el IV ventrículo.",
+    "histology": "Epitelio cúbico simple con microvellosidades sobre estroma vascular.",
+    "clinical": "Papiloma del plexo coroideo (hiperproducción de LCR).",
+    "related": ["pro.lcr", "pro.ventriculos-laterales", "pro.bhe"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.lcr", "kind": "concepto", "nameEs": "Líquido cefalorraquídeo (LCR)", "nameLa": "Liquor cerebrospinalis",
+    "block": "proteccion", "region": "Ventrículos y espacio subaracnoideo", "level": "basico",
+    "description": "Líquido claro, pobre en proteínas y células. Volumen total en el adulto ~150 mL; se produce ~500 mL/día, por lo que se renueva varias veces al día. Recorrido: plexos coroideos de los ventrículos laterales → agujeros interventriculares → III ventrículo → acueducto mesencefálico → IV ventrículo → aperturas media y laterales → cisternas y espacio subaracnoideo → granulaciones aracnoideas → senos venosos (seno sagital superior). También hay drenaje por vías perineurales y linfáticas.",
+    "function": "Flotación (reduce el peso efectivo del encéfalo), amortiguación, homeostasis química, eliminación de metabolitos.",
+    "clinical": "Hidrocefalia obstructiva (no comunicante) frente a comunicante (fallo de reabsorción, p. ej., tras hemorragia subaracnoidea o meningitis). Hidrocefalia normotensiva del adulto (marcha, incontinencia, deterioro cognitivo). Análisis por punción lumbar.",
+    "related": ["pro.plexo-coroideo", "pro.granulaciones", "pro.ventriculos-laterales", "pro.ventriculo-iv", "pro.meninges"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.granulaciones", "kind": "concepto", "nameEs": "Granulaciones aracnoideas", "nameLa": "Granulationes arachnoideae", "synonyms": ["Vellosidades aracnoideas", "Granulaciones de Pacchioni"],
+    "block": "proteccion", "region": "Senos durales", "level": "intermedio",
+    "description": "Evaginaciones de la aracnoides que protruyen en los senos venosos, sobre todo en el seno sagital superior y sus lagunas laterales.",
+    "function": "Reabsorción del LCR hacia la sangre venosa, dependiente del gradiente de presión.",
+    "clinical": "Su obstrucción (sangre, pus, proteínas) causa hidrocefalia comunicante.",
+    "related": ["pro.lcr", "pro.senos-venosos"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.bhe", "kind": "concepto", "nameEs": "Barrera hematoencefálica (BHE)", "nameLa": "Barrera haematoencephalica",
+    "block": "proteccion", "region": "Microvasculatura del SNC", "level": "intermedio",
+    "description": "Barrera selectiva formada por el endotelio capilar continuo con uniones estrechas, la membrana basal, los pericitos y los pies terminales de los astrocitos (unidad neurovascular).",
+    "function": "Paso libre de agua, gases y sustancias liposolubles; transporte específico de glucosa (GLUT1) y aminoácidos; exclusión de la mayoría de proteínas, toxinas y fármacos hidrosolubles.",
+    "variants": "Órganos circunventriculares sin BHE: área postrema, eminencia media, neurohipófisis, órgano subfornical, órgano vasculoso de la lámina terminal, glándula pineal.",
+    "histology": "Uniones estrechas (claudinas, ocludina) y escasa transcitosis en el endotelio.",
+    "clinical": "Su rotura en tumores, infecciones o inflamación produce edema vasogénico y captación de contraste. La levodopa atraviesa la BHE (la dopamina no).",
+    "related": ["mic.glia", "pro.plexo-coroideo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "vas.poligono-willis", "kind": "vaso", "nameEs": "Polígono arterial cerebral (de Willis)", "nameLa": "Circulus arteriosus cerebri",
+    "block": "proteccion", "region": "Base del encéfalo, cisterna interpeduncular", "level": "intermedio",
+    "description": "Anastomosis arterial alrededor del quiasma óptico y el infundíbulo: arterias cerebrales anteriores (unidas por la comunicante anterior), carótidas internas, comunicantes posteriores y cerebrales posteriores (ramas terminales de la basilar).",
+    "function": "Permite circulación colateral entre los sistemas carotídeo y vertebrobasilar y entre ambos lados.",
+    "variants": "Un polígono «completo y simétrico» es minoritario; son frecuentes la hipoplasia de comunicantes y la cerebral posterior de origen fetal (desde la carótida interna).",
+    "clinical": "Localización de la mayoría de aneurismas saculares (comunicante anterior, comunicante posterior, bifurcación de la cerebral media); su rotura causa hemorragia subaracnoidea.",
+    "related": ["vas.aca", "vas.acm", "vas.acp", "vas.vertebrobasilar", "nc.III"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "vas.aca", "kind": "vaso", "nameEs": "Arteria cerebral anterior (ACA)", "nameLa": "Arteria cerebri anterior",
+    "block": "proteccion", "region": "Fisura longitudinal", "level": "intermedio",
+    "description": "Rama terminal de la carótida interna. Discurre por la fisura longitudinal sobre el cuerpo calloso (ramas pericallosa y callosomarginal).",
+    "territory": "Cara medial de los lóbulos frontal y parietal (incluido el lobulillo paracentral), borde superior del hemisferio, 4/5 anteriores del cuerpo calloso; arteria recurrente de Heubner a cabeza del caudado y brazo anterior de la cápsula interna.",
+    "clinical": "Infarto: paresia e hipoestesia contralateral de predominio en el miembro inferior, abulia, incontinencia urinaria.",
+    "related": ["vas.poligono-willis", "snc.giro-precentral", "cli.ictus"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "vas.acm", "kind": "vaso", "nameEs": "Arteria cerebral media (ACM)", "nameLa": "Arteria cerebri media",
+    "block": "proteccion", "region": "Surco lateral", "level": "intermedio",
+    "description": "Rama terminal más grande de la carótida interna. Segmentos M1 (esfenoidal, con lenticuloestriadas), M2 (insular), M3 (opercular) y M4 (cortical).",
+    "territory": "Mayor parte de la cara lateral del hemisferio (cortezas motora y sensitiva de cara y miembro superior, áreas del lenguaje), ínsula; ganglios basales y cápsula interna por las lenticuloestriadas.",
+    "clinical": "Infarto: hemiparesia e hipoestesia contralaterales de predominio facio-braquial, hemianopsia homónima contralateral, desviación de la mirada hacia la lesión; afasia (dominante) o heminegligencia (no dominante). Es el territorio más afectado en el ictus isquémico.",
+    "related": ["vas.poligono-willis", "snc.surco-lateral", "af.broca", "af.wernicke", "cli.ictus"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "vas.acp", "kind": "vaso", "nameEs": "Arteria cerebral posterior (ACP)", "nameLa": "Arteria cerebri posterior",
+    "block": "proteccion", "region": "Rodea el mesencéfalo", "level": "intermedio",
+    "description": "Rama terminal de la arteria basilar, rodea el pedúnculo cerebral.",
+    "territory": "Lóbulo occipital, cara inferior y medial del lóbulo temporal, esplenio del cuerpo calloso, tálamo y mesencéfalo (ramas perforantes).",
+    "clinical": "Infarto: hemianopsia homónima contralateral con respeto macular; alexia sin agrafia (izquierda + esplenio); síndromes talámicos y mesencefálicos.",
+    "related": ["vas.poligono-willis", "snc.lobulo-occipital", "snc.talamo", "cli.ictus"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "vas.vertebrobasilar", "kind": "vaso", "nameEs": "Sistema vertebrobasilar", "nameLa": "Arteriae vertebrales et arteria basilaris",
+    "block": "proteccion", "region": "Fosa craneal posterior", "level": "intermedio",
+    "description": "Las arterias vertebrales (ramas de las subclavias) ascienden por los forámenes transversos de C6–C1, entran por el agujero magno y se unen en el borde inferior de la protuberancia formando la arteria basilar, que termina dividiéndose en las cerebrales posteriores.",
+    "territory": "Médula cervical alta (espinales anterior y posteriores), bulbo, cerebelo (PICA, AICA, cerebelosa superior), protuberancia, mesencéfalo, oído interno (arteria laberíntica), tálamo y lóbulos occipitales.",
+    "clinical": "Ictus de circulación posterior: vértigo, diplopía, disartria, ataxia, síndromes cruzados. Trombosis basilar: puede causar síndrome de enclaustramiento o coma.",
+    "related": ["vas.poligono-willis", "snc.tronco", "snc.cerebelo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pro.senos-venosos", "kind": "vaso", "nameEs": "Senos venosos de la duramadre", "nameLa": "Sinus durae matris",
+    "block": "proteccion", "region": "Entre las capas de la duramadre", "level": "intermedio",
+    "description": "Conductos venosos sin válvulas: sagital superior e inferior, recto, transversos, sigmoideos, occipital, cavernosos y petrosos. Confluyen en la confluencia de los senos y drenan a las venas yugulares internas.",
+    "relations": "El seno cavernoso contiene la carótida interna y el VI par; en su pared lateral, III, IV, V1 y V2.",
+    "function": "Drenaje venoso encefálico y reabsorción del LCR (granulaciones aracnoideas).",
+    "clinical": "Trombosis de senos venosos (cefalea, hipertensión intracraneal, crisis). Trombosis del seno cavernoso por infecciones del «triángulo peligroso» de la cara.",
+    "related": ["pro.meninges", "pro.granulaciones"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "sen.vision", "kind": "organo-sensorial", "nameEs": "Vía visual", "nameLa": "Via optica",
+    "block": "sentidos", "region": "Ojo → corteza occipital", "level": "intermedio",
+    "description": "Fotorreceptores (conos y bastones) → células bipolares → células ganglionares (nervio óptico) → quiasma óptico (cruzan las fibras nasales) → tracto óptico → núcleo geniculado lateral → radiaciones ópticas (asa de Meyer por el lóbulo temporal para el campo superior; fibras parietales para el campo inferior) → corteza visual primaria.",
+    "function": "Cada hemisferio recibe el hemicampo visual CONTRALATERAL de ambos ojos. Vías paralelas: geniculoestriada (percepción), retinotectal (orientación), pretectal (reflejo fotomotor), retinohipotalámica (ritmos circadianos).",
+    "histology": "Retina de 10 capas; la fóvea solo contiene conos.",
+    "embryology": "La retina y el nervio óptico derivan de la vesícula óptica diencefálica.",
+    "clinical": "Correlación de los defectos campimétricos: nervio (monocular), quiasma (bitemporal), tracto/radiación/corteza (homónimos contralaterales). Reflejo fotomotor: aferente II, eferente III.",
+    "related": ["nc.II", "af.v1", "snc.lobulo-occipital", "snc.talamo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador", "schematic": true
+  },
+  {
+    "id": "sen.audicion", "kind": "organo-sensorial", "nameEs": "Vía auditiva", "nameLa": "Via auditoria",
+    "block": "sentidos", "region": "Oído interno → corteza temporal", "level": "intermedio",
+    "description": "Células ciliadas internas del órgano espiral (de Corti) → ganglio espiral → nervio coclear → núcleos cocleares → complejo olivar superior (primer punto de convergencia binaural) → lemnisco lateral → colículo inferior → núcleo geniculado medial → radiación auditiva → corteza auditiva primaria.",
+    "function": "Transducción mecanoeléctrica del sonido con codificación tonotópica (agudos en la base de la cóclea, graves en el vértice); localización espacial por diferencias interaurales de tiempo e intensidad.",
+    "histology": "Células ciliadas externas: amplificación (electromotilidad, prestina); internas: principal aferencia.",
+    "clinical": "Hipoacusia de conducción (oído externo/medio: Weber lateraliza al oído enfermo, Rinne negativo) frente a neurosensorial (cóclea/nervio: Weber lateraliza al oído sano). Por la proyección bilateral, las lesiones centrales unilaterales raramente causan sordera.",
+    "related": ["nc.VIII", "af.a1", "snc.mesencefalo"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador", "schematic": true
+  },
+  {
+    "id": "sen.equilibrio", "kind": "organo-sensorial", "nameEs": "Sistema vestibular", "nameLa": "Systema vestibulare",
+    "block": "sentidos", "region": "Oído interno → tronco → cerebelo", "level": "intermedio",
+    "description": "Conductos semicirculares (aceleración angular; crestas ampulares) y órganos otolíticos utrículo y sáculo (aceleración lineal y gravedad; máculas) → ganglio vestibular → núcleos vestibulares → cerebelo (vestibulocerebelo), núcleos oculomotores por el fascículo longitudinal medial, médula (vestibuloespinales) y tálamo/corteza.",
+    "function": "Equilibrio, postura, estabilización de la mirada (reflejo vestíbulo-ocular), percepción del movimiento.",
+    "clinical": "Vértigo periférico (vértigo posicional paroxístico benigno, neuritis vestibular) frente a central (ictus de fosa posterior). Nistagmo: la fase rápida se nombra por convención.",
+    "related": ["nc.VIII", "snc.cerebelo", "via.vestibuloespinal"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador", "schematic": true
+  },
+  {
+    "id": "sen.olfato", "kind": "organo-sensorial", "nameEs": "Vía olfatoria", "nameLa": "Via olfactoria",
+    "block": "sentidos", "region": "Cavidad nasal → lóbulo temporal medial", "level": "basico",
+    "description": "Neuronas receptoras olfatorias (cada una expresa un tipo de receptor acoplado a proteína G) → glomérulos del bulbo olfatorio → células mitrales → tracto olfatorio → corteza piriforme, amígdala y corteza entorrinal; proyección secundaria al tálamo dorsomedial y a la corteza orbitofrontal.",
+    "function": "Detección de odorantes; único sentido que llega a la corteza sin relevo talámico obligatorio; fuerte vínculo con memoria y emoción.",
+    "clinical": "Anosmia postraumática o postviral; hiposmia en enfermedades neurodegenerativas.",
+    "related": ["nc.I", "snc.sistema-limbico"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador", "schematic": true
+  },
+  {
+    "id": "sen.gusto", "kind": "organo-sensorial", "nameEs": "Vía gustativa", "nameLa": "Via gustatoria",
+    "block": "sentidos", "region": "Lengua → ínsula", "level": "intermedio",
+    "description": "Botones gustativos (papilas fungiformes, foliadas y circunvaladas) → VII (2/3 anteriores, cuerda del tímpano), IX (1/3 posterior) y X (epiglotis) → porción rostral del núcleo del tracto solitario → tálamo VPM (porción parvocelular) → corteza gustativa (ínsula anterior y opérculo frontal).",
+    "function": "Cinco cualidades básicas: dulce, salado, ácido, amargo y umami. Todas se perciben en todas las regiones de la lengua (el «mapa de la lengua» es un mito).",
+    "clinical": "Ageusia de los 2/3 anteriores en lesiones del facial proximales a la cuerda del tímpano.",
+    "related": ["nc.VII", "nc.IX", "nc.X", "snc.insula"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador", "schematic": true
+  },
+  {
+    "id": "sen.somatica", "kind": "organo-sensorial", "nameEs": "Sensibilidad somática y receptores", "nameLa": "Sensibilitas somatica",
+    "block": "sentidos", "region": "Piel, músculos, articulaciones", "level": "basico",
+    "description": "Mecanorreceptores (Meissner: tacto fino, adaptación rápida; Merkel: presión, adaptación lenta; Pacini: vibración; Ruffini: estiramiento), propioceptores (husos musculares, órganos tendinosos de Golgi), termorreceptores y nociceptores (terminaciones libres). Fibras: Aα/Aβ (rápidas, mielinizadas), Aδ (dolor rápido), C (dolor lento, amielínicas).",
+    "function": "Información táctil, propioceptiva, térmica y nociceptiva, transmitida por la vía de la columna dorsal–lemnisco medial y por el sistema anterolateral.",
+    "clinical": "Dermatomas (raíces) frente a territorios de nervio periférico; neuropatía de fibra fina (dolor y temperatura) frente a gruesa (vibración y propiocepción).",
+    "related": ["via.columna-dorsal-lemnisco-medial", "via.espinotalamica", "snc.giro-poscentral"],
+    "sources": ["openstax-ap2e", "neurolab-original"], "review": "borrador"
+  }
+]

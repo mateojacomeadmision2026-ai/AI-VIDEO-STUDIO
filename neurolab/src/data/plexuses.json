@@ -1,0 +1,71 @@
+[
+  {
+    "id": "pl.cervical", "nameEs": "Plexo cervical", "nameLa": "Plexus cervicalis",
+    "roots": ["C1", "C2", "C3", "C4"],
+    "organization": "Asas formadas por los ramos anteriores de C1–C4. Ramos cutáneos (superficiales) emergen por el punto nervioso del cuello (de Erb) en el borde posterior del esternocleidomastoideo; ramos musculares profundos.",
+    "location": "Profundo al esternocleidomastoideo, por delante de los músculos escaleno medio y elevador de la escápula.",
+    "branches": [
+      { "name": "Nervio occipital menor", "nameLa": "N. occipitalis minor", "roots": ["C2"], "motor": "—", "sensory": "Piel retroauricular y occipital lateral", "lesion": "Hipoestesia retroauricular" },
+      { "name": "Nervio auricular mayor", "nameLa": "N. auricularis magnus", "roots": ["C2", "C3"], "motor": "—", "sensory": "Piel sobre la parótida, ángulo mandibular y pabellón auricular", "lesion": "Hipoestesia periauricular (p. ej., tras parotidectomía)" },
+      { "name": "Nervio transverso del cuello", "nameLa": "N. transversus colli", "roots": ["C2", "C3"], "motor": "—", "sensory": "Piel de la región cervical anterior", "lesion": "Hipoestesia cervical anterior" },
+      { "name": "Nervios supraclaviculares", "nameLa": "Nn. supraclaviculares", "roots": ["C3", "C4"], "motor": "—", "sensory": "Piel sobre la clavícula, el hombro y la parte alta del tórax", "lesion": "Hipoestesia supraclavicular" },
+      { "name": "Asa cervical", "nameLa": "Ansa cervicalis", "roots": ["C1", "C2", "C3"], "motor": "Músculos infrahioideos (esternohioideo, esternotiroideo, omohioideo)", "sensory": "—", "lesion": "Debilidad infrahioidea, generalmente poco sintomática" },
+      { "name": "Nervio frénico", "nameLa": "N. phrenicus", "roots": ["C3", "C4", "C5"], "motor": "Diafragma (única inervación motora). La contribución de C5 procede de una raíz del plexo braquial", "sensory": "Pleura mediastínica y diafragmática, pericardio, peritoneo diafragmático central (dolor referido al hombro)", "lesion": "Hemiparálisis diafragmática ipsilateral con elevación del hemidiafragma. Las lesiones medulares por encima de C3–C5 comprometen la respiración espontánea." }
+    ],
+    "clinical": "«C3, C4, C5 mantienen vivo el diafragma». El dolor de irritación diafragmática se refiere al hombro (dermatomas C4).",
+    "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pl.braquial", "nameEs": "Plexo braquial", "nameLa": "Plexus brachialis",
+    "roots": ["C5", "C6", "C7", "C8", "T1"],
+    "organization": "Raíces (ramos anteriores C5–T1) → troncos superior (C5–C6), medio (C7) e inferior (C8–T1) → divisiones anteriores y posteriores (detrás de la clavícula) → fascículos lateral, posterior y medial (nombrados por su relación con la arteria axilar) → ramos terminales.",
+    "location": "Raíces y troncos entre los escalenos anterior y medio y en el triángulo cervical posterior; divisiones retroclaviculares; fascículos y ramos en la axila.",
+    "branches": [
+      { "name": "Nervio dorsal de la escápula", "nameLa": "N. dorsalis scapulae", "roots": ["C5"], "motor": "Romboides, elevador de la escápula", "sensory": "—", "lesion": "Debilidad de retracción escapular" },
+      { "name": "Nervio torácico largo", "nameLa": "N. thoracicus longus", "roots": ["C5", "C6", "C7"], "motor": "Serrato anterior", "sensory": "—", "lesion": "Escápula alada medial (al empujar contra la pared)" },
+      { "name": "Nervio supraescapular", "nameLa": "N. suprascapularis", "roots": ["C5", "C6"], "motor": "Supraespinoso e infraespinoso", "sensory": "Articulación del hombro", "lesion": "Debilidad de abducción inicial y rotación externa" },
+      { "name": "Nervio musculocutáneo", "nameLa": "N. musculocutaneus", "roots": ["C5", "C6", "C7"], "motor": "Coracobraquial, bíceps braquial, braquial", "sensory": "Cara lateral del antebrazo (nervio cutáneo antebraquial lateral)", "lesion": "Debilidad de flexión del codo y supinación; reflejo bicipital disminuido" },
+      { "name": "Nervio axilar", "nameLa": "N. axillaris", "roots": ["C5", "C6"], "motor": "Deltoides, redondo menor", "sensory": "Piel sobre el deltoides («parche de sargento»)", "lesion": "Fractura del cuello quirúrgico del húmero o luxación del hombro: debilidad de abducción, atrofia deltoidea" },
+      { "name": "Nervio radial", "nameLa": "N. radialis", "roots": ["C5", "C6", "C7", "C8", "T1"], "motor": "Tríceps, ancóneo, braquiorradial, extensores de muñeca y dedos, supinador", "sensory": "Cara posterior del brazo y antebrazo, dorso lateral de la mano", "lesion": "Fractura de la diáfisis humeral (surco del nervio radial): mano caída (muñeca péndula) con tríceps generalmente respetado" },
+      { "name": "Nervio mediano", "nameLa": "N. medianus", "roots": ["C5", "C6", "C7", "C8", "T1"], "motor": "La mayoría de flexores del antebrazo, pronadores, músculos tenares (oponente, abductor corto, flexor corto del pulgar) y lumbricales 1–2", "sensory": "Palma lateral y cara palmar de los dedos 1.º, 2.º, 3.º y mitad del 4.º", "lesion": "Síndrome del túnel carpiano: parestesias en los tres primeros dedos y atrofia tenar. Lesión proximal: «mano del predicador» al intentar cerrar el puño" },
+      { "name": "Nervio cubital", "nameLa": "N. ulnaris", "roots": ["C8", "T1"], "motor": "Flexor cubital del carpo, mitad medial del flexor profundo, hipotenares, interóseos, lumbricales 3–4, aductor del pulgar", "sensory": "Borde medial de la mano, 5.º dedo y mitad medial del 4.º", "lesion": "Lesión en el codo (epicóndilo medial): mano en garra cubital, signo de Froment, atrofia de interóseos" },
+      { "name": "Nervio pectoral lateral y medial", "nameLa": "Nn. pectorales", "roots": ["C5", "C6", "C7", "C8", "T1"], "motor": "Pectoral mayor y menor", "sensory": "—", "lesion": "Debilidad de aducción y rotación interna" },
+      { "name": "Nervio toracodorsal", "nameLa": "N. thoracodorsalis", "roots": ["C6", "C7", "C8"], "motor": "Dorsal ancho", "sensory": "—", "lesion": "Debilidad de extensión y aducción del brazo" }
+    ],
+    "clinical": "Lesión de Erb-Duchenne (tronco superior, C5–C6; tracción del cuello en el parto): brazo en aducción y rotación interna, antebrazo en pronación («propina de camarero»). Lesión de Klumpke (tronco inferior, C8–T1; tracción del brazo en abducción): mano en garra, a veces con síndrome de Horner si se afecta T1. Síndrome del desfiladero torácico.",
+    "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pl.lumbar", "nameEs": "Plexo lumbar", "nameLa": "Plexus lumbalis",
+    "roots": ["T12", "L1", "L2", "L3", "L4"],
+    "organization": "Ramos anteriores de L1–L4 (con contribución de T12) dentro del músculo psoas mayor; divisiones anteriores (obturador) y posteriores (femoral).",
+    "location": "En el espesor del psoas mayor, por delante de las apófisis transversas lumbares.",
+    "branches": [
+      { "name": "Nervio iliohipogástrico", "nameLa": "N. iliohypogastricus", "roots": ["L1"], "motor": "Músculos oblicuo interno y transverso del abdomen", "sensory": "Piel suprapúbica y glútea lateral", "lesion": "Hipoestesia suprapúbica (incisiones abdominales bajas)" },
+      { "name": "Nervio ilioinguinal", "nameLa": "N. ilioinguinalis", "roots": ["L1"], "motor": "Oblicuo interno y transverso (parte inferior)", "sensory": "Piel del muslo superomedial, raíz del pene/monte del pubis y escroto/labio mayor anterior", "lesion": "Dolor o hipoestesia inguinal tras herniorrafia" },
+      { "name": "Nervio genitofemoral", "nameLa": "N. genitofemoralis", "roots": ["L1", "L2"], "motor": "Cremáster (ramo genital)", "sensory": "Piel del escroto/labio mayor y del triángulo femoral", "lesion": "Pérdida del reflejo cremastérico" },
+      { "name": "Nervio cutáneo femoral lateral", "nameLa": "N. cutaneus femoris lateralis", "roots": ["L2", "L3"], "motor": "—", "sensory": "Cara lateral del muslo", "lesion": "Meralgia parestésica (compresión bajo el ligamento inguinal)" },
+      { "name": "Nervio femoral", "nameLa": "N. femoralis", "roots": ["L2", "L3", "L4"], "motor": "Iliopsoas (parcial), sartorio, cuádriceps femoral, pectíneo", "sensory": "Cara anterior del muslo y, por el nervio safeno, cara medial de la pierna y pie", "lesion": "Debilidad de extensión de la rodilla, reflejo rotuliano abolido, hipoestesia anterior del muslo" },
+      { "name": "Nervio obturador", "nameLa": "N. obturatorius", "roots": ["L2", "L3", "L4"], "motor": "Aductores del muslo, grácil, obturador externo", "sensory": "Cara medial del muslo", "lesion": "Debilidad de aducción del muslo (cirugía pélvica, parto)" }
+    ],
+    "clinical": "Hematoma del psoas (anticoagulación) puede comprimir el plexo lumbar y el nervio femoral.",
+    "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  },
+  {
+    "id": "pl.sacro", "nameEs": "Plexo sacro", "nameLa": "Plexus sacralis",
+    "roots": ["L4", "L5", "S1", "S2", "S3", "S4"],
+    "organization": "Tronco lumbosacro (L4–L5) + ramos anteriores de S1–S4, sobre la cara anterior del piriforme; divisiones anteriores (tibial) y posteriores (peroneo común).",
+    "location": "Pared posterolateral de la pelvis menor, sobre el músculo piriforme; la mayoría de ramos salen por el agujero ciático mayor.",
+    "branches": [
+      { "name": "Nervio glúteo superior", "nameLa": "N. gluteus superior", "roots": ["L4", "L5", "S1"], "motor": "Glúteo medio, glúteo menor, tensor de la fascia lata", "sensory": "—", "lesion": "Signo de Trendelenburg (caída de la pelvis del lado contrario al apoyar sobre el lado lesionado)" },
+      { "name": "Nervio glúteo inferior", "nameLa": "N. gluteus inferior", "roots": ["L5", "S1", "S2"], "motor": "Glúteo mayor", "sensory": "—", "lesion": "Dificultad para levantarse de una silla o subir escaleras" },
+      { "name": "Nervio ciático", "nameLa": "N. ischiadicus", "roots": ["L4", "L5", "S1", "S2", "S3"], "motor": "Isquiotibiales (salvo cabeza corta del bíceps por la parte peronea) y, mediante sus ramos terminales, todos los músculos de pierna y pie", "sensory": "Pierna (excepto la cara medial) y pie", "lesion": "Inyección intramuscular glútea mal situada o luxación posterior de cadera: debilidad de flexión de rodilla y parálisis por debajo de la rodilla" },
+      { "name": "Nervio tibial", "nameLa": "N. tibialis", "roots": ["L4", "L5", "S1", "S2", "S3"], "motor": "Compartimento posterior de la pierna (flexión plantar, inversión) e intrínsecos plantares", "sensory": "Planta del pie (nervios plantares), talón", "lesion": "Incapacidad para ponerse de puntillas; síndrome del túnel tarsiano" },
+      { "name": "Nervio peroneo común (fibular)", "nameLa": "N. fibularis communis", "roots": ["L4", "L5", "S1", "S2"], "motor": "Compartimentos anterior (dorsiflexión) y lateral (eversión) de la pierna", "sensory": "Cara lateral de la pierna y dorso del pie", "lesion": "Lesión en el cuello del peroné: pie caído con marcha en estepaje y debilidad de eversión" },
+      { "name": "Nervio cutáneo femoral posterior", "nameLa": "N. cutaneus femoris posterior", "roots": ["S1", "S2", "S3"], "motor": "—", "sensory": "Cara posterior del muslo y fosa poplítea", "lesion": "Hipoestesia posterior del muslo" },
+      { "name": "Nervio pudendo", "nameLa": "N. pudendus", "roots": ["S2", "S3", "S4"], "motor": "Esfínter anal externo, esfínter uretral externo, músculos del periné", "sensory": "Periné y genitales externos", "lesion": "Incontinencia y anestesia perineal (parto, ciclismo prolongado)" }
+    ],
+    "clinical": "La ciática por hernia discal suele afectar a una raíz (L5 o S1), no al tronco del nervio ciático: patrón dermatómico frente a patrón de nervio periférico.",
+    "sources": ["openstax-ap2e", "fipat-ta2", "neurolab-original"], "review": "borrador"
+  }
+]

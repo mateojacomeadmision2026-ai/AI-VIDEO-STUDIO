@@ -1,0 +1,101 @@
+[
+  {
+    "id": "openstax-ap2e",
+    "title": "Anatomy and Physiology 2e (capítulos sobre tejido nervioso, anatomía del sistema nervioso, sistema nervioso somático, autónomo y exploración neurológica)",
+    "author": "OpenStax, Rice University",
+    "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "license": "CC BY 4.0 (declarada habitualmente por OpenStax; no se pudo abrir la página en esta sesión)",
+    "licenseStatus": "declarada-no-verificada",
+    "use": "Referencia conceptual para redactar texto original en español. No se ha copiado texto ni imágenes.",
+    "imported": false,
+    "notes": "El dominio openstax.org no fue accesible desde el entorno de construcción. Pendiente verificar licencia y números de sección antes de citar capítulos concretos."
+  },
+  {
+    "id": "fipat-ta2",
+    "title": "Terminologia Anatomica, 2.ª ed. (TA2) y Terminologia Neuroanatomica (TNA)",
+    "author": "FIPAT — Federative International Programme for Anatomical Terminology (IFAA)",
+    "url": "https://ifaa.net/",
+    "license": "No verificada en esta sesión",
+    "licenseStatus": "no-consultada",
+    "use": "Criterio terminológico: nombres latinos y españoles. Los términos latinos se escribieron de memoria y están marcados como pendientes de cotejo con la TA2/TNA.",
+    "imported": false,
+    "notes": "ifaa.net y fipat.library.dal.ca no resolvieron desde el entorno. No se ha importado ningún listado oficial."
+  },
+  {
+    "id": "bodyparts3d",
+    "title": "BodyParts3D",
+    "author": "Database Center for Life Science (DBCLS)",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+    "license": "CC BY-SA 2.1 Japón (según la atribución del repositorio Z-Anatomy; no verificada en la fuente original)",
+    "licenseStatus": "declarada-no-verificada",
+    "use": "Ninguno todavía. Candidato a mallas reales del encéfalo.",
+    "imported": false,
+    "notes": "Host bloqueado en el entorno. No se ha descargado ni redistribuido ninguna malla."
+  },
+  {
+    "id": "z-anatomy",
+    "title": "Z-Anatomy — Models of human anatomy",
+    "author": "Z-Anatomy (derivado de BodyParts3D y otros)",
+    "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "license": "CC BY-SA 4.0 (License.txt del repositorio). Incluye además modelos de terceros con licencias propias, algunas no comerciales (CC BY-NC-SA 4.0, CC BY-NC 4.0).",
+    "licenseStatus": "verificada",
+    "use": "Ninguno todavía. Si se importan mallas: atribuir «BodyParts3D – DBCLS – CC BY-SA 2.1 JP» y «Z-Anatomy – CC BY-SA 4.0», redistribuir derivados bajo CC BY-SA y excluir modelos NC si hubiera uso comercial.",
+    "imported": false,
+    "notes": "Licencia leída en el README y License.txt del repositorio. Los archivos .blend no se pudieron descargar y no hay Blender en el entorno."
+  },
+  {
+    "id": "hra",
+    "title": "Human Reference Atlas (HuBMAP)",
+    "author": "HuBMAP / CNS Indiana University",
+    "url": "https://humanatlas.io/",
+    "license": "No verificada en esta sesión",
+    "licenseStatus": "no-consultada",
+    "use": "Ninguno.",
+    "imported": false,
+    "notes": "Host no accesible desde el entorno."
+  },
+  {
+    "id": "open-anatomy",
+    "title": "Open Anatomy Project",
+    "author": "Open Anatomy Project (SPL / Harvard)",
+    "url": "https://www.openanatomy.org/",
+    "license": "No verificada en esta sesión",
+    "licenseStatus": "no-consultada",
+    "use": "Ninguno.",
+    "imported": false,
+    "notes": "Host no accesible desde el entorno."
+  },
+  {
+    "id": "histologyguide",
+    "title": "Histology Guide — Virtual Histology Laboratory",
+    "author": "University of Minnesota (histologyguide.com)",
+    "url": "https://histologyguide.com/",
+    "license": "No verificada; se asume que las imágenes NO son redistribuibles sin permiso",
+    "licenseStatus": "restringida",
+    "use": "Solo como enlace externo recomendado para estudiar preparaciones reales. No se incluye ninguna imagen.",
+    "imported": false,
+    "notes": "Host no accesible desde el entorno."
+  },
+  {
+    "id": "bluelink",
+    "title": "BlueLink — University of Michigan Anatomy",
+    "author": "University of Michigan Medical School",
+    "url": "https://www.bluelink.med.umich.edu/",
+    "license": "Uso solo según permisos de la Universidad de Michigan; no verificada",
+    "licenseStatus": "restringida",
+    "use": "Ninguno. No se ha importado contenido.",
+    "imported": false,
+    "notes": "Host no accesible desde el entorno."
+  },
+  {
+    "id": "neurolab-original",
+    "title": "Texto, esquemas SVG y modelo 3D esquemático originales de NeuroLab",
+    "author": "Proyecto NeuroLab",
+    "url": "",
+    "license": "Contenido original del proyecto (redactado y dibujado para esta app)",
+    "licenseStatus": "verificada",
+    "use": "Todo el texto, los diagramas SVG y el modelo GLB esquemático procedural.",
+    "imported": false,
+    "notes": "Redactado a partir de conocimiento anatómico general estándar. Pendiente de revisión por un experto; no tiene validación clínica."
+  }
+]

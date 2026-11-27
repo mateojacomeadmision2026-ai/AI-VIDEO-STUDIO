@@ -1,0 +1,32 @@
+{
+  "id": "encefalo-esquema",
+  "title": "Encéfalo — modelo esquemático 3D",
+  "status": "esquema",
+  "anatomicallyAccurate": false,
+  "description": "Modelo procedural de primitivas geométricas generado por scripts/build-schematic-glb.mjs. Sirve para orientación espacial; no deriva de mallas anatómicas ni de neuroimagen.",
+  "license": "Original del proyecto NeuroLab",
+  "attribution": "NeuroLab",
+  "axes": "+X izquierda del paciente, +Y superior, +Z anterior",
+  "lods": [
+    {
+      "file": "encefalo-esquema-lod0.glb",
+      "bytes": 347684,
+      "sha256": "efff3b56f8d3814be4fc5a3f1ebf76b06f310a741fee0484d9e020a1c28df777",
+      "meshes": 31,
+      "vertices": 12077
+    },
+    {
+      "file": "encefalo-esquema-lod1.glb",
+      "bytes": 1255120,
+      "sha256": "6289d2188459c16b9bc28ecb9088824ca27a5eb5fc930ccc7f3cd53d9625da5a",
+      "meshes": 31,
+      "vertices": 46419
+    }
+  ],
+  "pendingRealMeshes": [
+    {
+      "source": "Z-Anatomy (CC BY-SA 4.0, derivado de BodyParts3D CC BY-SA 2.1 JP)",
+      "status": "pendiente: descarga bloqueada en el entorno de construcción y Blender no disponible"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "neurolab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NeuroLab — aplicación educativa offline de neuroanatomía y neurofisiología (PWA)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "gen:models": "node scripts/build-schematic-glb.mjs",
+    "gen:icons": "node scripts/build-icons.mjs",
+    "build": "tsc -b && vite build",
+    "build:next": "cross-env VITE_APP_VERSION=1.0.1-next vite build --outDir dist-next",
+    "preview": "vite preview --port 4173",
+    "serve": "node scripts/serve.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build && npm run build:next && playwright test --trace off",
+    "check:sizes": "node scripts/check-sizes.mjs",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.3.0",
+    "idb": "^8.0.3",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "1.63.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.0.2",
+    "cross-env": "^10.0.0",
+    "fake-indexeddb": "^6.2.2",
+    "jsdom": "^26.1.0",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.5",
+    "vite-plugin-pwa": "^1.0.3",
+    "vitest": "^3.2.4",
+    "workbox-core": "^7.4.1",
+    "workbox-precaching": "^7.4.1",
+    "workbox-routing": "^7.4.1",
+    "workbox-window": "^7.4.1"
+  }
+}

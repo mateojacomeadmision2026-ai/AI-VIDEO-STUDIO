@@ -1,0 +1,93 @@
+[
+  {
+    "id": "c.capsula", "title": "Debilidad derecha brusca", "level": "intermedio",
+    "vignette": "Persona de 68 años, hipertensa, que al despertar presenta debilidad de cara (mitad inferior), brazo y pierna derechos por igual, sin alteraciones del lenguaje, de la sensibilidad ni del campo visual.",
+    "steps": [
+      { "prompt": "¿La lesión está en el SNC o en el SNP?", "options": ["SNC", "SNP"], "answer": 0, "feedback": "La afectación de un hemicuerpo completo incluida la cara orienta a una lesión central (vía corticoespinal/corticobulbar)." },
+      { "prompt": "¿En qué hemisferio?", "options": ["Derecho", "Izquierdo"], "answer": 1, "feedback": "Las vías motoras decusan en el bulbo: un déficit derecho por encima del bulbo implica lesión izquierda." },
+      { "prompt": "Sin signos corticales y con cara-brazo-pierna por igual, la localización más probable es:", "options": ["Corteza motora (convexidad)", "Brazo posterior de la cápsula interna", "Médula cervical izquierda", "Bulbo derecho"], "answer": 1, "feedback": "Motor puro proporcionado: patrón lacunar de la cápsula interna. Una lesión cortical suele predominar en cara y brazo y asociar signos corticales; la médula respetaría la cara." }
+    ],
+    "teaching": "La cápsula interna concentra las fibras de proyección. Las lagunas se deben a enfermedad de pequeño vaso (arterias lenticuloestriadas).",
+    "fichas": ["snc.capsula-interna", "via.corticoespinal-lateral", "cli.ictus"],
+    "disclaimer": "Caso educativo ficticio. No sustituye la valoración médica ni la neuroimagen."
+  },
+  {
+    "id": "c.wallenberg", "title": "Vértigo, disfagia y patrón sensitivo cruzado", "level": "universitario",
+    "vignette": "Persona de 55 años con vértigo brusco, náuseas, voz ronca y disfagia. Exploración: ptosis leve y miosis izquierdas, pérdida de dolor y temperatura en la hemicara izquierda y en el hemicuerpo derecho, ataxia del brazo izquierdo. Fuerza conservada.",
+    "steps": [
+      { "prompt": "Un déficit facial de un lado y corporal del otro sugiere lesión en:", "options": ["Corteza cerebral", "Tronco encefálico", "Médula espinal", "Nervio periférico"], "answer": 1, "feedback": "Los patrones cruzados son típicos del tronco: el par craneal (o su núcleo) es ipsilateral y la vía larga ya cruzada, contralateral." },
+      { "prompt": "¿De qué lado?", "options": ["Izquierdo", "Derecho"], "answer": 0, "feedback": "Los signos craneales (cara, Horner, ataxia) están en el lado de la lesión: izquierdo." },
+      { "prompt": "¿Medial o lateral? ¿Qué nivel?", "options": ["Bulbo lateral", "Bulbo medial", "Mesencéfalo ventral", "Protuberancia ventral"], "answer": 0, "feedback": "Núcleo/tracto espinal del V, espinotalámico, núcleo ambiguo (disfagia, disfonía), vía simpática y pedúnculo cerebeloso inferior: síndrome bulbar lateral (PICA o arteria vertebral)." }
+    ],
+    "teaching": "Sin debilidad: la pirámide (medial) está respetada. Recordar la regla de los «4 laterales» como ayuda mnemotécnica, siempre comprobando con la anatomía.",
+    "fichas": ["snc.bulbo", "via.espinotalamica", "via.trigeminotalamica", "nc.X", "aut.simpatico"],
+    "disclaimer": "Caso educativo ficticio."
+  },
+  {
+    "id": "c.brown", "title": "Herida penetrante en la espalda", "level": "universitario",
+    "vignette": "Tras una herida por arma blanca a nivel torácico, el paciente presenta debilidad de la pierna izquierda con Babinski izquierdo, pérdida de vibración en la pierna izquierda y pérdida de dolor y temperatura en la pierna derecha desde la región inguinal hacia abajo.",
+    "steps": [
+      { "prompt": "¿Qué síndrome es?", "options": ["Sección medular completa", "Hemisección medular (Brown-Séquard)", "Síndrome centromedular", "Síndrome de cola de caballo"], "answer": 1, "feedback": "Motor y propiocepción ipsilaterales, dolor/temperatura contralateral." },
+      { "prompt": "¿Qué lado de la médula está lesionado?", "options": ["Izquierdo", "Derecho"], "answer": 0, "feedback": "La corticoespinal y la columna dorsal ya han cruzado (o no cruzan) en la médula: son ipsilaterales a la lesión." },
+      { "prompt": "Si el nivel termoalgésico empieza en T12 (ingle), el segmento lesionado está probablemente en:", "options": ["L2", "T10–T11", "T4", "S1"], "answer": 1, "feedback": "Las fibras espinotalámicas cruzan 1–2 segmentos por encima de su entrada: el nivel sensitivo contralateral aparece 1–2 segmentos por debajo de la lesión." }
+    ],
+    "teaching": "Hay que distinguir el segmento medular del nivel vertebral: el segmento T10–T11 está aproximadamente a la altura de las vértebras T7–T8.",
+    "fichas": ["via.espinotalamica", "via.columna-dorsal-lemnisco-medial", "via.corticoespinal-lateral", "snc.medula-espinal"],
+    "disclaimer": "Caso educativo ficticio."
+  },
+  {
+    "id": "c.III", "title": "Cefalea intensa y párpado caído", "level": "intermedio",
+    "vignette": "Persona de 45 años con cefalea brusca e intensa, ptosis completa derecha, ojo derecho en abducción y descenso y pupila derecha dilatada que no responde a la luz.",
+    "steps": [
+      { "prompt": "¿Qué nervio está afectado?", "options": ["III derecho", "IV derecho", "VI derecho", "VII derecho"], "answer": 0, "feedback": "Ptosis + ojo abajo y afuera + midriasis: parálisis del oculomotor." },
+      { "prompt": "La afectación pupilar precoz sugiere:", "options": ["Isquemia del nervio (diabetes)", "Compresión extrínseca", "Lesión del núcleo de Edinger-Westphal contralateral", "Lesión simpática"], "answer": 1, "feedback": "Las fibras pupilares son periféricas en el nervio: la compresión (p. ej., aneurisma de la comunicante posterior) las afecta pronto." }
+    ],
+    "teaching": "Cefalea brusca + III con pupila: escenario de alarma en la práctica real (sospecha de aneurisma). Aquí solo se razona la anatomía.",
+    "fichas": ["nc.III", "vas.poligono-willis"],
+    "disclaimer": "Caso educativo ficticio."
+  },
+  {
+    "id": "c.hidrocefalia", "title": "Cabeza que crece", "level": "intermedio",
+    "vignette": "Un lactante presenta macrocefalia progresiva. La imagen (descrita, no mostrada) indica ventrículos laterales y III muy dilatados con IV ventrículo de tamaño normal.",
+    "steps": [
+      { "prompt": "¿Dónde está la obstrucción más probable?", "options": ["Agujeros interventriculares", "Acueducto mesencefálico", "Aperturas del IV ventrículo", "Granulaciones aracnoideas"], "answer": 1, "feedback": "Se dilata todo lo que está antes del acueducto; el IV, después, conserva su tamaño." },
+      { "prompt": "¿Cómo se clasifica?", "options": ["Comunicante", "Obstructiva (no comunicante)"], "answer": 1, "feedback": "Hay un bloqueo dentro del sistema ventricular." }
+    ],
+    "teaching": "Usa el laboratorio de LCR para probar otros puntos de obstrucción.",
+    "fichas": ["pro.lcr", "pro.acueducto", "pro.ventriculo-iv"],
+    "disclaimer": "Caso educativo ficticio."
+  },
+  {
+    "id": "c.radial", "title": "Muñeca caída tras una fractura", "level": "basico",
+    "vignette": "Tras una fractura de la diáfisis del húmero, el paciente no puede extender la muñeca ni los dedos y tiene hipoestesia en el dorso lateral de la mano. Extiende el codo con normalidad.",
+    "steps": [
+      { "prompt": "¿Qué nervio está lesionado?", "options": ["Mediano", "Radial", "Cubital", "Musculocutáneo"], "answer": 1, "feedback": "El radial inerva los extensores y discurre por el surco del nervio radial del húmero." },
+      { "prompt": "¿Por qué está conservada la extensión del codo?", "options": ["Porque el tríceps lo inerva el axilar", "Porque los ramos al tríceps suelen salir proximalmente a la lesión", "Porque el tríceps es C5", "Porque es una lesión radicular"], "answer": 1, "feedback": "Los ramos tricipitales nacen en la axila o en la parte alta del brazo." }
+    ],
+    "teaching": "Diferenciar la lesión del nervio radial (territorio de nervio) de la radiculopatía C7 (dermatoma de dedo medio, tríceps débil, reflejo tricipital disminuido).",
+    "fichas": ["pl.braquial", "snp.nervio-espinal"],
+    "disclaimer": "Caso educativo ficticio."
+  },
+  {
+    "id": "c.parkinson", "title": "Lentitud y temblor en reposo", "level": "intermedio",
+    "vignette": "Persona de 70 años con temblor de reposo en la mano derecha que mejora al moverla, lentitud progresiva de los movimientos, rigidez y marcha a pasos cortos.",
+    "steps": [
+      { "prompt": "¿Qué sistema está afectado?", "options": ["Cerebelo", "Ganglios basales", "Vía corticoespinal", "Nervio periférico"], "answer": 1, "feedback": "Temblor de reposo, bradicinesia y rigidez: síndrome parkinsoniano (ganglios basales)." },
+      { "prompt": "¿Qué núcleo pierde neuronas dopaminérgicas?", "options": ["Sustancia negra compacta", "Núcleo rojo", "Locus coeruleus", "Núcleo caudado"], "answer": 0, "feedback": "La vía nigroestriatal se origina en la SNc." }
+    ],
+    "teaching": "El temblor cerebeloso es de intención (aparece al acercarse al objetivo); el parkinsoniano, de reposo.",
+    "fichas": ["snc.sustancia-negra", "snc.ganglios-basales", "cli.neurodegenerativas"],
+    "disclaimer": "Caso educativo ficticio."
+  },
+  {
+    "id": "c.temporal", "title": "Episodios de déjà vu", "level": "universitario",
+    "vignette": "Persona de 28 años con episodios breves de sensación epigástrica ascendente y déjà vu, seguidos de desconexión del entorno, chupeteo y confusión posterior. Antecedente de convulsiones febriles prolongadas en la infancia.",
+    "steps": [
+      { "prompt": "¿Qué región es la más probable como inicio?", "options": ["Lóbulo occipital", "Lóbulo temporal mesial", "Giro precentral", "Cerebelo"], "answer": 1, "feedback": "Auras epigástricas/experienciales y automatismos orales: temporal mesial." },
+      { "prompt": "¿Qué lesión estructural se asocia clásicamente?", "options": ["Esclerosis del hipocampo", "Infarto lacunar talámico", "Atrofia del caudado", "Siringomielia"], "answer": 0, "feedback": "La esclerosis mesial temporal es frecuente en esta epilepsia." }
+    ],
+    "teaching": "La semiología de una crisis refleja la función de la corteza donde se inicia o propaga.",
+    "fichas": ["cli.epilepsia", "snc.hipocampo", "snc.lobulo-temporal"],
+    "disclaimer": "Caso educativo ficticio."
+  }
+]
