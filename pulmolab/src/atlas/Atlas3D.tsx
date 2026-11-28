@@ -37,8 +37,24 @@ function wantHighLOD(pref: 'auto' | 'bajo' | 'alto'): boolean {
 
 const loader = new GLTFLoader();
 const cache = new Map<string, Promise<THREE.Group>>();
+/**
+ * Carga un GLB. Si la URL termina en .json, se espera {"glb": "<base64>"}: el binario se
+ * decodifica en memoria (útil en entornos que no sirven .glb ni permiten fetch de data:).
+ */
+async function fetchModel(url: string): Promise<THREE.Group> {
+  if (url.endsWith('.json')) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const { glb } = (await res.json()) as { glb: string };
+    const bin = atob(glb);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return (await loader.parseAsync(bytes.buffer, '')).scene;
+  }
+  return (await loader.loadAsync(url)).scene;
+}
 function loadModel(url: string): Promise<THREE.Group> {
-  if (!cache.has(url)) cache.set(url, loader.loadAsync(url).then((g) => g.scene));
+  if (!cache.has(url)) cache.set(url, fetchModel(url));
   return cache.get(url)!;
 }
 
