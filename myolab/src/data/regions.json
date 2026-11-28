@@ -1,0 +1,39 @@
+{
+  "regions": [
+    { "id": "cabeza", "es": "Cabeza", "map": ["cabeza"], "desc": "Músculos extraoculares, de la expresión facial y de la masticación.",
+      "embryo": "Expresión facial: mesodermo del 2.º arco faríngeo (n. facial). Masticación: 1.er arco faríngeo (n. mandibular). Extraoculares: mesodermo preótico/cabeza (pares III, IV y VI).",
+      "groups": ["Órbita (extraoculares)", "Expresión facial", "Masticación"] },
+    { "id": "cuello", "es": "Cuello", "map": ["cuello"], "desc": "Platisma, esternocleidomastoideo, suprahioideos, infrahioideos, escalenos y prevertebrales.",
+      "embryo": "Mezcla de orígenes: arcos faríngeos (digástrico, milohioideo, estilohioideo, platisma), somitas occipitales/cervicales (infrahioideos, prevertebrales, escalenos) y mesodermo relacionado con XI (ECM y trapecio, origen discutido).",
+      "groups": ["Superficial", "Suprahioideos", "Infrahioideos", "Laterales y prevertebrales"] },
+    { "id": "espalda", "es": "Espalda", "map": ["espalda"], "desc": "Músculos extrínsecos (superficiales e intermedios) e intrínsecos (esplenios, erector de la columna, transversoespinosos).",
+      "embryo": "Intrínsecos: epímero (miotomo epaxial), inervados por ramos dorsales. Extrínsecos: migrados desde el miembro superior o hipaxiales, inervados por ramos ventrales (excepto trapecio: XI).",
+      "groups": ["Extrínsecos superficiales", "Extrínsecos intermedios", "Intrínsecos"] },
+    { "id": "torax", "es": "Tórax", "map": ["torax"], "desc": "Pectorales, intercostales y diafragma.",
+      "embryo": "Hipómero (miotomo hipaxial). Diafragma: septum transversum, membranas pleuroperitoneales, mesenterio dorsal del esófago y pared corporal; inervación por frénico (C3–C5) por su origen cervical.",
+      "groups": ["Pared torácica anterior", "Intercostales", "Diafragma"] },
+    { "id": "abdomen", "es": "Abdomen", "map": ["abdomen"], "desc": "Pared anterolateral (recto, oblicuos, transverso) y pared posterior (cuadrado lumbar).",
+      "embryo": "Hipómero: capas musculares de la pared corporal ventral derivadas de miotomos torácicos inferiores y lumbares superiores.",
+      "groups": ["Pared anterolateral", "Pared posterior"] },
+    { "id": "pelvis", "es": "Pelvis", "map": ["pelvis"], "desc": "Diafragma pélvico (elevador del ano, coccígeo) y pared pélvica (obturador interno, piriforme).",
+      "embryo": "Miotomos sacrococcígeos (hipaxiales).",
+      "groups": ["Diafragma pélvico", "Pared pélvica"] },
+    { "id": "perine", "es": "Periné", "map": ["pelvis"], "desc": "Esfínteres y músculos de los espacios perineales superficial y profundo.",
+      "embryo": "Mesodermo de la región cloacal y miotomos sacros; inervación por el n. pudendo.",
+      "groups": ["Triángulo anal", "Triángulo urogenital"] },
+    { "id": "cintura-escapular", "es": "Cintura escapular y hombro", "map": ["hombro"], "desc": "Deltoides, manguito rotador, redondo mayor, serrato anterior, pectoral menor y subclavio.",
+      "embryo": "Musculatura del miembro: células precursoras migradas desde el dermomiotomo hipaxial a la yema del miembro (masas dorsal y ventral).",
+      "groups": ["Escapulohumerales", "Toracoescapulares anteriores"] },
+    { "id": "miembro-superior", "es": "Miembro superior (brazo, antebrazo y mano)", "map": ["brazo", "antebrazo", "mano"], "desc": "Compartimentos anterior y posterior del brazo y del antebrazo; músculos intrínsecos de la mano.",
+      "embryo": "Masa muscular ventral → flexores/pronadores (nervios de divisiones anteriores: musculocutáneo, mediano, cubital). Masa dorsal → extensores/supinadores (divisiones posteriores: radial, axilar).",
+      "groups": ["Brazo — compartimento anterior", "Brazo — compartimento posterior", "Antebrazo — anterior", "Antebrazo — posterior", "Mano"] },
+    { "id": "miembro-inferior", "es": "Miembro inferior (cadera, muslo, pierna y pie)", "map": ["cadera", "muslo", "pierna", "pie"], "desc": "Región glútea, iliopsoas, compartimentos anterior, medial y posterior del muslo; compartimentos anterior, lateral y posterior de la pierna; pie.",
+      "embryo": "Masa ventral → aductores, isquiotibiales (salvo cabeza corta del bíceps), flexores plantares (obturador, tibial). Masa dorsal → cuádriceps, glúteos, extensores y peroneos (femoral, glúteos, peroneo).",
+      "groups": ["Región anterior de la cadera", "Región glútea", "Muslo — anterior", "Muslo — medial", "Muslo — posterior", "Pierna — anterior", "Pierna — lateral", "Pierna — posterior", "Pie"] }
+  ],
+  "layers": {
+    "superficial": "Plano superficial",
+    "intermedio": "Plano intermedio",
+    "profundo": "Plano profundo"
+  }
+}

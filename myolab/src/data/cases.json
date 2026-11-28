@@ -1,0 +1,67 @@
+[
+  { "id": "caso-facial", "title": "No puedo cerrar el ojo", "level": "intermedio",
+    "vignette": "Caso educativo ficticio. Una persona de 35 años despierta con asimetría facial derecha: no arruga la frente, no cierra completamente el ojo y la comisura bucal cae. La sensibilidad facial es normal.",
+    "questions": [
+      { "q": "¿Qué nervio está afectado con mayor probabilidad?", "options": ["Trigémino (V)", "Facial (VII), periférico", "Facial, lesión central (cortical)", "Hipogloso (XII)"], "answer": 1, "explain": "La afectación de toda la hemicara, incluida la frente, sugiere lesión periférica del VII. En lesiones centrales la frente suele respetarse por inervación cortical bilateral." },
+      { "q": "¿Qué músculo explica la imposibilidad de cerrar el ojo?", "options": ["Elevador del párpado superior", "Orbicular del ojo", "Corrugador superciliar", "Recto superior"], "answer": 1, "explain": "El orbicular del ojo (VII) cierra los párpados. El elevador (III) los abre y está intacto." },
+      { "q": "¿Por qué se acumula comida en el vestíbulo bucal?", "options": ["Debilidad del masetero", "Debilidad del buccinador", "Lesión del nervio bucal (V3)"], "answer": 1, "explain": "El buccinador (VII) mantiene el bolo entre los molares. El nervio bucal del V3 es sensitivo." }
+    ],
+    "related": ["orbicular-ojo", "buccinador", "occipitofrontal", "orbicular-boca"],
+    "takeaways": ["Frente afectada → pensar en lesión periférica.", "Proteger la córnea si el cierre palpebral es incompleto."] },
+  { "id": "caso-axilar", "title": "Luxación de hombro y abducción débil", "level": "intermedio",
+    "vignette": "Caso educativo ficticio. Tras una luxación anterior de hombro reducida, un deportista refiere debilidad para separar el brazo y adormecimiento en la cara lateral del hombro.",
+    "questions": [
+      { "q": "¿Qué nervio se sospecha?", "options": ["Supraescapular", "Axilar", "Musculocutáneo", "Torácico largo"], "answer": 1, "explain": "El nervio axilar rodea el cuello quirúrgico del húmero y se lesiona en luxaciones anteriores y fracturas de esa zona." },
+      { "q": "Además del deltoides, ¿qué músculo comparte esta inervación?", "options": ["Redondo mayor", "Redondo menor", "Infraespinoso", "Subescapular"], "answer": 1, "explain": "El axilar inerva deltoides y redondo menor. El infraespinoso lo inerva el supraescapular." }
+    ],
+    "related": ["deltoides", "redondo-menor"], "takeaways": ["Explorar sensibilidad de la región deltoidea tras luxaciones de hombro."] },
+  { "id": "caso-escapula-alada", "title": "La escápula que se despega", "level": "intermedio",
+    "vignette": "Caso educativo ficticio. Tras una cirugía axilar, una paciente nota que, al empujar contra la pared, el borde medial de su escápula sobresale y le cuesta elevar el brazo por encima de la cabeza.",
+    "questions": [
+      { "q": "¿Qué músculo está debilitado?", "options": ["Romboides mayor", "Serrato anterior", "Trapecio", "Dorsal ancho"], "answer": 1, "explain": "El serrato anterior mantiene la escápula contra el tórax y la rota superiormente." },
+      { "q": "¿Qué nervio lo inerva?", "options": ["Dorsal de la escápula", "Torácico largo", "Toracodorsal", "Accesorio"], "answer": 1, "explain": "El torácico largo (C5–C7) desciende sobre la cara superficial del serrato anterior, expuesto en la cirugía axilar." }
+    ],
+    "related": ["serrato-anterior", "trapecio"], "takeaways": ["Escápula alada medial: serrato/torácico largo. Lateral: trapecio/accesorio."] },
+  { "id": "caso-tunel-carpiano", "title": "Hormigueo nocturno en la mano", "level": "intermedio",
+    "vignette": "Caso educativo ficticio. Persona de 50 años con parestesias nocturnas en pulgar, índice y medio. Atrofia leve de la eminencia tenar.",
+    "questions": [
+      { "q": "¿Qué estructura está comprimida?", "options": ["Nervio cubital en el canal de Guyon", "Nervio mediano en el túnel carpiano", "Nervio radial en el surco"], "answer": 1, "explain": "La distribución sensitiva y la atrofia tenar sugieren compresión del mediano bajo el retináculo flexor." },
+      { "q": "¿Qué músculo se atrofia típicamente?", "options": ["Aductor del pulgar", "Abductor corto del pulgar", "Primer interóseo dorsal"], "answer": 1, "explain": "El abductor corto del pulgar está inervado por el ramo recurrente del mediano. El aductor y los interóseos dependen del cubital." }
+    ],
+    "related": ["abductor-corto-pulgar", "oponente-pulgar", "flexor-corto-pulgar"], "takeaways": ["Tenar = mediano (salvo cabeza profunda del FCP y aductor del pulgar: cubital)."] },
+  { "id": "caso-pie-caido", "title": "Tropezar con la punta del pie", "level": "intermedio",
+    "vignette": "Caso educativo ficticio. Tras una escayola apretada por debajo de la rodilla, una persona arrastra la punta del pie y eleva exageradamente la rodilla al caminar. Disminución de sensibilidad en el dorso del pie.",
+    "questions": [
+      { "q": "¿Qué nervio es el más probablemente lesionado?", "options": ["Tibial", "Peroneo común (en el cuello del peroné)", "Femoral", "Obturador"], "answer": 1, "explain": "El peroneo común rodea el cuello del peroné, superficial y vulnerable a la compresión." },
+      { "q": "¿Qué músculo es el principal responsable del déficit de dorsiflexión?", "options": ["Tibial posterior", "Tibial anterior", "Gastrocnemio", "Peroneo largo"], "answer": 1, "explain": "El tibial anterior (peroneo profundo) es el principal dorsiflexor." }
+    ],
+    "related": ["tibial-anterior", "extensor-largo-dedos", "peroneo-largo"], "takeaways": ["Pie caído + marcha en steppage → peroneo común/profundo."] },
+  { "id": "caso-aquiles", "title": "Un golpe en el talón", "level": "basico",
+    "vignette": "Caso educativo ficticio. Durante un partido, una persona siente un «chasquido» en la parte posterior del tobillo, como si le hubieran golpeado. Puede caminar con dificultad pero no ponerse de puntillas sobre ese pie.",
+    "questions": [
+      { "q": "¿Qué estructura se sospecha lesionada?", "options": ["Ligamento colateral lateral", "Tendón calcáneo", "Tendón del tibial anterior"], "answer": 1, "explain": "El tendón calcáneo une gastrocnemio y sóleo al calcáneo; su rotura impide la flexión plantar potente." },
+      { "q": "La prueba de Thompson positiva significa que al comprimir la pantorrilla…", "options": ["El pie se flexiona plantarmente", "No hay flexión plantar", "El pie se evierte"], "answer": 1, "explain": "Con el tendón roto, la compresión del tríceps sural no transmite movimiento al pie." }
+    ],
+    "related": ["gastrocnemio", "soleo"], "takeaways": ["Algo de flexión plantar puede persistir por flexores largos y peroneos: no descarta rotura."] },
+  { "id": "caso-trendelenburg", "title": "La pelvis que cae", "level": "intermedio",
+    "vignette": "Caso educativo ficticio. Al apoyarse sobre la pierna derecha, la pelvis de una persona desciende del lado izquierdo y el tronco se inclina a la derecha para compensar.",
+    "questions": [
+      { "q": "¿Qué músculo está débil?", "options": ["Glúteo medio izquierdo", "Glúteo medio derecho", "Glúteo mayor izquierdo", "Aductor largo derecho"], "answer": 1, "explain": "El glúteo medio del lado de apoyo (derecho) sostiene la pelvis; si falla, cae el lado contrario." },
+      { "q": "¿Qué nervio lo inerva?", "options": ["Glúteo inferior", "Glúteo superior", "Femoral", "Obturador"], "answer": 1, "explain": "Glúteo superior (L4–S1): glúteos medio y menor y tensor de la fascia lata." }
+    ],
+    "related": ["gluteo-medio", "gluteo-menor", "tensor-fascia-lata"], "takeaways": ["El signo de Trendelenburg señala el lado de apoyo débil."] },
+  { "id": "caso-miastenia", "title": "Párpados que caen al final del día", "level": "universitario",
+    "vignette": "Caso educativo ficticio. Persona de 28 años con ptosis y visión doble que empeoran por la tarde y mejoran tras descansar. Fuerza normal por la mañana.",
+    "questions": [
+      { "q": "¿Dónde se localiza el problema con más probabilidad?", "options": ["Unión neuromuscular", "Nervio oculomotor", "Corteza motora", "Sarcómero"], "answer": 0, "explain": "La debilidad fatigable y fluctuante de músculos oculares es típica de la miastenia gravis (unión neuromuscular)." },
+      { "q": "¿Contra qué se dirigen con más frecuencia los anticuerpos?", "options": ["Canales de Ca²⁺ presinápticos", "Receptor nicotínico de ACh", "Distrofina"], "answer": 1, "explain": "La mayoría tiene anticuerpos contra el receptor de acetilcolina; otros contra MuSK u otras proteínas." }
+    ],
+    "related": ["elevador-parpado", "recto-medial"], "takeaways": ["Fatigabilidad = pensar en unión neuromuscular."] },
+  { "id": "caso-duchenne", "title": "Se levanta apoyándose en sus piernas", "level": "universitario",
+    "vignette": "Caso educativo ficticio. Niño de 5 años con caídas frecuentes, dificultad para subir escaleras y pantorrillas aumentadas de volumen. Para levantarse del suelo apoya las manos en las rodillas y muslos.",
+    "questions": [
+      { "q": "¿Cómo se llama la maniobra descrita?", "options": ["Signo de Trendelenburg", "Signo de Gowers", "Signo de Froment"], "answer": 1, "explain": "Signo de Gowers: compensación de la debilidad de extensores proximales." },
+      { "q": "¿Qué proteína falta en la distrofia de Duchenne?", "options": ["Titina", "Distrofina", "Troponina C", "Miosina"], "answer": 1, "explain": "La distrofina conecta el citoesqueleto con la matriz extracelular; su ausencia hace frágil el sarcolema." }
+    ],
+    "related": ["gluteo-mayor", "recto-femoral", "gastrocnemio"], "takeaways": ["Pseudohipertrofia: aumento de volumen con tejido graso/fibroso, no fuerza."] }
+]

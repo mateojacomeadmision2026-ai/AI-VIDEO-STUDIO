@@ -1,0 +1,161 @@
+{
+  "note": "Rangos de movimiento (ROM) de referencia aproximados para adultos, del tipo publicado por la AAOS y textos de goniometría. Varían con edad, sexo, método y persona. Las animaciones son esquemáticas y NO son mediciones.",
+  "joints": [
+    { "id": "atm", "es": "Articulación temporomandibular", "la": "Articulatio temporomandibularis", "kind": "articulacion",
+      "limits": { "sagital": [0, 30] },
+      "movements": [
+        { "id": "apertura", "es": "Apertura (depresión mandibular)", "anim": { "view": "sagital", "from": 0, "to": 25 }, "romText": "Apertura interincisal de referencia ≈ 40–50 mm; el ángulo del esquema es ilustrativo (rotación + traslación condilar)." },
+        { "id": "cierre", "es": "Cierre (elevación mandibular)", "anim": { "view": "sagital", "from": 25, "to": 0 }, "romText": "Retorno a oclusión." },
+        { "id": "protrusion", "es": "Protrusión", "anim": null, "romText": "Deslizamiento anterior del cóndilo; cualitativo." },
+        { "id": "retrusion", "es": "Retrusión", "anim": null, "romText": "Deslizamiento posterior; cualitativo." },
+        { "id": "lateralidad", "es": "Lateralidad (diducción)", "anim": null, "romText": "Desplazamiento lateral del mentón; cualitativo." }
+      ] },
+    { "id": "ojo", "es": "Globo ocular (movimientos oculares)", "la": "Bulbus oculi", "kind": "no-articular",
+      "limits": {},
+      "movements": [
+        { "id": "elevacion", "es": "Elevación", "anim": null, "romText": "Rotación del globo; no articular." },
+        { "id": "depresion", "es": "Depresión", "anim": null, "romText": "" },
+        { "id": "abduccion", "es": "Abducción", "anim": null, "romText": "" },
+        { "id": "aduccion", "es": "Aducción", "anim": null, "romText": "" },
+        { "id": "intorsion", "es": "Intorsión", "anim": null, "romText": "" },
+        { "id": "extorsion", "es": "Extorsión", "anim": null, "romText": "" }
+      ] },
+    { "id": "cervical", "es": "Columna cervical y cabeza", "la": "Pars cervicalis columnae vertebralis", "kind": "articulacion",
+      "limits": { "sagital": [-45, 45], "frontal": [-45, 45], "transversal": [-60, 60] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 45 }, "romText": "≈ 0–45°" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 0, "to": -45 }, "romText": "≈ 0–45°" },
+        { "id": "flexion-lateral", "es": "Flexión lateral", "anim": { "view": "frontal", "from": 0, "to": 45 }, "romText": "≈ 0–45° a cada lado" },
+        { "id": "rotacion", "es": "Rotación", "anim": { "view": "transversal", "from": 0, "to": 60 }, "romText": "≈ 0–60° a cada lado (algunas fuentes dan valores mayores)" }
+      ] },
+    { "id": "tronco", "es": "Columna toracolumbar (tronco)", "la": "Columna vertebralis thoracolumbalis", "kind": "articulacion",
+      "limits": { "sagital": [-25, 80], "frontal": [-35, 35], "transversal": [-45, 45] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 80 }, "romText": "≈ 0–80°" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 0, "to": -25 }, "romText": "≈ 0–25°" },
+        { "id": "flexion-lateral", "es": "Flexión lateral", "anim": { "view": "frontal", "from": 0, "to": 35 }, "romText": "≈ 0–35° a cada lado" },
+        { "id": "rotacion", "es": "Rotación", "anim": { "view": "transversal", "from": 0, "to": 45 }, "romText": "≈ 0–45° a cada lado" }
+      ] },
+    { "id": "escapulotoracica", "es": "Escapulotorácica (movimientos de la escápula)", "la": "Junctura scapulothoracica (articulación funcional)", "kind": "articulacion",
+      "limits": { "frontal": [0, 60] },
+      "movements": [
+        { "id": "elevacion", "es": "Elevación", "anim": null, "romText": "Desplazamiento craneal; cualitativo." },
+        { "id": "depresion", "es": "Depresión", "anim": null, "romText": "" },
+        { "id": "protraccion", "es": "Protracción (abducción escapular)", "anim": null, "romText": "" },
+        { "id": "retraccion", "es": "Retracción (aducción escapular)", "anim": null, "romText": "" },
+        { "id": "rotacion-superior", "es": "Rotación superior (craneal)", "anim": { "view": "frontal", "from": 0, "to": 60 }, "romText": "≈ 60° durante la elevación completa del brazo (ritmo escapulohumeral, aproximado)." },
+        { "id": "rotacion-inferior", "es": "Rotación inferior (caudal)", "anim": { "view": "frontal", "from": 60, "to": 0 }, "romText": "Retorno" }
+      ] },
+    { "id": "hombro", "es": "Hombro (glenohumeral y complejo del hombro)", "la": "Articulatio humeri", "kind": "articulacion",
+      "limits": { "sagital": [-60, 180], "frontal": [0, 180], "transversal": [-70, 90] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 180 }, "romText": "≈ 0–180° (complejo del hombro completo)" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 0, "to": -60 }, "romText": "≈ 0–60°" },
+        { "id": "abduccion", "es": "Abducción", "anim": { "view": "frontal", "from": 0, "to": 180 }, "romText": "≈ 0–180° (incluye rotación escapular)" },
+        { "id": "aduccion", "es": "Aducción", "anim": { "view": "frontal", "from": 90, "to": 0 }, "romText": "Retorno desde abducción; aducción más allá de 0° requiere flexión." },
+        { "id": "rotacion-interna", "es": "Rotación interna (medial)", "anim": { "view": "transversal", "from": 0, "to": -70 }, "romText": "≈ 0–70°" },
+        { "id": "rotacion-externa", "es": "Rotación externa (lateral)", "anim": { "view": "transversal", "from": 0, "to": 90 }, "romText": "≈ 0–90°" }
+      ] },
+    { "id": "codo", "es": "Codo (humerocubital y humerorradial)", "la": "Articulatio cubiti", "kind": "articulacion",
+      "limits": { "sagital": [0, 150] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 150 }, "romText": "≈ 0–150°" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 150, "to": 0 }, "romText": "Retorno a 0°; hiperextensión individual variable." }
+      ] },
+    { "id": "radioulnar", "es": "Radiocubitales proximal y distal", "la": "Articulationes radioulnares", "kind": "articulacion",
+      "limits": { "transversal": [-80, 80] },
+      "movements": [
+        { "id": "supinacion", "es": "Supinación", "anim": { "view": "transversal", "from": 0, "to": 80 }, "romText": "≈ 0–80° desde posición neutra (pulgar arriba)" },
+        { "id": "pronacion", "es": "Pronación", "anim": { "view": "transversal", "from": 0, "to": -80 }, "romText": "≈ 0–80° desde posición neutra" }
+      ] },
+    { "id": "muneca", "es": "Muñeca (radiocarpiana y mediocarpiana)", "la": "Articulatio radiocarpalis", "kind": "articulacion",
+      "limits": { "sagital": [-70, 80], "frontal": [-30, 20] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión (palmar)", "anim": { "view": "sagital", "from": 0, "to": 80 }, "romText": "≈ 0–80°" },
+        { "id": "extension", "es": "Extensión (dorsal)", "anim": { "view": "sagital", "from": 0, "to": -70 }, "romText": "≈ 0–70°" },
+        { "id": "desviacion-radial", "es": "Desviación radial (abducción)", "anim": { "view": "frontal", "from": 0, "to": 20 }, "romText": "≈ 0–20°" },
+        { "id": "desviacion-cubital", "es": "Desviación cubital (aducción)", "anim": { "view": "frontal", "from": 0, "to": -30 }, "romText": "≈ 0–30°" }
+      ] },
+    { "id": "dedos", "es": "Dedos 2–5 (metacarpofalángicas e interfalángicas)", "la": "Articulationes metacarpophalangeae et interphalangeae manus", "kind": "articulacion",
+      "limits": { "sagital": [0, 90] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 90 }, "romText": "MCF ≈ 0–90°; IFP ≈ 0–100°; IFD ≈ 0–90° (esquema simplificado a un segmento)" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 90, "to": 0 }, "romText": "Retorno; hiperextensión MCF variable." },
+        { "id": "abduccion", "es": "Abducción (separación del eje del 3.er dedo)", "anim": null, "romText": "Cualitativo" },
+        { "id": "aduccion", "es": "Aducción", "anim": null, "romText": "Cualitativo" }
+      ] },
+    { "id": "pulgar", "es": "Pulgar (carpometacarpiana, MCF e IF)", "la": "Articulationes pollicis", "kind": "articulacion",
+      "limits": {},
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": null, "romText": "Los movimientos del pulgar ocurren en planos propios (CMC en silla de montar); representación cualitativa." },
+        { "id": "extension", "es": "Extensión", "anim": null, "romText": "" },
+        { "id": "abduccion", "es": "Abducción", "anim": null, "romText": "" },
+        { "id": "aduccion", "es": "Aducción", "anim": null, "romText": "" },
+        { "id": "oposicion", "es": "Oposición", "anim": null, "romText": "Movimiento compuesto (abducción, flexión y rotación medial del 1.er metacarpiano)." }
+      ] },
+    { "id": "cadera", "es": "Cadera (coxofemoral)", "la": "Articulatio coxae", "kind": "articulacion",
+      "limits": { "sagital": [-30, 120], "frontal": [-30, 45], "transversal": [-45, 45] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 120 }, "romText": "≈ 0–120° (con rodilla flexionada)" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 0, "to": -30 }, "romText": "≈ 0–30°" },
+        { "id": "abduccion", "es": "Abducción", "anim": { "view": "frontal", "from": 0, "to": 45 }, "romText": "≈ 0–45°" },
+        { "id": "aduccion", "es": "Aducción", "anim": { "view": "frontal", "from": 0, "to": -30 }, "romText": "≈ 0–30°" },
+        { "id": "rotacion-interna", "es": "Rotación interna (medial)", "anim": { "view": "transversal", "from": 0, "to": -45 }, "romText": "≈ 0–45°" },
+        { "id": "rotacion-externa", "es": "Rotación externa (lateral)", "anim": { "view": "transversal", "from": 0, "to": 45 }, "romText": "≈ 0–45°" }
+      ] },
+    { "id": "rodilla", "es": "Rodilla (femorotibial)", "la": "Articulatio genus", "kind": "articulacion",
+      "limits": { "sagital": [0, 135] },
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": { "view": "sagital", "from": 0, "to": 135 }, "romText": "≈ 0–135°" },
+        { "id": "extension", "es": "Extensión", "anim": { "view": "sagital", "from": 135, "to": 0 }, "romText": "Retorno a 0°" },
+        { "id": "rotacion-interna", "es": "Rotación interna de la pierna", "anim": null, "romText": "Solo con la rodilla flexionada; cualitativo." },
+        { "id": "rotacion-externa", "es": "Rotación externa de la pierna", "anim": null, "romText": "Solo con la rodilla flexionada; cualitativo." }
+      ] },
+    { "id": "tobillo", "es": "Tobillo (talocrural)", "la": "Articulatio talocruralis", "kind": "articulacion",
+      "limits": { "sagital": [-50, 20] },
+      "movements": [
+        { "id": "dorsiflexion", "es": "Flexión dorsal (dorsiflexión)", "anim": { "view": "sagital", "from": 0, "to": 20 }, "romText": "≈ 0–20°" },
+        { "id": "flexion-plantar", "es": "Flexión plantar", "anim": { "view": "sagital", "from": 0, "to": -50 }, "romText": "≈ 0–50°" }
+      ] },
+    { "id": "subastragalina", "es": "Subastragalina y transversa del tarso", "la": "Articulatio subtalaris", "kind": "articulacion",
+      "limits": { "frontal": [-15, 35] },
+      "movements": [
+        { "id": "inversion", "es": "Inversión", "anim": { "view": "frontal", "from": 0, "to": 35 }, "romText": "≈ 0–35°" },
+        { "id": "eversion", "es": "Eversión", "anim": { "view": "frontal", "from": 0, "to": -15 }, "romText": "≈ 0–15°" }
+      ] },
+    { "id": "dedos-pie", "es": "Dedos del pie", "la": "Articulationes pedis digitorum", "kind": "articulacion",
+      "limits": {},
+      "movements": [
+        { "id": "flexion", "es": "Flexión", "anim": null, "romText": "Cualitativo" },
+        { "id": "extension", "es": "Extensión", "anim": null, "romText": "Cualitativo" },
+        { "id": "abduccion", "es": "Abducción", "anim": null, "romText": "Referida al eje del 2.º dedo" }
+      ] },
+    { "id": "respiracion", "es": "Ventilación (función, no articulación única)", "la": "", "kind": "funcion",
+      "limits": {},
+      "movements": [
+        { "id": "inspiracion", "es": "Inspiración", "anim": null, "romText": "Aumento de los diámetros torácicos." },
+        { "id": "espiracion-forzada", "es": "Espiración forzada", "anim": null, "romText": "La espiración en reposo es principalmente pasiva." }
+      ] },
+    { "id": "prensa-abdominal", "es": "Prensa abdominal (función)", "la": "", "kind": "funcion",
+      "limits": {},
+      "movements": [
+        { "id": "compresion", "es": "Aumento de la presión intraabdominal", "anim": null, "romText": "Defecación, micción, parto, tos, estabilización del tronco." }
+      ] }
+  ],
+  "opposites": {
+    "flexion": "extension", "extension": "flexion",
+    "abduccion": "aduccion", "aduccion": "abduccion",
+    "rotacion-interna": "rotacion-externa", "rotacion-externa": "rotacion-interna",
+    "elevacion": "depresion", "depresion": "elevacion",
+    "protraccion": "retraccion", "retraccion": "protraccion",
+    "rotacion-superior": "rotacion-inferior", "rotacion-inferior": "rotacion-superior",
+    "pronacion": "supinacion", "supinacion": "pronacion",
+    "desviacion-radial": "desviacion-cubital", "desviacion-cubital": "desviacion-radial",
+    "dorsiflexion": "flexion-plantar", "flexion-plantar": "dorsiflexion",
+    "inversion": "eversion", "eversion": "inversion",
+    "apertura": "cierre", "cierre": "apertura",
+    "protrusion": "retrusion", "retrusion": "protrusion",
+    "intorsion": "extorsion", "extorsion": "intorsion",
+    "inspiracion": "espiracion-forzada", "espiracion-forzada": "inspiracion"
+  }
+}

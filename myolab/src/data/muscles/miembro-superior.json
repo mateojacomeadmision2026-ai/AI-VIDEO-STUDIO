@@ -1,0 +1,1567 @@
+[
+ {
+  "id": "coracobraquial",
+  "es": "Coracobraquial",
+  "la": "Musculus coracobrachialis",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Brazo — compartimento anterior",
+  "comp": "anterior del brazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo del compartimento anterior del brazo, atravesado por el nervio musculocutáneo.",
+  "o": "Vértice de la apófisis coracoides",
+  "i": "Tercio medio de la cara medial del húmero",
+  "a1": [
+   "hombro:flexion",
+   "hombro:aduccion"
+  ],
+  "a2": [],
+  "aText": [],
+  "n": [
+   "musculocutaneo"
+  ],
+  "blood": [
+   "Ramas musculares de la arteria braquial"
+  ],
+  "rel": [
+   "Perforado por el nervio musculocutáneo",
+   "Medial a la cabeza corta del bíceps"
+  ],
+  "synergists": [
+   "biceps-braquial",
+   "pectoral-mayor"
+  ],
+  "antagonists": [
+   "deltoides",
+   "triceps-braquial"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "biceps-braquial",
+  "es": "Bíceps braquial",
+  "la": "Musculus biceps brachii",
+  "syn": [
+   "bíceps"
+  ],
+  "region": "miembro-superior",
+  "group": "Brazo — compartimento anterior",
+  "comp": "anterior del brazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "basico",
+  "desc": "Músculo biarticular de dos cabezas; potente supinador y flexor del codo.",
+  "parts": [
+   {
+    "id": "cabeza-larga",
+    "es": "Cabeza larga",
+    "la": "Caput longum",
+    "o": "Tubérculo supraglenoideo de la escápula (y labrum glenoideo)",
+    "i": "Tuberosidad del radio (tendón común) y aponeurosis bicipital",
+    "a": "Estabiliza la cabeza humeral; flexión del hombro"
+   },
+   {
+    "id": "cabeza-corta",
+    "es": "Cabeza corta",
+    "la": "Caput breve",
+    "o": "Vértice de la apófisis coracoides",
+    "i": "Tuberosidad del radio (tendón común) y aponeurosis bicipital",
+    "a": "Flexión y aducción del hombro (débil)"
+   }
+  ],
+  "o": "Tubérculo supraglenoideo (cabeza larga) y apófisis coracoides (cabeza corta)",
+  "i": "Tuberosidad del radio y fascia del antebrazo a través de la aponeurosis bicipital",
+  "ft": "Tendón de la cabeza larga intracapsular, en el surco intertubercular; aponeurosis bicipital (lacertus fibrosus).",
+  "a1": [
+   "codo:flexion",
+   "radioulnar:supinacion"
+  ],
+  "a2": [
+   "hombro:flexion"
+  ],
+  "aText": [
+   "Flexor del codo más eficaz con el antebrazo en supinación"
+  ],
+  "n": [
+   "musculocutaneo"
+  ],
+  "blood": [
+   "Ramas musculares de la arteria braquial"
+  ],
+  "rel": [
+   "La aponeurosis bicipital cruza superficial a la arteria braquial y al nervio mediano en la fosa del codo"
+  ],
+  "synergists": [
+   "braquial",
+   "braquiorradial",
+   "supinador"
+  ],
+  "antagonists": [
+   "triceps-braquial",
+   "pronador-redondo",
+   "pronador-cuadrado"
+  ],
+  "clin": [
+   "Rotura de la cabeza larga: deformidad en «Popeye».",
+   "Reflejo bicipital: explora C5–C6."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "braquial",
+  "es": "Braquial",
+  "la": "Musculus brachialis",
+  "syn": [
+   "braquial anterior (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Brazo — compartimento anterior",
+  "comp": "anterior del brazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "basico",
+  "desc": "Principal flexor del codo en cualquier posición del antebrazo.",
+  "o": "Mitad distal de la cara anterior del húmero",
+  "i": "Apófisis coronoides y tuberosidad del cúbito",
+  "a1": [
+   "codo:flexion"
+  ],
+  "a2": [],
+  "aText": [],
+  "n": [
+   "musculocutaneo",
+   "radial"
+  ],
+  "nNote": "Mayoritariamente musculocutáneo; la parte lateral suele recibir un ramo del radial.",
+  "blood": [
+   "Arteria braquial",
+   "Arteria recurrente radial"
+  ],
+  "rel": [
+   "Profundo al bíceps"
+  ],
+  "synergists": [
+   "biceps-braquial",
+   "braquiorradial"
+  ],
+  "antagonists": [
+   "triceps-braquial",
+   "anconeo"
+  ],
+  "clin": [
+   "Miositis osificante tras traumatismos del codo."
+  ],
+  "pitfall": "Como se inserta en el cúbito (que no rota), su acción no depende de la pronosupinación.",
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "triceps-braquial",
+  "es": "Tríceps braquial",
+  "la": "Musculus triceps brachii",
+  "syn": [
+   "tríceps"
+  ],
+  "region": "miembro-superior",
+  "group": "Brazo — compartimento posterior",
+  "comp": "posterior del brazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "basico",
+  "desc": "Único músculo del compartimento posterior del brazo; tres cabezas.",
+  "parts": [
+   {
+    "id": "cabeza-larga",
+    "es": "Cabeza larga",
+    "la": "Caput longum",
+    "o": "Tubérculo infraglenoideo de la escápula",
+    "i": "Extremo proximal del olécranon",
+    "a": "Extensión del codo; extensión y aducción del hombro"
+   },
+   {
+    "id": "cabeza-lateral",
+    "es": "Cabeza lateral",
+    "la": "Caput laterale",
+    "o": "Cara posterior del húmero, superior al surco del nervio radial",
+    "i": "Extremo proximal del olécranon"
+   },
+   {
+    "id": "cabeza-medial",
+    "es": "Cabeza medial",
+    "la": "Caput mediale",
+    "o": "Cara posterior del húmero, inferior al surco del nervio radial",
+    "i": "Extremo proximal del olécranon y fascia del antebrazo"
+   }
+  ],
+  "o": "Tubérculo infraglenoideo (larga) y cara posterior del húmero (lateral y medial)",
+  "i": "Extremo proximal del olécranon y fascia del antebrazo",
+  "a1": [
+   "codo:extension"
+  ],
+  "a2": [
+   "hombro:extension",
+   "hombro:aduccion"
+  ],
+  "aText": [
+   "Cabeza larga: estabiliza la cabeza humeral en aducción"
+  ],
+  "n": [
+   "radial"
+  ],
+  "blood": [
+   "Arteria braquial profunda",
+   "Arteria colateral cubital superior"
+  ],
+  "rel": [
+   "El nervio radial y la arteria braquial profunda discurren en el surco del nervio radial entre las cabezas lateral y medial"
+  ],
+  "synergists": [
+   "anconeo",
+   "dorsal-ancho"
+  ],
+  "antagonists": [
+   "biceps-braquial",
+   "braquial",
+   "braquiorradial"
+  ],
+  "clin": [
+   "Reflejo tricipital: explora principalmente C7.",
+   "Fractura de la diáfisis humeral: riesgo de lesión del n. radial (la extensión del codo suele conservarse porque los ramos al tríceps salen antes)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "anconeo",
+  "es": "Ancóneo",
+  "la": "Musculus anconeus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "universitario",
+  "desc": "Pequeño músculo triangular posterolateral del codo.",
+  "o": "Epicóndilo lateral del húmero",
+  "i": "Cara lateral del olécranon y parte proximal de la cara posterior del cúbito",
+  "a1": [],
+  "a2": [
+   "codo:extension"
+  ],
+  "aText": [
+   "Estabiliza el codo",
+   "Abduce el cúbito durante la pronación"
+  ],
+  "n": [
+   "radial"
+  ],
+  "blood": [
+   "Arteria interósea recurrente"
+  ],
+  "rel": [
+   "Parcialmente fusionado con la cabeza medial del tríceps"
+  ],
+  "synergists": [
+   "triceps-braquial"
+  ],
+  "antagonists": [
+   "braquial"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "pronador-redondo",
+  "es": "Pronador redondo",
+  "la": "Musculus pronator teres",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Límite medial de la fosa del codo.",
+  "parts": [
+   {
+    "id": "cabeza-humeral",
+    "es": "Cabeza humeral",
+    "la": "Caput humerale",
+    "o": "Epicóndilo medial (tendón flexor común)",
+    "i": "Centro de la cara lateral del radio"
+   },
+   {
+    "id": "cabeza-cubital",
+    "es": "Cabeza cubital",
+    "la": "Caput ulnare",
+    "o": "Apófisis coronoides del cúbito",
+    "i": "Centro de la cara lateral del radio"
+   }
+  ],
+  "o": "Epicóndilo medial del húmero y apófisis coronoides del cúbito",
+  "i": "Parte media de la cara lateral del radio",
+  "a1": [
+   "radioulnar:pronacion"
+  ],
+  "a2": [
+   "codo:flexion"
+  ],
+  "aText": [],
+  "n": [
+   "mediano"
+  ],
+  "blood": [
+   "Arterias cubital y radial (ramas recurrentes)"
+  ],
+  "rel": [
+   "El nervio mediano pasa entre sus dos cabezas"
+  ],
+  "synergists": [
+   "pronador-cuadrado"
+  ],
+  "antagonists": [
+   "supinador",
+   "biceps-braquial"
+  ],
+  "clin": [
+   "Síndrome del pronador: compresión del mediano entre sus cabezas."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "flexor-radial-carpo",
+  "es": "Flexor radial del carpo",
+  "la": "Musculus flexor carpi radialis",
+  "syn": [
+   "palmar mayor (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Flexor superficial; su tendón es referencia para localizar el pulso radial.",
+  "o": "Epicóndilo medial del húmero (tendón flexor común)",
+  "i": "Base del 2.º metacarpiano (y del 3.º)",
+  "a1": [
+   "muneca:flexion",
+   "muneca:desviacion-radial"
+  ],
+  "a2": [],
+  "aText": [],
+  "n": [
+   "mediano"
+  ],
+  "blood": [
+   "Arteria radial"
+  ],
+  "rel": [
+   "La arteria radial se palpa lateral a su tendón"
+  ],
+  "synergists": [
+   "palmar-largo",
+   "flexor-cubital-carpo",
+   "extensor-radial-largo-carpo"
+  ],
+  "antagonists": [
+   "extensor-radial-corto-carpo",
+   "extensor-cubital-carpo"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "palmar-largo",
+  "es": "Palmar largo",
+  "la": "Musculus palmaris longus",
+  "syn": [
+   "palmar menor (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo inconstante con vientre corto y tendón largo.",
+  "o": "Epicóndilo medial del húmero",
+  "i": "Mitad distal del retináculo flexor y vértice de la aponeurosis palmar",
+  "a1": [],
+  "a2": [
+   "muneca:flexion"
+  ],
+  "aText": [
+   "Tensa la aponeurosis palmar"
+  ],
+  "n": [
+   "mediano"
+  ],
+  "blood": [
+   "Arteria cubital"
+  ],
+  "rel": [
+   "El nervio mediano está profundo y algo lateral a su tendón en la muñeca"
+  ],
+  "synergists": [
+   "flexor-radial-carpo"
+  ],
+  "antagonists": [
+   "extensor-radial-corto-carpo"
+  ],
+  "var": [
+   "Ausencia uni o bilateral frecuente; la prevalencia varía entre poblaciones."
+  ],
+  "clin": [
+   "Su tendón se usa como injerto tendinoso."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "flexor-cubital-carpo",
+  "es": "Flexor cubital del carpo",
+  "la": "Musculus flexor carpi ulnaris",
+  "syn": [
+   "cubital anterior (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Flexor superficial más medial; único del grupo superficial inervado por el cubital.",
+  "parts": [
+   {
+    "id": "cabeza-humeral",
+    "es": "Cabeza humeral",
+    "la": "Caput humerale",
+    "o": "Epicóndilo medial",
+    "i": "Pisiforme, gancho del ganchoso y base del 5.º metacarpiano"
+   },
+   {
+    "id": "cabeza-cubital",
+    "es": "Cabeza cubital",
+    "la": "Caput ulnare",
+    "o": "Olécranon y borde posterior del cúbito",
+    "i": "Pisiforme, gancho del ganchoso y base del 5.º metacarpiano"
+   }
+  ],
+  "o": "Epicóndilo medial del húmero, olécranon y borde posterior del cúbito",
+  "i": "Pisiforme, gancho del ganchoso y base del 5.º metacarpiano",
+  "a1": [
+   "muneca:flexion",
+   "muneca:desviacion-cubital"
+  ],
+  "a2": [],
+  "aText": [],
+  "n": [
+   "cubital"
+  ],
+  "blood": [
+   "Arteria recurrente cubital posterior"
+  ],
+  "rel": [
+   "El nervio cubital entra en el antebrazo entre sus dos cabezas (túnel cubital)"
+  ],
+  "synergists": [
+   "flexor-radial-carpo",
+   "extensor-cubital-carpo"
+  ],
+  "antagonists": [
+   "extensor-radial-largo-carpo",
+   "extensor-radial-corto-carpo"
+  ],
+  "clin": [
+   "Síndrome del túnel cubital."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "flexor-superficial-dedos",
+  "es": "Flexor superficial de los dedos",
+  "la": "Musculus flexor digitorum superficialis",
+  "syn": [
+   "flexor común superficial de los dedos (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "intermedio",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Capa intermedia del compartimento anterior; cuatro tendones para los dedos 2–5.",
+  "parts": [
+   {
+    "id": "cabeza-humerocubital",
+    "es": "Cabeza humerocubital",
+    "la": "Caput humeroulnare",
+    "o": "Epicóndilo medial y apófisis coronoides",
+    "i": "Falanges medias de los dedos 2–5"
+   },
+   {
+    "id": "cabeza-radial",
+    "es": "Cabeza radial",
+    "la": "Caput radiale",
+    "o": "Mitad superior del borde anterior del radio",
+    "i": "Falanges medias de los dedos 2–5"
+   }
+  ],
+  "o": "Epicóndilo medial, apófisis coronoides y borde anterior del radio",
+  "i": "Caras laterales de las falanges medias de los dedos 2–5",
+  "ft": "Sus tendones se bifurcan (quiasma tendinoso) para dejar pasar los del flexor profundo.",
+  "a1": [
+   "dedos:flexion"
+  ],
+  "a2": [
+   "muneca:flexion"
+  ],
+  "aText": [
+   "Flexiona las interfalángicas proximales y las metacarpofalángicas"
+  ],
+  "n": [
+   "mediano"
+  ],
+  "blood": [
+   "Arterias cubital y radial"
+  ],
+  "rel": [
+   "El nervio mediano discurre adherido a su cara profunda"
+  ],
+  "synergists": [
+   "flexor-profundo-dedos"
+  ],
+  "antagonists": [
+   "extensor-dedos"
+  ],
+  "clin": [
+   "Exploración: flexión de la IFP con los demás dedos sujetos en extensión."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "flexor-profundo-dedos",
+  "es": "Flexor profundo de los dedos",
+  "la": "Musculus flexor digitorum profundus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Único músculo que flexiona las interfalángicas distales; doble inervación.",
+  "o": "Tres cuartos proximales de las caras medial y anterior del cúbito y membrana interósea",
+  "i": "Bases de las falanges distales de los dedos 2–5 (cara palmar)",
+  "a1": [
+   "dedos:flexion"
+  ],
+  "a2": [
+   "muneca:flexion"
+  ],
+  "aText": [
+   "Único flexor de las interfalángicas distales"
+  ],
+  "n": [
+   "interoseo-anterior",
+   "cubital"
+  ],
+  "nNote": "Porción lateral (dedos 2–3): interóseo anterior (mediano). Porción medial (dedos 4–5): cubital.",
+  "blood": [
+   "Arterias cubital e interósea anterior"
+  ],
+  "rel": [
+   "Sus tendones dan origen a los lumbricales"
+  ],
+  "synergists": [
+   "flexor-superficial-dedos",
+   "lumbricales"
+  ],
+  "antagonists": [
+   "extensor-dedos"
+  ],
+  "clin": [
+   "Lesión cubital proximal: pérdida de flexión distal de 4.º–5.º dedos («paradoja cubital»)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "flexor-largo-pulgar",
+  "es": "Flexor largo del pulgar",
+  "la": "Musculus flexor pollicis longus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Flexor profundo lateral del antebrazo.",
+  "o": "Cara anterior del radio y membrana interósea adyacente",
+  "i": "Base de la falange distal del pulgar",
+  "a1": [
+   "pulgar:flexion"
+  ],
+  "a2": [],
+  "aText": [
+   "Flexión de la interfalángica del pulgar"
+  ],
+  "n": [
+   "interoseo-anterior"
+  ],
+  "blood": [
+   "Arteria interósea anterior"
+  ],
+  "rel": [
+   "Atraviesa el túnel carpiano"
+  ],
+  "synergists": [
+   "flexor-corto-pulgar"
+  ],
+  "antagonists": [
+   "extensor-largo-pulgar"
+  ],
+  "clin": [
+   "Lesión del n. interóseo anterior: imposibilidad de hacer el signo «OK» (pinza en lágrima)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "pronador-cuadrado",
+  "es": "Pronador cuadrado",
+  "la": "Musculus pronator quadratus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — anterior",
+  "comp": "anterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo cuadrilátero profundo en la parte distal del antebrazo; principal pronador.",
+  "o": "Cuarto distal de la cara anterior del cúbito",
+  "i": "Cuarto distal de la cara anterior del radio",
+  "a1": [
+   "radioulnar:pronacion"
+  ],
+  "a2": [],
+  "aText": [
+   "Mantiene unidos radio y cúbito distalmente"
+  ],
+  "n": [
+   "interoseo-anterior"
+  ],
+  "blood": [
+   "Arteria interósea anterior"
+  ],
+  "rel": [
+   "El más profundo de la región anterior distal"
+  ],
+  "synergists": [
+   "pronador-redondo"
+  ],
+  "antagonists": [
+   "supinador",
+   "biceps-braquial"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "braquiorradial",
+  "es": "Braquiorradial",
+  "la": "Musculus brachioradialis",
+  "syn": [
+   "supinador largo (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior (grupo lateral) del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Flexor del codo pese a estar inervado por el radial y pertenecer al compartimento posterior.",
+  "o": "Dos tercios proximales de la cresta supracondílea lateral del húmero",
+  "i": "Cara lateral del extremo distal del radio, proximal a la apófisis estiloides",
+  "a1": [
+   "codo:flexion"
+  ],
+  "a2": [],
+  "aText": [
+   "Más eficaz con el antebrazo en posición neutra (semipronación)"
+  ],
+  "n": [
+   "radial"
+  ],
+  "blood": [
+   "Arteria recurrente radial"
+  ],
+  "rel": [
+   "Límite lateral de la fosa del codo; cubre el ramo superficial del radial"
+  ],
+  "synergists": [
+   "biceps-braquial",
+   "braquial"
+  ],
+  "antagonists": [
+   "triceps-braquial"
+  ],
+  "clin": [
+   "Reflejo braquiorradial (estilorradial): C5–C6."
+  ],
+  "pitfall": "Es una excepción: músculo «extensor» por compartimento e inervación, pero flexor del codo por acción.",
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "extensor-radial-largo-carpo",
+  "es": "Extensor radial largo del carpo",
+  "la": "Musculus extensor carpi radialis longus",
+  "syn": [
+   "primer radial externo (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Extensor superficial lateral.",
+  "o": "Cresta supracondílea lateral del húmero",
+  "i": "Dorso de la base del 2.º metacarpiano",
+  "a1": [
+   "muneca:extension",
+   "muneca:desviacion-radial"
+  ],
+  "a2": [],
+  "aText": [
+   "Fija la muñeca durante la prensión"
+  ],
+  "n": [
+   "radial"
+  ],
+  "blood": [
+   "Arteria recurrente radial"
+  ],
+  "rel": [
+   "2.º compartimento extensor dorsal (con el ERCC)"
+  ],
+  "synergists": [
+   "extensor-radial-corto-carpo",
+   "flexor-radial-carpo"
+  ],
+  "antagonists": [
+   "flexor-cubital-carpo"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "extensor-radial-corto-carpo",
+  "es": "Extensor radial corto del carpo",
+  "la": "Musculus extensor carpi radialis brevis",
+  "syn": [
+   "segundo radial externo (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Extensor superficial que nace del tendón extensor común.",
+  "o": "Epicóndilo lateral del húmero (tendón extensor común)",
+  "i": "Dorso de la base del 3.er metacarpiano",
+  "a1": [
+   "muneca:extension"
+  ],
+  "a2": [
+   "muneca:desviacion-radial"
+  ],
+  "aText": [
+   "Estabiliza la muñeca durante la prensión"
+  ],
+  "n": [
+   "interoseo-posterior",
+   "radial"
+  ],
+  "nNote": "Ramo profundo del radial (descrito también desde el tronco del radial).",
+  "blood": [
+   "Arteria recurrente radial"
+  ],
+  "rel": [
+   "Medial al extensor radial largo"
+  ],
+  "synergists": [
+   "extensor-radial-largo-carpo",
+   "extensor-cubital-carpo"
+  ],
+  "antagonists": [
+   "flexor-radial-carpo",
+   "palmar-largo",
+   "flexor-cubital-carpo"
+  ],
+  "clin": [
+   "Epicondilalgia lateral («codo de tenista»): tendinopatía de su origen."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "extensor-dedos",
+  "es": "Extensor de los dedos",
+  "la": "Musculus extensor digitorum",
+  "syn": [
+   "extensor común de los dedos (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Principal extensor de los dedos 2–5.",
+  "o": "Epicóndilo lateral del húmero (tendón extensor común)",
+  "i": "Expansiones extensoras (aparato extensor dorsal) de los dedos 2–5",
+  "ft": "Conexiones intertendinosas en el dorso de la mano; aparato extensor con bandeletas central y laterales.",
+  "a1": [
+   "dedos:extension"
+  ],
+  "a2": [
+   "muneca:extension"
+  ],
+  "aText": [
+   "Extiende principalmente las metacarpofalángicas; las interfalángicas con ayuda de interóseos y lumbricales"
+  ],
+  "n": [
+   "interoseo-posterior"
+  ],
+  "blood": [
+   "Arteria interósea posterior"
+  ],
+  "rel": [
+   "4.º compartimento extensor dorsal"
+  ],
+  "synergists": [
+   "lumbricales"
+  ],
+  "antagonists": [
+   "flexor-superficial-dedos",
+   "flexor-profundo-dedos"
+  ],
+  "clin": [
+   "Dedo en martillo: rotura de la inserción terminal del aparato extensor."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "extensor-cubital-carpo",
+  "es": "Extensor cubital del carpo",
+  "la": "Musculus extensor carpi ulnaris",
+  "syn": [
+   "cubital posterior (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Extensor superficial más medial.",
+  "o": "Epicóndilo lateral del húmero y borde posterior del cúbito",
+  "i": "Dorso de la base del 5.º metacarpiano",
+  "a1": [
+   "muneca:extension",
+   "muneca:desviacion-cubital"
+  ],
+  "a2": [],
+  "aText": [],
+  "n": [
+   "interoseo-posterior"
+  ],
+  "blood": [
+   "Arteria cubital (ramas)",
+   "Arteria interósea posterior"
+  ],
+  "rel": [
+   "6.º compartimento extensor dorsal"
+  ],
+  "synergists": [
+   "flexor-cubital-carpo",
+   "extensor-radial-corto-carpo"
+  ],
+  "antagonists": [
+   "flexor-radial-carpo"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "supinador",
+  "es": "Supinador",
+  "la": "Musculus supinator",
+  "syn": [
+   "supinador corto (terminología antigua)"
+  ],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Envuelve el tercio proximal del radio; atravesado por el ramo profundo del radial.",
+  "o": "Epicóndilo lateral, ligamentos colateral radial y anular, fosa y cresta del supinador del cúbito",
+  "i": "Caras lateral, posterior y anterior del tercio proximal del radio",
+  "a1": [
+   "radioulnar:supinacion"
+  ],
+  "a2": [],
+  "aText": [
+   "Supinación lenta y sin resistencia (el bíceps aporta la potencia)"
+  ],
+  "n": [
+   "interoseo-posterior"
+  ],
+  "blood": [
+   "Arterias recurrente radial e interósea recurrente"
+  ],
+  "rel": [
+   "El ramo profundo del radial lo atraviesa (arcada de Frohse en su borde proximal)"
+  ],
+  "synergists": [
+   "biceps-braquial"
+  ],
+  "antagonists": [
+   "pronador-redondo",
+   "pronador-cuadrado"
+  ],
+  "clin": [
+   "Síndrome del nervio interóseo posterior (compresión en la arcada de Frohse)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "abductor-largo-pulgar",
+  "es": "Abductor largo del pulgar",
+  "la": "Musculus abductor pollicis longus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo profundo «outcropping» que emerge lateralmente en el antebrazo distal.",
+  "o": "Caras posteriores de la mitad proximal del cúbito, del radio y de la membrana interósea",
+  "i": "Base del 1.er metacarpiano (cara lateral)",
+  "a1": [
+   "pulgar:abduccion"
+  ],
+  "a2": [
+   "pulgar:extension",
+   "muneca:desviacion-radial"
+  ],
+  "aText": [],
+  "n": [
+   "interoseo-posterior"
+  ],
+  "blood": [
+   "Arteria interósea posterior"
+  ],
+  "rel": [
+   "1.er compartimento extensor dorsal con el extensor corto del pulgar; límite anterior de la tabaquera anatómica"
+  ],
+  "synergists": [
+   "extensor-corto-pulgar",
+   "abductor-corto-pulgar"
+  ],
+  "antagonists": [
+   "aductor-pulgar"
+  ],
+  "clin": [
+   "Tenosinovitis estenosante de De Quervain (con el extensor corto del pulgar)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "extensor-corto-pulgar",
+  "es": "Extensor corto del pulgar",
+  "la": "Musculus extensor pollicis brevis",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "universitario",
+  "desc": "Acompaña al abductor largo del pulgar.",
+  "o": "Cara posterior del tercio distal del radio y membrana interósea",
+  "i": "Dorso de la base de la falange proximal del pulgar",
+  "a1": [
+   "pulgar:extension"
+  ],
+  "a2": [
+   "pulgar:abduccion"
+  ],
+  "aText": [
+   "Extiende la MCF y la CMC del pulgar"
+  ],
+  "n": [
+   "interoseo-posterior"
+  ],
+  "blood": [
+   "Arteria interósea posterior"
+  ],
+  "rel": [
+   "Límite anterior (lateral) de la tabaquera anatómica"
+  ],
+  "synergists": [
+   "extensor-largo-pulgar",
+   "abductor-largo-pulgar"
+  ],
+  "antagonists": [
+   "flexor-corto-pulgar"
+  ],
+  "clin": [
+   "Tenosinovitis de De Quervain."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "extensor-largo-pulgar",
+  "es": "Extensor largo del pulgar",
+  "la": "Musculus extensor pollicis longus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Antebrazo — posterior",
+  "comp": "posterior del antebrazo",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Su tendón utiliza el tubérculo dorsal del radio como polea.",
+  "o": "Cara posterior del tercio medio del cúbito y membrana interósea",
+  "i": "Dorso de la base de la falange distal del pulgar",
+  "a1": [
+   "pulgar:extension"
+  ],
+  "a2": [],
+  "aText": [
+   "Extiende todas las articulaciones del pulgar"
+  ],
+  "n": [
+   "interoseo-posterior"
+  ],
+  "blood": [
+   "Arteria interósea posterior"
+  ],
+  "rel": [
+   "Límite posterior (medial) de la tabaquera anatómica; 3.er compartimento extensor dorsal"
+  ],
+  "synergists": [
+   "extensor-corto-pulgar"
+  ],
+  "antagonists": [
+   "flexor-largo-pulgar"
+  ],
+  "clin": [
+   "Rotura tardía tras fractura de radio distal (roce sobre el tubérculo dorsal)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "abductor-corto-pulgar",
+  "es": "Abductor corto del pulgar",
+  "la": "Musculus abductor pollicis brevis",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "tenar",
+  "layer": "superficial",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo tenar superficial.",
+  "o": "Retináculo flexor y tubérculos del escafoides y del trapecio",
+  "i": "Lado lateral de la base de la falange proximal del pulgar",
+  "a1": [
+   "pulgar:abduccion"
+  ],
+  "a2": [
+   "pulgar:oposicion"
+  ],
+  "aText": [],
+  "n": [
+   "recurrente-mediano"
+  ],
+  "blood": [
+   "Rama palmar superficial de la arteria radial"
+  ],
+  "rel": [
+   "Eminencia tenar"
+  ],
+  "synergists": [
+   "abductor-largo-pulgar",
+   "oponente-pulgar"
+  ],
+  "antagonists": [
+   "aductor-pulgar"
+  ],
+  "clin": [
+   "Atrofia tenar y debilidad de la abducción en el síndrome del túnel carpiano."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "oponente-pulgar",
+  "es": "Oponente del pulgar",
+  "la": "Musculus opponens pollicis",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "tenar",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo tenar profundo.",
+  "o": "Retináculo flexor y tubérculo del trapecio",
+  "i": "Borde lateral del 1.er metacarpiano",
+  "a1": [
+   "pulgar:oposicion"
+  ],
+  "a2": [],
+  "aText": [],
+  "n": [
+   "recurrente-mediano"
+  ],
+  "blood": [
+   "Rama palmar superficial de la arteria radial"
+  ],
+  "rel": [
+   "Profundo al abductor corto del pulgar"
+  ],
+  "synergists": [
+   "abductor-corto-pulgar",
+   "flexor-corto-pulgar"
+  ],
+  "antagonists": [],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "flexor-corto-pulgar",
+  "es": "Flexor corto del pulgar",
+  "la": "Musculus flexor pollicis brevis",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "tenar",
+  "layer": "superficial",
+  "side": "par",
+  "level": "universitario",
+  "desc": "Músculo tenar con dos cabezas de inervación distinta.",
+  "parts": [
+   {
+    "id": "cabeza-superficial",
+    "es": "Cabeza superficial",
+    "la": "Caput superficiale",
+    "o": "Retináculo flexor y tubérculo del trapecio",
+    "i": "Lado lateral de la base de la falange proximal del pulgar",
+    "n": [
+     "recurrente-mediano"
+    ]
+   },
+   {
+    "id": "cabeza-profunda",
+    "es": "Cabeza profunda",
+    "la": "Caput profundum",
+    "o": "Trapezoide y hueso grande",
+    "i": "Lado lateral de la base de la falange proximal del pulgar",
+    "n": [
+     "cubital"
+    ]
+   }
+  ],
+  "o": "Retináculo flexor, trapecio, trapezoide y grande",
+  "i": "Lado lateral de la base de la falange proximal del pulgar",
+  "a1": [
+   "pulgar:flexion"
+  ],
+  "a2": [
+   "pulgar:oposicion"
+  ],
+  "aText": [
+   "Flexiona la MCF del pulgar"
+  ],
+  "n": [
+   "recurrente-mediano",
+   "cubital"
+  ],
+  "nNote": "Cabeza superficial: ramo recurrente del mediano. Cabeza profunda: ramo profundo del cubital.",
+  "blood": [
+   "Rama palmar superficial de la arteria radial"
+  ],
+  "rel": [
+   "Medial al abductor corto"
+  ],
+  "synergists": [
+   "flexor-largo-pulgar",
+   "oponente-pulgar"
+  ],
+  "antagonists": [
+   "extensor-corto-pulgar"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "aductor-pulgar",
+  "es": "Aductor del pulgar",
+  "la": "Musculus adductor pollicis",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "aductor",
+  "layer": "profundo",
+  "side": "par",
+  "level": "intermedio",
+  "desc": "Músculo profundo de la palma con cabezas oblicua y transversa.",
+  "parts": [
+   {
+    "id": "cabeza-oblicua",
+    "es": "Cabeza oblicua",
+    "la": "Caput obliquum",
+    "o": "Bases de los metacarpianos 2.º y 3.º, hueso grande y huesos adyacentes",
+    "i": "Lado medial de la base de la falange proximal del pulgar"
+   },
+   {
+    "id": "cabeza-transversa",
+    "es": "Cabeza transversa",
+    "la": "Caput transversum",
+    "o": "Cara anterior de la diáfisis del 3.er metacarpiano",
+    "i": "Lado medial de la base de la falange proximal del pulgar"
+   }
+  ],
+  "o": "Metacarpianos 2.º–3.º y hueso grande (oblicua); diáfisis del 3.er metacarpiano (transversa)",
+  "i": "Lado medial de la base de la falange proximal del pulgar",
+  "a1": [
+   "pulgar:aduccion"
+  ],
+  "a2": [],
+  "aText": [
+   "Fuerza de la pinza lateral"
+  ],
+  "n": [
+   "cubital"
+  ],
+  "nNote": "Ramo profundo del cubital.",
+  "blood": [
+   "Arco palmar profundo"
+  ],
+  "rel": [
+   "La arteria radial entra en la palma entre sus cabezas o junto a ellas"
+  ],
+  "synergists": [],
+  "antagonists": [
+   "abductor-largo-pulgar",
+   "abductor-corto-pulgar"
+  ],
+  "clin": [
+   "Signo de Froment: compensación con el flexor largo del pulgar cuando el aductor está débil (lesión cubital)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "interoseos-dorsales-mano",
+  "es": "Interóseos dorsales de la mano",
+  "la": "Musculi interossei dorsales manus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "interóseo",
+  "layer": "profundo",
+  "side": "par",
+  "sideNote": "Cuatro músculos por mano.",
+  "level": "intermedio",
+  "desc": "Cuatro músculos bipenniformes entre los metacarpianos; abductores de los dedos (regla DAB).",
+  "o": "Caras adyacentes de dos metacarpianos",
+  "i": "Bases de las falanges proximales y expansiones extensoras de los dedos 2–4",
+  "a1": [
+   "dedos:abduccion"
+  ],
+  "a2": [
+   "dedos:flexion"
+  ],
+  "aText": [
+   "Flexionan MCF y extienden IF (vía aparato extensor)"
+  ],
+  "n": [
+   "cubital"
+  ],
+  "nNote": "Ramo profundo del cubital.",
+  "blood": [
+   "Arterias metacarpianas dorsales y palmares"
+  ],
+  "rel": [
+   "Entre los metacarpianos, dorsales a los interóseos palmares"
+  ],
+  "synergists": [
+   "abductor-menique"
+  ],
+  "antagonists": [
+   "interoseos-palmares"
+  ],
+  "clin": [
+   "Atrofia de los espacios interóseos en lesión cubital (prueba de la tarjeta para los palmares)."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "interoseos-palmares",
+  "es": "Interóseos palmares",
+  "la": "Musculi interossei palmares",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "interóseo",
+  "layer": "profundo",
+  "side": "par",
+  "sideNote": "Tres (o cuatro, según la descripción) por mano.",
+  "level": "intermedio",
+  "desc": "Músculos unipenniformes aductores de los dedos (regla PAD).",
+  "o": "Caras palmares de los metacarpianos 2.º, 4.º y 5.º",
+  "i": "Bases de las falanges proximales y expansiones extensoras de los dedos 2.º, 4.º y 5.º",
+  "a1": [
+   "dedos:aduccion"
+  ],
+  "a2": [
+   "dedos:flexion"
+  ],
+  "aText": [
+   "Flexionan MCF y extienden IF"
+  ],
+  "n": [
+   "cubital"
+  ],
+  "nNote": "Ramo profundo del cubital.",
+  "blood": [
+   "Arterias metacarpianas palmares"
+  ],
+  "rel": [
+   "Palmares respecto a los interóseos dorsales"
+  ],
+  "synergists": [],
+  "antagonists": [
+   "interoseos-dorsales-mano"
+  ],
+  "var": [
+   "Algunos textos describen un 1.er interóseo palmar para el pulgar."
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "lumbricales",
+  "es": "Lumbricales de la mano",
+  "la": "Musculi lumbricales manus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "palmar central",
+  "layer": "intermedio",
+  "side": "par",
+  "sideNote": "Cuatro por mano.",
+  "level": "intermedio",
+  "desc": "Cuatro músculos que nacen de tendones (flexor profundo) y terminan en tendones (aparato extensor).",
+  "o": "Tendones del flexor profundo de los dedos",
+  "i": "Lados laterales de las expansiones extensoras de los dedos 2–5",
+  "a1": [
+   "dedos:flexion"
+  ],
+  "a2": [
+   "dedos:extension"
+  ],
+  "aText": [
+   "Flexionan MCF y extienden IF (posición «intrínseca plus»)"
+  ],
+  "n": [
+   "mediano",
+   "cubital"
+  ],
+  "nNote": "1.º y 2.º: mediano. 3.º y 4.º: cubital (ramo profundo).",
+  "blood": [
+   "Arcos palmares superficial y profundo"
+  ],
+  "rel": [
+   "En la palma, junto a los tendones del flexor profundo"
+  ],
+  "synergists": [
+   "interoseos-dorsales-mano",
+   "extensor-dedos"
+  ],
+  "antagonists": [],
+  "clin": [
+   "Mano en garra cubital: hiperextensión MCF y flexión IF en 4.º–5.º dedos por pérdida de lumbricales mediales e interóseos."
+  ],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ },
+ {
+  "id": "abductor-menique",
+  "es": "Abductor del meñique",
+  "la": "Musculus abductor digiti minimi manus",
+  "syn": [],
+  "region": "miembro-superior",
+  "group": "Mano",
+  "comp": "hipotenar",
+  "layer": "superficial",
+  "side": "par",
+  "level": "universitario",
+  "desc": "Músculo hipotenar superficial.",
+  "o": "Pisiforme",
+  "i": "Lado medial de la base de la falange proximal del 5.º dedo",
+  "a1": [
+   "dedos:abduccion"
+  ],
+  "a2": [
+   "dedos:flexion"
+  ],
+  "aText": [
+   "Abduce el 5.º dedo"
+  ],
+  "n": [
+   "cubital"
+  ],
+  "nNote": "Ramo profundo del cubital.",
+  "blood": [
+   "Rama palmar profunda de la arteria cubital"
+  ],
+  "rel": [
+   "Eminencia hipotenar"
+  ],
+  "synergists": [
+   "interoseos-dorsales-mano"
+  ],
+  "antagonists": [
+   "interoseos-palmares"
+  ],
+  "clin": [],
+  "src": [
+   "openstax-ap2e",
+   "fipat-ta2"
+  ],
+  "review": "borrador"
+ }
+]
