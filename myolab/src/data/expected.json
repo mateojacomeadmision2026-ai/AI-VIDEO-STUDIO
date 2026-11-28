@@ -1,0 +1,15 @@
+{
+  "note": "Músculos esperados para un atlas completo que aún NO tienen ficha en MyoLab (solo nombres; no se han redactado datos).",
+  "pending": {
+    "cabeza": ["Prócer", "Nasal", "Risorio", "Cigomático menor", "Elevador del ángulo de la boca", "Depresor del labio inferior", "Elevador del labio superior y del ala de la nariz", "Auriculares (anterior, superior, posterior)", "Músculos de la lengua (geniogloso, hiogloso, estilogloso, palatogloso)", "Músculos del paladar blando", "Constrictores de la faringe", "Músculos intrínsecos de la laringe", "Estapedio", "Tensor del tímpano"],
+    "cuello": ["Tirohioideo", "Escaleno posterior", "Largo de la cabeza", "Recto anterior de la cabeza", "Recto lateral de la cabeza", "Suboccipitales (rectos posteriores mayor y menor, oblicuos superior e inferior de la cabeza)"],
+    "espalda": ["Serrato posterior superior", "Serrato posterior inferior", "Esplenio del cuello", "Semiespinoso", "Rotadores", "Interespinosos", "Intertransversos", "Elevadores de las costillas"],
+    "torax": ["Intercostales íntimos", "Subcostales", "Transverso del tórax", "Pectoral mayor: variantes esternales"],
+    "abdomen": ["Piramidal", "Cremáster"],
+    "pelvis": [],
+    "perine": ["Transverso profundo del periné", "Compresor de la uretra", "Esfínter uretrovaginal"],
+    "cintura-escapular": [],
+    "miembro-superior": ["Extensor del índice", "Extensor del meñique", "Oponente del meñique", "Flexor corto del meñique", "Palmar corto"],
+    "miembro-inferior": ["Gemelo superior", "Gemelo inferior", "Obturador externo", "Plantar", "Articular de la rodilla", "Peroneo tercero", "Extensor corto de los dedos", "Extensor corto del dedo gordo", "Cuadrado plantar", "Lumbricales del pie", "Flexor corto del dedo gordo", "Aductor del dedo gordo", "Abductor del meñique (pie)", "Flexor corto del meñique (pie)", "Interóseos plantares", "Interóseos dorsales del pie"]
+  }
+}

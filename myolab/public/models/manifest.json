@@ -1,0 +1,4 @@
+{
+  "note": "No se distribuyen mallas anatómicas en esta versión: las fuentes candidatas (BodyParts3D, Z-Anatomy) no eran accesibles desde el entorno de construcción. Para añadir un modelo: preparar GLB optimizado (ver docs/MODELOS.md), copiarlo a public/models/ y registrarlo aquí con licencia y atribución.",
+  "models": []
+}

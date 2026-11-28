@@ -1,0 +1,221 @@
+[
+  { "id": "tipos-musculo", "title": "Los tres tipos de tejido muscular", "topic": "Histología", "level": "basico", "minutes": 8,
+    "summary": "Esquelético, cardíaco y liso: estructura, control y función.",
+    "sections": [
+      { "h": "Idea central", "p": ["Todo tejido muscular convierte energía química (ATP) en fuerza mecánica mediante la interacción actina–miosina. Lo que cambia entre tipos es la organización de esas proteínas, el control nervioso y la velocidad."], "diagram": "tipos-musculo" },
+      { "h": "Músculo esquelético", "p": ["Fibras largas, multinucleadas (núcleos periféricos) y estriadas. Control voluntario por motoneuronas somáticas. Mueve el esqueleto, mantiene la postura y genera calor."] },
+      { "h": "Músculo cardíaco", "p": ["Células estriadas, ramificadas, con uno o dos núcleos centrales, unidas por discos intercalares que permiten que el corazón se contraiga como una unidad funcional. Actividad intrínseca (marcapasos) modulada por el sistema nervioso autónomo."] },
+      { "h": "Músculo liso", "p": ["Células fusiformes, mononucleadas, sin sarcómeros visibles (no estriadas). En paredes de vísceras huecas y vasos. Contracción lenta y sostenida, control autónomo, hormonal y local."] }
+    ],
+    "keyPoints": ["Estriado = sarcómeros ordenados (esquelético y cardíaco).", "Voluntario solo el esquelético.", "Discos intercalares: exclusivos del cardíaco."],
+    "quiz": [
+      { "q": "¿Qué tipo de músculo tiene discos intercalares?", "options": ["Esquelético", "Cardíaco", "Liso", "Los tres"], "answer": 1, "explain": "Los discos intercalares (desmosomas, fascias adherentes y uniones comunicantes) unen cardiomiocitos." },
+      { "q": "¿Cuál NO es estriado?", "options": ["Esquelético", "Cardíaco", "Liso"], "answer": 2, "explain": "El liso carece de sarcómeros alineados; por eso no muestra estrías." }
+    ],
+    "related": [], "src": ["openstax-ap2e"] },
+  { "id": "organizacion-musculo", "title": "Del músculo al sarcómero: organización y tejido conectivo", "topic": "Histología", "level": "basico", "minutes": 10,
+    "summary": "Jerarquía estructural y envolturas: epimisio, perimisio, endomisio, tendón, fascia y aponeurosis.",
+    "sections": [
+      { "h": "Jerarquía", "p": ["Músculo → fascículos → fibras (células) → miofibrillas → sarcómeros → miofilamentos (actina, miosina)."], "diagram": "jerarquia" },
+      { "h": "Envolturas", "p": ["El epimisio rodea el músculo completo; el perimisio, cada fascículo; el endomisio, cada fibra. Las tres capas se continúan con el tendón, de modo que la fuerza de cada fibra se transmite al hueso."] },
+      { "h": "Tendón, aponeurosis y fascia", "p": ["El tendón es tejido conectivo denso regular rico en colágeno tipo I. Una aponeurosis es un tendón laminar. La fascia profunda envuelve grupos musculares y forma compartimentos con su propia irrigación e inervación."] },
+      { "h": "Arquitectura", "p": ["Músculos fusiformes favorecen el recorrido; los penniformes (uni-, bi-, multipenniformes) empaquetan más fibras en paralelo y generan más fuerza para el mismo volumen."] }
+    ],
+    "keyPoints": ["Epi-, peri- y endomisio: de fuera a dentro.", "La fuerza depende del área de sección fisiológica (fibras en paralelo).", "Los compartimentos explican el síndrome compartimental."],
+    "quiz": [
+      { "q": "¿Qué envoltura rodea cada fascículo?", "options": ["Endomisio", "Perimisio", "Epimisio", "Sarcolema"], "answer": 1, "explain": "Perimisio = alrededor del fascículo. El endomisio rodea cada fibra." },
+      { "q": "Una aponeurosis es…", "options": ["Un ligamento", "Un tendón laminar", "Una bolsa sinovial", "Un tipo de cartílago"], "answer": 1, "explain": "La aponeurosis es tejido tendinoso aplanado, p. ej., la del oblicuo externo." }
+    ],
+    "related": [], "src": ["openstax-ap2e"] },
+  { "id": "terminologia-funcional", "title": "Terminología funcional: origen, inserción y roles musculares", "topic": "Anatomía funcional", "level": "basico", "minutes": 9,
+    "summary": "Cómo leer una ficha muscular y describir movimientos con precisión.",
+    "sections": [
+      { "h": "Origen e inserción", "p": ["Por convención, el origen es la fijación proximal o más estable y la inserción la distal o más móvil. En cadena cinética cerrada (p. ej., dominadas) el extremo «fijo» cambia."] },
+      { "h": "Roles", "p": ["Agonista: produce el movimiento. Antagonista: se opone (y suele controlarlo). Sinergista: colabora o neutraliza acciones secundarias. Estabilizador: fija un segmento proximal para que el distal se mueva con eficacia."] },
+      { "h": "Planos y ejes", "p": ["Plano sagital: flexión/extensión. Plano frontal: abducción/aducción, flexión lateral, inversión/eversión. Plano transversal: rotaciones, pronación/supinación. En MyoLab, el laboratorio de movimientos agrupa los músculos de cada movimiento según estos roles."] },
+      { "h": "Músculos biarticulares", "p": ["Cruzan dos articulaciones (recto femoral, isquiotibiales, gastrocnemio, bíceps braquial). Su eficacia en una articulación depende de la posición de la otra (insuficiencia activa y pasiva)."] }
+    ],
+    "keyPoints": ["Las acciones se nombran respecto a la posición anatómica.", "Un mismo músculo puede ser agonista en un movimiento y estabilizador en otro."],
+    "quiz": [
+      { "q": "Durante la flexión del codo, el tríceps braquial actúa como…", "options": ["Agonista", "Antagonista", "Sinergista", "Fijador de la escápula"], "answer": 1, "explain": "El tríceps extiende el codo; en la flexión es antagonista y puede controlar el movimiento excéntricamente." },
+      { "q": "El gastrocnemio flexiona mejor el tobillo con la rodilla…", "options": ["Extendida", "Flexionada a 90°", "Indiferente"], "answer": 0, "explain": "Con la rodilla flexionada el gastrocnemio está acortado (insuficiencia activa); el sóleo predomina." }
+    ],
+    "related": ["biceps-braquial", "triceps-braquial", "gastrocnemio", "soleo"], "src": ["openstax-ap2e"] },
+  { "id": "sarcomero", "title": "El sarcómero: actina, miosina, troponina y tropomiosina", "topic": "Microanatomía", "level": "intermedio", "minutes": 12,
+    "summary": "Estructura de bandas, proteínas del filamento fino y grueso, y teoría del deslizamiento.",
+    "sections": [
+      { "h": "Bandas", "p": ["Entre dos discos Z: banda I (solo filamentos finos), banda A (longitud del filamento grueso), zona H (filamento grueso sin solapamiento) y línea M (centro)."], "diagram": "sarcomero" },
+      { "h": "Filamento fino", "p": ["F-actina en doble hélice, con tropomiosina recorriendo su surco y el complejo troponina (TnC liga Ca²⁺, TnI inhibe, TnT ancla a tropomiosina). Nebulina regula su longitud en el esquelético."] },
+      { "h": "Filamento grueso", "p": ["Moléculas de miosina II con colas que forman el eje y cabezas que se proyectan con actividad ATPasa. La titina los conecta al disco Z y aporta tensión pasiva."] },
+      { "h": "Deslizamiento", "p": ["Durante la contracción los filamentos no se acortan: deslizan. La banda A permanece constante; banda I y zona H se acortan y los discos Z se aproximan."] }
+    ],
+    "keyPoints": ["Banda A constante.", "Ca²⁺ → TnC → desplaza tropomiosina → expone sitios de unión.", "La fuerza depende del solapamiento (relación longitud–tensión)."],
+    "quiz": [
+      { "q": "¿Qué región NO cambia de longitud al contraerse?", "options": ["Banda I", "Zona H", "Banda A", "Distancia Z–Z"], "answer": 2, "explain": "La banda A corresponde a la longitud del filamento grueso, que no cambia." },
+      { "q": "¿Qué subunidad de la troponina une Ca²⁺?", "options": ["TnI", "TnT", "TnC"], "answer": 2, "explain": "TnC (C de calcio). TnI inhibe la interacción y TnT se une a la tropomiosina." }
+    ],
+    "related": [], "src": ["openstax-ap2e", "gordon-1966"] },
+  { "id": "union-neuromuscular", "title": "La unión neuromuscular", "topic": "Fisiología", "level": "intermedio", "minutes": 10,
+    "summary": "Transmisión colinérgica, placa motora y fármacos/enfermedades que la alteran.",
+    "sections": [
+      { "h": "Secuencia", "p": ["1) Potencial de acción en la motoneurona. 2) Apertura de canales de Ca²⁺ dependientes de voltaje en el terminal. 3) Exocitosis de vesículas de acetilcolina. 4) ACh se une a receptores nicotínicos de la placa motora → potencial de placa. 5) Potencial de acción muscular. 6) Acetilcolinesterasa degrada la ACh."], "diagram": "unm" },
+      { "h": "Factor de seguridad", "p": ["En condiciones normales se libera más ACh de la necesaria para disparar el potencial de acción; las enfermedades de la unión reducen ese margen y causan debilidad fatigable."] },
+      { "h": "Correlación clínica", "p": ["Miastenia gravis: anticuerpos contra el receptor de ACh (u otras proteínas como MuSK). Síndrome de Lambert-Eaton: anticuerpos contra canales de Ca²⁺ presinápticos. Toxina botulínica: impide la liberación de ACh. Bloqueantes neuromusculares: usados en anestesia."] }
+    ],
+    "keyPoints": ["Receptor postsináptico: nicotínico.", "Miastenia = postsináptico; Lambert-Eaton = presináptico.", "Acetilcolinesterasa termina la señal."],
+    "quiz": [
+      { "q": "La toxina botulínica actúa…", "options": ["Bloqueando receptores nicotínicos", "Impidiendo la liberación de ACh", "Inhibiendo la acetilcolinesterasa", "Bloqueando RyR1"], "answer": 1, "explain": "Escinde proteínas SNARE del terminal presináptico e impide la exocitosis de ACh." },
+      { "q": "En la miastenia gravis la alteración suele ser…", "options": ["Presináptica", "Postsináptica", "En el túbulo T"], "answer": 1, "explain": "Habitualmente hay anticuerpos contra el receptor de acetilcolina postsináptico." }
+    ],
+    "related": [], "src": ["openstax-ap2e"] },
+  { "id": "acoplamiento-ec", "title": "Acoplamiento excitación–contracción", "topic": "Fisiología", "level": "universitario", "minutes": 12,
+    "summary": "Del potencial de acción al Ca²⁺ citosólico: DHPR, RyR1, SERCA y diferencias con el cardíaco.",
+    "sections": [
+      { "h": "Músculo esquelético", "p": ["El potencial de acción viaja por el sarcolema y los túbulos T. En la tríada, el receptor de dihidropiridina (DHPR, CaV1.1) actúa como sensor de voltaje acoplado mecánicamente al receptor de rianodina (RyR1) del retículo sarcoplásmico, que libera Ca²⁺. No requiere entrada de Ca²⁺ extracelular."] },
+      { "h": "Relajación", "p": ["SERCA bombea Ca²⁺ de vuelta al retículo consumiendo ATP; calsecuestrina lo almacena. Al caer el Ca²⁺, la tropomiosina vuelve a cubrir los sitios de unión."] },
+      { "h": "Músculo cardíaco", "p": ["La entrada de Ca²⁺ por canales tipo L desencadena la liberación por RyR2 (liberación de Ca²⁺ inducida por Ca²⁺). Por eso la fuerza cardíaca depende del Ca²⁺ extracelular."] },
+      { "h": "Correlación", "p": ["Hipertermia maligna: variantes de RyR1 (y otras) predisponen a liberación descontrolada de Ca²⁺ ante anestésicos volátiles o succinilcolina; se trata con dantroleno."] }
+    ],
+    "keyPoints": ["Esquelético: acoplamiento mecánico DHPR–RyR1.", "Cardíaco: Ca²⁺ inducido por Ca²⁺ (RyR2).", "SERCA = relajación activa (consume ATP)."],
+    "quiz": [
+      { "q": "En el músculo esquelético, el DHPR se acopla principalmente…", "options": ["Por entrada de Ca²⁺ extracelular", "Mecánicamente con RyR1", "Con la calmodulina"], "answer": 1, "explain": "En el esquelético, el DHPR funciona como sensor de voltaje unido físicamente a RyR1." },
+      { "q": "¿Qué consume ATP durante la relajación?", "options": ["RyR1", "SERCA", "DHPR", "Troponina"], "answer": 1, "explain": "SERCA bombea Ca²⁺ al retículo con gasto de ATP." }
+    ],
+    "related": [], "src": ["openstax-ap2e"] },
+  { "id": "ciclo-puentes-atp", "title": "Ciclo de puentes cruzados y papel del ATP", "topic": "Fisiología", "level": "intermedio", "minutes": 9,
+    "summary": "Las cuatro etapas del ciclo y por qué la falta de ATP produce rigidez.",
+    "sections": [
+      { "h": "Etapas", "p": ["1) Unión: la cabeza de miosina «cebada» (ADP + Pi) se une a la actina expuesta. 2) Golpe de fuerza: liberación de Pi y luego ADP; la cabeza pivota y desliza el filamento fino. 3) Desprendimiento: un nuevo ATP se une a la miosina y la separa de la actina. 4) Re-cebado: hidrólisis del ATP que reorienta la cabeza."] },
+      { "h": "ATP", "p": ["El ATP se necesita para separar la miosina, para la bomba SERCA y para la Na⁺/K⁺-ATPasa. Sin ATP, las cabezas quedan unidas (estado de rigor)."] },
+      { "h": "Pruébalo", "p": ["En el simulador de sarcómero puedes retirar Ca²⁺ o ATP y observar qué etapa queda bloqueada."] }
+    ],
+    "keyPoints": ["El golpe de fuerza ocurre con la liberación de Pi.", "El ATP desprende; su hidrólisis re-ceba.", "Sin ATP → rigor."],
+    "quiz": [
+      { "q": "¿Qué provoca directamente el desprendimiento de la miosina de la actina?", "options": ["Hidrólisis del ATP", "Unión de ATP", "Liberación de Pi", "Unión de Ca²⁺ a TnC"], "answer": 1, "explain": "La unión de ATP reduce la afinidad de la miosina por la actina; la hidrólisis posterior re-ceba la cabeza." }
+    ],
+    "related": [], "src": ["openstax-ap2e"] },
+  { "id": "metabolismo-fatiga", "title": "Metabolismo energético y fatiga", "topic": "Fisiología", "level": "universitario", "minutes": 11,
+    "summary": "Fosfocreatina, glucólisis y metabolismo oxidativo; mecanismos de fatiga.",
+    "sections": [
+      { "h": "Sistemas energéticos", "p": ["Fosfocreatina (creatina cinasa): regenera ATP en segundos de esfuerzo máximo. Glucólisis anaeróbica: rápida, produce lactato e H⁺. Fosforilación oxidativa: lenta pero de alto rendimiento, usa glucosa, ácidos grasos y otros sustratos; predomina en esfuerzos prolongados. Los sistemas se solapan, no se «encienden» por turnos."] },
+      { "h": "Fatiga", "p": ["Componentes centrales (reducción del impulso motor) y periféricos: acumulación de Pi y H⁺, alteraciones de la liberación y sensibilidad al Ca²⁺, depleción de glucógeno, cambios iónicos. El lactato no es la causa única de la fatiga ni del dolor muscular tardío."] },
+      { "h": "Mioglobina", "p": ["Proteína que almacena y facilita la difusión de O₂ en fibras oxidativas (más abundante en fibras tipo I)."] }
+    ],
+    "keyPoints": ["La fatiga es multifactorial.", "Fibras tipo I: oxidativas, resistentes a la fatiga.", "El dolor muscular de inicio tardío se relaciona con el ejercicio excéntrico, no con el lactato."],
+    "quiz": [
+      { "q": "¿Qué afirmación sobre el lactato es correcta?", "options": ["Es la única causa de fatiga", "Causa el dolor muscular de inicio tardío", "Puede ser oxidado como sustrato energético", "Solo se produce en ausencia total de O₂"], "answer": 2, "explain": "El lactato se produce continuamente y puede ser utilizado por otros tejidos y fibras; no es la causa única de fatiga ni del dolor tardío." }
+    ],
+    "related": ["soleo"], "src": ["openstax-ap2e"] },
+  { "id": "fibras-unidades-motoras", "title": "Tipos de fibras y unidades motoras", "topic": "Fisiología", "level": "intermedio", "minutes": 9,
+    "summary": "Fibras I, IIa y IIx; reclutamiento ordenado y gradación de la fuerza.",
+    "sections": [
+      { "h": "Tipos de fibra", "p": ["Tipo I: lentas, oxidativas, resistentes a la fatiga (rojas). Tipo IIa: rápidas, oxidativo-glucolíticas. Tipo IIx: rápidas, glucolíticas, potentes y fatigables. La proporción varía entre músculos y personas, y es parcialmente modificable con el entrenamiento."] },
+      { "h": "Unidad motora", "p": ["Motoneurona + sus fibras. Todas las fibras de una unidad son del mismo tipo. Músculos de control fino (extraoculares) tienen unidades pequeñas; los posturales grandes, unidades grandes."] },
+      { "h": "Gradación de la fuerza", "p": ["Reclutamiento de más unidades (principio del tamaño de Henneman: primero las pequeñas) y aumento de la frecuencia de disparo (sumación hasta tétanos fisiológico)."] }
+    ],
+    "keyPoints": ["Principio del tamaño: pequeñas → grandes.", "Fuerza = reclutamiento + frecuencia."],
+    "quiz": [
+      { "q": "Según el principio del tamaño, se reclutan primero…", "options": ["Unidades grandes IIx", "Unidades pequeñas tipo I", "Al azar"], "answer": 1, "explain": "Las motoneuronas pequeñas tienen menor umbral y se reclutan primero." }
+    ],
+    "related": ["soleo", "recto-lateral"], "src": ["openstax-ap2e"] },
+  { "id": "tipos-contraccion", "title": "Contracción isométrica, concéntrica y excéntrica", "topic": "Fisiología", "level": "basico", "minutes": 8,
+    "summary": "Relación entre fuerza muscular, carga y cambio de longitud.",
+    "sections": [
+      { "h": "Definiciones", "p": ["Isométrica: fuerza sin cambio de longitud del conjunto músculo-tendón. Concéntrica: el músculo se acorta (fuerza > carga). Excéntrica: el músculo se alarga mientras genera fuerza (fuerza < carga), p. ej., bajar una escalera con el cuádriceps."] },
+      { "h": "Fuerza–velocidad", "p": ["En acciones concéntricas, a mayor velocidad de acortamiento, menor fuerza. En excéntricas, la fuerza puede superar la isométrica máxima. El laboratorio de contracción muestra una curva educativa con supuestos explícitos (ecuación de Hill)."] },
+      { "h": "Clínica", "p": ["El ejercicio excéntrico no habituado se asocia a dolor muscular de inicio tardío; también se emplea terapéuticamente en algunas tendinopatías."] }
+    ],
+    "keyPoints": ["Excéntrica: alargamiento activo.", "Mayor velocidad concéntrica → menor fuerza."],
+    "quiz": [
+      { "q": "Al bajar lentamente una pesa con el codo, el bíceps realiza una contracción…", "options": ["Concéntrica", "Excéntrica", "Isométrica"], "answer": 1, "explain": "Se alarga mientras genera fuerza para frenar la extensión del codo." },
+      { "q": "Sostener un objeto inmóvil con el brazo flexionado es…", "options": ["Isométrico", "Concéntrico", "Excéntrico"], "answer": 0, "explain": "No hay cambio de longitud del conjunto músculo-tendón." }
+    ],
+    "related": ["biceps-braquial", "recto-femoral"], "src": ["openstax-ap2e", "hill-1938"] },
+  { "id": "palancas-postura", "title": "Palancas, momentos y postura", "topic": "Biomecánica", "level": "intermedio", "minutes": 10,
+    "summary": "Clases de palanca en el cuerpo, ventaja mecánica y músculos posturales.",
+    "sections": [
+      { "h": "Clases", "p": ["Clase 1: fulcro entre fuerza y resistencia (extensión de la cabeza en la atlantooccipital). Clase 2: resistencia entre fulcro y fuerza (ponerse de puntillas se cita clásicamente como ejemplo, aunque su clasificación es debatida). Clase 3: fuerza entre fulcro y resistencia (flexión del codo por el bíceps): la más frecuente, sacrifica fuerza a cambio de velocidad y recorrido."], "diagram": "palancas" },
+      { "h": "Momento", "p": ["Momento = fuerza × brazo de momento. El brazo de momento muscular cambia con el ángulo articular, por lo que la capacidad de generar momento varía a lo largo del recorrido."] },
+      { "h": "Postura", "p": ["En bipedestación la línea de gravedad pasa cerca de las articulaciones; músculos como el sóleo y los erectores de la columna realizan una actividad tónica de bajo nivel para corregir oscilaciones."] }
+    ],
+    "keyPoints": ["La mayoría de palancas del cuerpo son de clase 3.", "Ventaja mecánica = brazo de fuerza / brazo de resistencia."],
+    "quiz": [
+      { "q": "La flexión del codo por el bíceps es una palanca de clase…", "options": ["1", "2", "3"], "answer": 2, "explain": "La inserción del bíceps (fuerza) está entre el codo (fulcro) y la mano (resistencia)." }
+    ],
+    "related": ["biceps-braquial", "soleo", "erector-columna"], "src": ["openstax-ap2e"] },
+  { "id": "miogenesis", "title": "Miogénesis y desarrollo muscular", "topic": "Desarrollo", "level": "universitario", "minutes": 11,
+    "summary": "Somitas, factores reguladores miogénicos, arcos faríngeos y bases embriológicas de la inervación.",
+    "sections": [
+      { "h": "Origen", "p": ["El músculo esquelético del tronco y los miembros procede del mesodermo paraxial (somitas). El dermomiotomo da lugar a precursores epaxiales (músculos intrínsecos de la espalda) e hipaxiales (pared corporal y, por migración, miembros). Los músculos de la cabeza derivan del mesodermo de la cabeza y de los arcos faríngeos."] },
+      { "h": "Factores reguladores miogénicos", "p": ["Pax3/Pax7 marcan precursores; Myf5 y MyoD determinan el linaje miogénico; miogenina y MRF4 dirigen la diferenciación. Los mioblastos se fusionan en miotubos multinucleados. Las células satélite (Pax7+) quedan como reserva regenerativa."] },
+      { "h": "La embriología explica la inervación", "p": ["1.er arco → masticadores, vientre anterior del digástrico, milohioideo (V3). 2.º arco → expresión facial, vientre posterior del digástrico, estilohioideo (VII). Masa muscular ventral del miembro → flexores (divisiones anteriores); masa dorsal → extensores (divisiones posteriores). El diafragma, de origen cervical, conserva la inervación C3–C5."] }
+    ],
+    "keyPoints": ["Epaxial → ramos dorsales; hipaxial → ramos ventrales.", "Arcos faríngeos predicen el nervio craneal."],
+    "quiz": [
+      { "q": "El vientre posterior del digástrico está inervado por el facial porque deriva del…", "options": ["1.er arco faríngeo", "2.º arco faríngeo", "Miotomo epaxial"], "answer": 1, "explain": "Los derivados del 2.º arco reciben el nervio facial." },
+      { "q": "¿Qué factor marca las células satélite?", "options": ["Pax7", "Miogenina", "Troponina C"], "answer": 0, "explain": "Pax7 es el marcador característico de las células satélite quiescentes." }
+    ],
+    "related": ["digastrico", "diafragma", "masetero", "erector-columna"], "src": ["openstax-ap2e"] },
+  { "id": "hipertrofia-atrofia", "title": "Hipertrofia, atrofia y regeneración", "topic": "Adaptación y clínica", "level": "intermedio", "minutes": 9,
+    "summary": "Cómo cambia el músculo con la carga, el desuso, la denervación y la edad.",
+    "sections": [
+      { "h": "Hipertrofia", "p": ["Aumento del área de sección de las fibras por síntesis neta de proteínas miofibrilares, con participación de vías como mTOR y aporte de núcleos por células satélite. La hiperplasia de fibras en humanos adultos es, como mucho, marginal (tema debatido)."] },
+      { "h": "Atrofia", "p": ["Por desuso (inmovilización, reposo), denervación (lesión nerviosa: atrofia marcada y fasciculaciones/fibrilaciones), envejecimiento (sarcopenia) o enfermedad sistémica (caquexia). Predomina el aumento de degradación proteica (sistemas ubiquitina–proteasoma y autofagia) y la reducción de síntesis."] },
+      { "h": "Regeneración", "p": ["Tras lesión, las células satélite se activan, proliferan y se fusionan para reparar fibras; la fibrosis excesiva limita la recuperación."] }
+    ],
+    "keyPoints": ["Hipertrofia: fibras más grandes, no más fibras (en adultos).", "Denervación → atrofia rápida e intensa."],
+    "quiz": [
+      { "q": "La sarcopenia es…", "options": ["Hipertrofia por entrenamiento", "Pérdida de masa y función muscular asociada a la edad", "Una distrofia genética"], "answer": 1, "explain": "Sarcopenia: pérdida de masa, fuerza y función con el envejecimiento." }
+    ],
+    "related": ["vasto-medial", "multifido"], "src": ["openstax-ap2e"] },
+  { "id": "lesiones", "title": "Lesiones musculares y tendinosas", "topic": "Adaptación y clínica", "level": "intermedio", "minutes": 10,
+    "summary": "Distensiones, contusiones, roturas, tendinopatías y síndrome compartimental.",
+    "sections": [
+      { "h": "Lesión muscular", "p": ["Las distensiones suelen ocurrir en la unión miotendinosa de músculos biarticulares durante contracciones excéntricas (isquiotibiales en el sprint, recto femoral, gastrocnemio). Las escalas de clasificación varían entre sistemas."] },
+      { "h": "Tendón", "p": ["Tendinopatías (manguito rotador, rotuliana, aquílea, epicondilalgia lateral): dolor relacionado con la carga; histológicamente predominan cambios degenerativos. Roturas: tendón calcáneo (prueba de Thompson), cabeza larga del bíceps, cuádriceps."] },
+      { "h": "Síndrome compartimental", "p": ["Aumento de presión en un compartimento fascial que compromete la perfusión: dolor desproporcionado, especialmente al estiramiento pasivo. Urgencia quirúrgica en su forma aguda."] }
+    ],
+    "keyPoints": ["Excéntrico + biarticular = riesgo de distensión.", "Thompson positivo → sospecha de rotura del tendón calcáneo."],
+    "quiz": [
+      { "q": "¿Qué músculo se lesiona con más frecuencia en el sprint?", "options": ["Bíceps femoral (cabeza larga)", "Sóleo", "Tibial anterior"], "answer": 0, "explain": "La cabeza larga del bíceps femoral es la localización más frecuente de lesión isquiotibial en el sprint." }
+    ],
+    "related": ["biceps-femoral", "gastrocnemio", "supraespinoso", "extensor-radial-corto-carpo", "tibial-anterior"], "src": ["openstax-ap2e"] },
+  { "id": "distrofias", "title": "Distrofias y alteraciones funcionales", "topic": "Adaptación y clínica", "level": "universitario", "minutes": 11,
+    "summary": "Distrofinopatías, distrofia miotónica, miopatías inflamatorias y metabólicas: visión educativa.",
+    "sections": [
+      { "h": "Distrofinopatías", "p": ["Duchenne: ausencia de distrofina funcional (gen DMD, ligado al X); debilidad proximal progresiva desde la infancia, signo de Gowers, pseudohipertrofia de pantorrillas, CK muy elevada, afectación cardíaca y respiratoria. Becker: distrofina reducida o alterada, curso más leve."] },
+      { "h": "Distrofia miotónica", "p": ["Herencia autosómica dominante por expansión de repeticiones; miotonía (relajación lenta), debilidad distal y facial, afectación multisistémica."] },
+      { "h": "Otras alteraciones", "p": ["Miopatías inflamatorias (debilidad proximal, CK elevada), miopatías metabólicas (intolerancia al ejercicio, rabdomiólisis), canalopatías y trastornos de la unión neuromuscular (miastenia)."] },
+      { "h": "Aviso", "p": ["Contenido educativo general: el diagnóstico y tratamiento requieren evaluación especializada."] }
+    ],
+    "keyPoints": ["Duchenne: distrofina ausente.", "Gowers: uso de los brazos para incorporarse por debilidad de extensores de cadera y rodilla."],
+    "quiz": [
+      { "q": "El signo de Gowers refleja debilidad de…", "options": ["Músculos distales de la mano", "Extensores de cadera y rodilla", "Músculos extraoculares"], "answer": 1, "explain": "El niño «trepa» por sus piernas para compensar la debilidad del glúteo mayor y del cuádriceps." }
+    ],
+    "related": ["gluteo-mayor", "recto-femoral", "gastrocnemio"], "src": ["openstax-ap2e"] },
+  { "id": "inervacion-miembro-superior", "title": "Inervación del miembro superior: lógica del plexo braquial", "topic": "Anatomía funcional", "level": "universitario", "minutes": 13,
+    "summary": "Raíces, troncos, divisiones, fascículos y ramos terminales; lesiones típicas.",
+    "sections": [
+      { "h": "Organización", "p": ["Raíces C5–T1 → troncos superior, medio e inferior → divisiones anteriores y posteriores → fascículos lateral, posterior y medial → ramos terminales (musculocutáneo, axilar, radial, mediano y cubital)."] },
+      { "h": "Regla funcional", "p": ["Divisiones posteriores (fascículo posterior: axilar y radial) → extensores. Divisiones anteriores (lateral y medial: musculocutáneo, mediano, cubital) → flexores. Excepción aparente: el braquiorradial (radial) flexiona el codo."] },
+      { "h": "Lesiones clásicas", "p": ["Erb–Duchenne (C5–C6): brazo en aducción y rotación interna con antebrazo en pronación. Klumpke (C8–T1): afectación intrínseca de la mano. Radial en el surco: muñeca caída. Mediano en el túnel carpiano: atrofia tenar, parestesias de los tres primeros dedos y medio. Cubital: mano en garra, signo de Froment."] },
+      { "h": "Pruébalo", "p": ["En el mapa de inervación, selecciona un nervio y activa «simular lesión» para ver qué movimientos pierden su agonista principal."] }
+    ],
+    "keyPoints": ["Posterior = extensores; anterior = flexores.", "Erb: C5–C6; Klumpke: C8–T1."],
+    "quiz": [
+      { "q": "La muñeca caída sugiere lesión del nervio…", "options": ["Mediano", "Cubital", "Radial", "Musculocutáneo"], "answer": 2, "explain": "El radial inerva los extensores de muñeca y dedos." },
+      { "q": "¿Qué nervio inerva el deltoides?", "options": ["Supraescapular", "Axilar", "Radial", "Toracodorsal"], "answer": 1, "explain": "El axilar (C5–C6) inerva deltoides y redondo menor." }
+    ],
+    "related": ["deltoides", "biceps-braquial", "extensor-radial-largo-carpo", "abductor-corto-pulgar", "aductor-pulgar"], "src": ["openstax-ap2e"] },
+  { "id": "liso-cardiaco", "title": "Fisiología del músculo liso y cardíaco", "topic": "Fisiología", "level": "universitario", "minutes": 10,
+    "summary": "Calmodulina, MLCK, estado de cerrojo; discos intercalares y potencial de acción cardíaco.",
+    "sections": [
+      { "h": "Músculo liso", "p": ["El Ca²⁺ (extracelular y del retículo) se une a calmodulina, que activa la cinasa de la cadena ligera de miosina (MLCK); la fosforilación de la cadena ligera permite el ciclo de puentes. La fosfatasa de miosina relaja. El «estado de cerrojo» mantiene tono con bajo gasto de ATP. Liso unitario (visceral, acoplado por uniones comunicantes) y multiunitario (iris, vasos grandes)."] },
+      { "h": "Músculo cardíaco", "p": ["Potencial de acción con meseta (entrada de Ca²⁺ tipo L) y periodo refractario largo que impide el tétanos. Contracción como sincitio funcional por uniones comunicantes. Metabolismo casi exclusivamente oxidativo."] }
+    ],
+    "keyPoints": ["Liso: regulación en la miosina (MLCK), no en troponina.", "Cardíaco: refractario largo → no tetaniza."],
+    "quiz": [
+      { "q": "En el músculo liso el Ca²⁺ activa la contracción principalmente vía…", "options": ["Troponina C", "Calmodulina–MLCK", "Titina"], "answer": 1, "explain": "El músculo liso carece de troponina; el complejo Ca²⁺–calmodulina activa la MLCK." }
+    ],
+    "related": [], "src": ["openstax-ap2e"] }
+]
