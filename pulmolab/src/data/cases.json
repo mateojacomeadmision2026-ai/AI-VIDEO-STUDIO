@@ -1,0 +1,97 @@
+[
+  {
+    "id": "c-asma",
+    "titulo": "Sibilancias tras el ejercicio",
+    "nivel": "intermedio",
+    "tema": "Asma",
+    "presentacion": "Estudiante de 19 años con episodios de tos, opresión torácica y sibilancias espiratorias tras correr en invierno. Entre episodios está asintomático.",
+    "datos": [
+      { "etiqueta": "Espirometría didáctica basal", "valor": "FEV1/FVC 0,62; FEV1 68 % del teórico (valores ficticios)" },
+      { "etiqueta": "Tras broncodilatador", "valor": "FEV1 mejora de forma significativa (valores ficticios)" }
+    ],
+    "pasos": [
+      { "pregunta": "¿Qué patrón espirométrico muestra el estudio basal?", "opciones": ["Obstructivo", "Restrictivo", "Normal"], "correcta": 0, "feedback": ["Correcto: el cociente FEV1/FVC está reducido.", "En la restricción el cociente suele ser normal o alto.", "El cociente 0,62 está por debajo de lo esperado."] },
+      { "pregunta": "¿Qué estructura es la principal responsable de la obstrucción?", "opciones": ["Músculo liso de bronquios medianos y pequeños y bronquiolos", "Cartílago traqueal", "Neumocitos tipo I"], "correcta": 0, "feedback": ["Correcto: broncoconstricción, edema y moco.", "El cartílago traqueal impide el colapso, no causa obstrucción.", "Los neumocitos no regulan el calibre bronquial."] },
+      { "pregunta": "¿Qué dato apoya el asma frente a la EPOC en este caso?", "opciones": ["La reversibilidad tras broncodilatador y la variabilidad", "La edad avanzada", "La disminución marcada de la DLCO"], "correcta": 0, "feedback": ["Correcto.", "El paciente es joven.", "La DLCO reducida orienta más a enfisema."] }
+    ],
+    "conclusion": "Cuadro compatible, en este escenario didáctico, con obstrucción variable y reversible. Relaciona con: lección de correlaciones clínicas y laboratorio de espirometría.",
+    "fichas": ["bronquiolos", "plexo-pulmonar"],
+    "laboratorio": "espirometria"
+  },
+  {
+    "id": "c-neumonia",
+    "titulo": "Fiebre y crepitantes en la base derecha",
+    "nivel": "intermedio",
+    "tema": "Neumonía",
+    "presentacion": "Mujer de 67 años con fiebre, tos productiva y dolor pleurítico derecho. Matidez y crepitantes en la base derecha posterior. La silueta cardíaca derecha se ve bien en la radiografía PA.",
+    "datos": [
+      { "etiqueta": "Gasometría arterial (aire ambiente, ficticia)", "valor": "PaO2 62 mmHg, PaCO2 34 mmHg, pH 7,46" },
+      { "etiqueta": "Con O2 suplementario", "valor": "La PaO2 mejora solo parcialmente" }
+    ],
+    "pasos": [
+      { "pregunta": "¿Qué lóbulo es más probable si la consolidación es posterobasal y el borde cardíaco derecho está conservado?", "opciones": ["Lóbulo inferior derecho", "Lóbulo medio", "Lóbulo superior derecho"], "correcta": 0, "feedback": ["Correcto: el lóbulo inferior es posterior y basal y no contacta con el borde cardíaco.", "El lóbulo medio contacta con el borde cardíaco derecho y lo borraría.", "El superior no es basal."] },
+      { "pregunta": "¿Qué mecanismo explica sobre todo la hipoxemia?", "opciones": ["Shunt / unidades de V/Q muy baja", "Hipoventilación global", "Espacio muerto"], "correcta": 0, "feedback": ["Correcto: alvéolos perfundidos llenos de exudado.", "La PaCO2 baja indica que no hay hipoventilación global.", "El espacio muerto no es el mecanismo principal en la consolidación."] },
+      { "pregunta": "¿Por qué el dolor es pleurítico?", "opciones": ["Afectación de la pleura parietal, inervada por nervios intercostales", "Inflamación de la pleura visceral, con sensibilidad somática", "Irritación del nervio vago"], "correcta": 0, "feedback": ["Correcto.", "La pleura visceral no tiene sensibilidad dolorosa somática.", "El dolor pleurítico es somático parietal."] }
+    ],
+    "conclusion": "Escenario didáctico de consolidación del lóbulo inferior derecho con hipoxemia por shunt. Explora el laboratorio V/Q aumentando la fracción de shunt.",
+    "fichas": ["lobulo-inferior-derecho", "pleura-parietal", "alveolo"],
+    "laboratorio": "vq"
+  },
+  {
+    "id": "c-epoc",
+    "titulo": "Disnea progresiva en un fumador",
+    "nivel": "avanzado",
+    "tema": "EPOC",
+    "presentacion": "Hombre de 64 años, fumador de larga evolución, con disnea de esfuerzo progresiva. Tórax en tonel, espiración prolongada, uso de músculos accesorios.",
+    "datos": [
+      { "etiqueta": "Espirometría didáctica post-broncodilatador", "valor": "FEV1/FVC 0,55 (persistente)" },
+      { "etiqueta": "Volúmenes (pletismografía, ficticio)", "valor": "VR y CRF aumentados" },
+      { "etiqueta": "DLCO (ficticia)", "valor": "Reducida" }
+    ],
+    "pasos": [
+      { "pregunta": "¿Por qué aumentan el VR y la CRF?", "opciones": ["Atrapamiento aéreo por pérdida de retroceso elástico y colapso espiratorio de vías pequeñas", "Debilidad del diafragma", "Exceso de surfactante"], "correcta": 0, "feedback": ["Correcto.", "La debilidad diafragmática no explica el atrapamiento.", "El surfactante no produce atrapamiento."] },
+      { "pregunta": "¿Qué técnica permitió medir el VR?", "opciones": ["Pletismografía o dilución de gases", "Espirometría simple", "Gasometría"], "correcta": 0, "feedback": ["Correcto.", "El espirómetro no puede medir el aire que nunca sale.", "La gasometría mide gases en sangre, no volúmenes."] },
+      { "pregunta": "¿Qué explica la DLCO reducida?", "opciones": ["Pérdida de área de intercambio por destrucción de tabiques alveolares", "Aumento del gasto cardíaco", "Anemia por definición"], "correcta": 0, "feedback": ["Correcto (enfisema).", "No es el mecanismo.", "La anemia puede reducirla, pero no se describe aquí."] }
+    ],
+    "conclusion": "Escenario didáctico de obstrucción persistente con hiperinsuflación y pérdida de área de difusión.",
+    "fichas": ["alveolo", "bronquiolo-respiratorio", "musculos-accesorios"],
+    "laboratorio": "espirometria"
+  },
+  {
+    "id": "c-neumotorax",
+    "titulo": "Dolor torácico súbito en un joven alto",
+    "nivel": "intermedio",
+    "tema": "Neumotórax",
+    "presentacion": "Varón de 22 años, alto y delgado, con dolor pleurítico súbito en el hemitórax izquierdo y disnea leve. Murmullo vesicular disminuido e hiperclaridad a la percusión izquierda.",
+    "datos": [
+      { "etiqueta": "Constantes (ficticias)", "valor": "Estable hemodinámicamente; tráquea centrada" }
+    ],
+    "pasos": [
+      { "pregunta": "¿Por qué se retrae el pulmón al entrar aire en la cavidad pleural?", "opciones": ["Se pierde la presión pleural negativa y predomina el retroceso elástico pulmonar", "El diafragma deja de contraerse", "El surfactante se inactiva"], "correcta": 0, "feedback": ["Correcto.", "El diafragma sigue funcionando.", "No es el mecanismo del colapso."] },
+      { "pregunta": "¿Qué dato excluye, en este momento, un neumotórax a tensión?", "opciones": ["Estabilidad hemodinámica y tráquea centrada", "La edad", "El dolor pleurítico"], "correcta": 0, "feedback": ["Correcto: no hay desplazamiento mediastínico ni compromiso circulatorio.", "La edad no lo excluye.", "El dolor existe en ambos."] },
+      { "pregunta": "Origen típico del neumotórax espontáneo primario:", "opciones": ["Rotura de bullas subpleurales apicales", "Rotura de la arteria pulmonar", "Perforación esofágica"], "correcta": 0, "feedback": ["Correcto.", "No es la causa.", "Es una causa rara de neumomediastino/derrame."] }
+    ],
+    "conclusion": "Escenario didáctico de neumotórax espontáneo primario sin signos de tensión. Repasa la ficha de cavidad pleural y el laboratorio de ventilación (presión pleural).",
+    "fichas": ["cavidad-pleural", "pleura-visceral", "lobulo-superior-izquierdo"],
+    "laboratorio": "ventilacion"
+  },
+  {
+    "id": "c-tep",
+    "titulo": "Disnea brusca tras un viaje largo",
+    "nivel": "avanzado",
+    "tema": "Alteración V/Q",
+    "presentacion": "Mujer de 45 años con disnea súbita y taquicardia tras un vuelo de 12 horas. Auscultación pulmonar normal.",
+    "datos": [
+      { "etiqueta": "Gasometría (ficticia)", "valor": "PaO2 68 mmHg, PaCO2 31 mmHg" },
+      { "etiqueta": "Gradiente A–a (calculado)", "valor": "Aumentado" }
+    ],
+    "pasos": [
+      { "pregunta": "En las unidades distales a un émbolo, la V/Q es:", "opciones": ["Muy alta (espacio muerto)", "Cero (shunt)", "Normal"], "correcta": 0, "feedback": ["Correcto.", "El shunt implica perfusión sin ventilación.", "La perfusión está interrumpida."] },
+      { "pregunta": "¿Por qué la PaCO2 está baja?", "opciones": ["Hiperventilación por estímulo de receptores y por hipoxemia", "Aumento del espacio muerto por sí solo", "Hipoventilación"], "correcta": 0, "feedback": ["Correcto.", "El espacio muerto por sí solo tendería a elevar la PaCO2 si no se compensa con más ventilación.", "La hipoventilación elevaría la PaCO2."] },
+      { "pregunta": "¿Qué circulación queda obstruida?", "opciones": ["Circulación pulmonar (arterias pulmonares)", "Circulación bronquial", "Venas pulmonares"], "correcta": 0, "feedback": ["Correcto.", "La circulación bronquial suele mantener viable el parénquima.", "Los émbolos venosos sistémicos llegan a las arterias pulmonares."] }
+    ],
+    "conclusion": "Escenario didáctico de alteración V/Q con espacio muerto y gradiente A–a aumentado. Compara en el laboratorio V/Q el efecto de una unidad con perfusión muy baja.",
+    "fichas": ["tronco-pulmonar", "arteria-pulmonar-d", "arterias-bronquiales"],
+    "laboratorio": "vq"
+  }
+]

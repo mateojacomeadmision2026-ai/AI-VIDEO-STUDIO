@@ -1,0 +1,83 @@
+[
+  {
+    "id": "openstax-ap2e",
+    "titulo": "OpenStax. Anatomy and Physiology 2e. Capítulo 22: The Respiratory System (secciones 22.1–22.7).",
+    "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "licencia": "CC BY 4.0 (según la página del libro; reverificar antes de reutilizar texto o figuras).",
+    "uso": "Referencia de contraste para contenidos básicos e intermedios. Los textos de PulmoLab son redacción original en español; no se han copiado textos ni figuras.",
+    "importado": false,
+    "estado": "Contrastado a nivel de conceptos generales; la verificación pasaje a pasaje queda pendiente de revisión experta."
+  },
+  {
+    "id": "fipat-ta2",
+    "titulo": "FIPAT. Terminologia Anatomica, 2.ª ed. (TA2), 2019. Federative International Programme for Anatomical Terminology (IFAA).",
+    "url": "https://ifaa.net/",
+    "licencia": "Terminología de libre consulta publicada por FIPAT; los términos se citan como nomenclatura, sin redistribuir el documento.",
+    "uso": "Nombres latinos y equivalencias en español. Algunos términos españoles siguen el uso docente habitual.",
+    "importado": false,
+    "estado": "Términos latinos introducidos según TA2 en la medida de lo conocido; la comprobación término a término está pendiente."
+  },
+  {
+    "id": "bodyparts3d",
+    "titulo": "BodyParts3D, Database Center for Life Science (DBCLS), Japón.",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/",
+    "licencia": "CC BY-SA 2.1 JP (según la información pública del proyecto; reverificar). Exige atribución y compartir igual.",
+    "uso": "Evaluado como fuente de mallas reales. NO importado en esta versión.",
+    "importado": false,
+    "estado": "Pendiente: la importación requiere preparar mallas (reducción, unión por lóbulos/segmentos, exportación GLB) en Blender, no disponible en el entorno de construcción, y aceptar las obligaciones share-alike para el modelo derivado."
+  },
+  {
+    "id": "z-anatomy",
+    "titulo": "Z-Anatomy. Models of human anatomy (repositorio GitHub Z-Anatomy/Models-of-human-anatomy).",
+    "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "licencia": "CC BY-SA 4.0 (según el repositorio; deriva en parte de BodyParts3D; reverificar).",
+    "uso": "Evaluado como alternativa con mallas de pulmón y árbol bronquial. NO importado.",
+    "importado": false,
+    "estado": "Pendiente por las mismas razones que BodyParts3D (preparación en Blender y licencia share-alike)."
+  },
+  {
+    "id": "hra",
+    "titulo": "Human Reference Atlas (HuBMAP / HRA).",
+    "url": "https://humanatlas.io/",
+    "licencia": "Los datos de órganos de referencia se publican mayoritariamente con CC BY 4.0 (reverificar por recurso).",
+    "uso": "Evaluado para órganos de referencia 3D y tablas ASCT+B (estructuras, tipos celulares, biomarcadores). NO importado.",
+    "importado": false,
+    "estado": "Pendiente de selección de recursos y comprobación de licencia individual."
+  },
+  {
+    "id": "open-anatomy",
+    "titulo": "Open Anatomy Project (atlas anatómicos abiertos).",
+    "url": "https://www.openanatomy.org/",
+    "licencia": "Varía según el atlas; algunos con restricciones no comerciales.",
+    "uso": "Evaluado. NO importado.",
+    "importado": false,
+    "estado": "Pendiente de revisión de licencia atlas por atlas."
+  },
+  {
+    "id": "histologyguide",
+    "titulo": "Histology Guide — Virtual Histology Laboratory (histologyguide.com).",
+    "url": "https://histologyguide.com/",
+    "licencia": "Contenido con derechos reservados según el sitio; no se redistribuye.",
+    "uso": "Solo enlace externo recomendado para ver preparaciones reales. Las ilustraciones histológicas de PulmoLab son esquemas propios.",
+    "importado": false,
+    "estado": "Solo enlace; requiere conexión para consultarse."
+  },
+  {
+    "id": "bluelink",
+    "titulo": "BlueLink — University of Michigan Medical School (anatomía).",
+    "url": "https://www.bluelink.med.umich.edu/",
+    "licencia": "Permisos no verificados.",
+    "uso": "No se ha usado ningún material. Mencionado solo como recurso a valorar si se obtienen permisos.",
+    "importado": false,
+    "estado": "Excluido hasta disponer de permisos."
+  },
+  {
+    "id": "pulmolab-propio",
+    "titulo": "PulmoLab — esquemas SVG, modelo 3D procedural y modelos de laboratorio propios.",
+    "url": "",
+    "licencia": "Elaboración propia del proyecto.",
+    "uso": "Todos los diagramas, el modelo GLB esquemático y las simulaciones se generan a partir de código y datos de este proyecto.",
+    "importado": true,
+    "estado": "Esquemas didácticos; proporciones aproximadas; pendientes de revisión experta."
+  }
+]

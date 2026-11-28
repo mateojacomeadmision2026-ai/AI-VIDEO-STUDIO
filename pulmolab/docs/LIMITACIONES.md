@@ -1,0 +1,14 @@
+# Limitaciones conocidas
+
+1. **Sin revisión experta.** Todo el contenido (103 fichas, 15 lecciones, 56 preguntas, 5 casos, 74 términos) es un borrador redactado para el proyecto y contrastado de forma general con obras de referencia. Cada ficha lo indica. No se afirma validación clínica.
+2. **Modelo 3D esquemático.** Generado por código (`scripts/build-schematic-model.mjs`). Reproduce la organización (lóbulos, cisuras, segmentos, bronquios hasta el nivel segmentario, arterias y venas pulmonares, arterias bronquiales, diafragma, laringe) pero no la forma anatómica real. No incluye costillas, corazón, nervios ni linfáticos en 3D (sí en 2D).
+3. **Segmentos en 3D aproximados.** La superficie se divide por proximidad a centroides; los límites intersegmentarios reales no se representan.
+4. **Mallas reales no importadas.** BodyParts3D y Z-Anatomy (CC BY-SA) requieren preparación en Blender (no disponible en el entorno de construcción) y decidir la distribución *share-alike* del modelo derivado.
+5. **Sin compresión Draco/meshopt** en los GLB, para no depender de descodificadores adicionales; el modelo detallado ocupa ≈ 1,4 MB.
+6. **Histología esquemática.** No hay microfotografías; se enlaza a un atlas externo que requiere conexión.
+7. **Modelos fisiológicos simplificados** (supuestos listados en cada laboratorio): compartimento único en mecánica; sangre venosa mixta fija y curva de CO2 lineal en V/Q; ecuación de Hill con desplazamientos aproximados; espirometría sin ecuaciones de referencia. **No sirven para diagnóstico.**
+8. **Terminología latina** según TA2 en la medida de lo conocido, pendiente de verificación término a término.
+9. **Almacenamiento local**: el navegador puede liberar IndexedDB (especialmente iOS). Hay exportación/importación y solicitud de almacenamiento persistente, pero el usuario debe hacer copias.
+10. **Dispositivos no probados físicamente**: no se probó en Safari/WebKit real de iPhone o iPad, ni en Windows físico (Edge/Chrome). Las pruebas usaron Chromium headless en Linux con emulación de viewport, táctil y agente de usuario de iPhone 13, iPad (7.ª gen.) y escritorio Windows. El WebKit de Playwright no está instalado en el entorno. En particular, quedan por comprobar en dispositivos reales: instalación «Añadir a pantalla de inicio», comportamiento offline de Safari, rendimiento WebGL con GPU real y gestos táctiles del visor 3D.
+11. **Rendimiento medido con GPU por software** (SwiftShader) en Chromium headless: las cifras de fotogramas por segundo no representan dispositivos reales.
+12. **Infracciones de accesibilidad moderadas**: axe informa de orden de encabezados no estrictamente secuencial en algunas pantallas (gravedad *moderate*); no hay infracciones *serious* ni *critical* en las páginas analizadas. El lienzo 3D no es accesible por sí mismo; se ofrece una lista de estructuras equivalente y el atlas 2D navegable con teclado.

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "l-vias-superiores",
+    "titulo": "Vías respiratorias superiores",
+    "nivel": "basico",
+    "tema": "vias",
+    "duracionMin": 12,
+    "objetivos": ["Nombrar en orden las estructuras que recorre el aire desde la nariz hasta la laringe.", "Explicar cómo se acondiciona el aire inspirado.", "Relacionar senos paranasales con sus meatos de drenaje."],
+    "secciones": [
+      { "titulo": "El recorrido del aire", "texto": ["El aire entra por las narinas, atraviesa el vestíbulo y las fosas nasales, pasa por las coanas a la nasofaringe y desciende por la orofaringe y la laringofaringe hasta la laringe. La nasofaringe es solo respiratoria; la orofaringe y la laringofaringe son vías compartidas con el alimento.", "Todo este trayecto forma parte de la zona de conducción: no hay intercambio gaseoso, pero el aire se prepara para llegar a los alvéolos."] },
+      { "titulo": "Acondicionamiento del aire", "texto": ["Los cornetes crean turbulencias que obligan al aire a contactar con una mucosa muy vascularizada: se calienta y se humidifica. Las partículas quedan atrapadas en el moco de las células caliciformes y los cilios las arrastran hacia la faringe (escalera mucociliar).", "Respirar por la boca se salta parte de este acondicionamiento, algo relevante en el ejercicio intenso o en el asma inducida por ejercicio."], "puntosClave": ["Cornetes = superficie + turbulencia.", "Mucosa respiratoria = epitelio pseudoestratificado cilíndrico ciliado con caliciformes."] },
+      { "titulo": "Senos paranasales y meatos", "texto": ["Los senos frontal, maxilar y las celdillas etmoidales anteriores drenan al meato medio; las celdillas etmoidales posteriores, al meato superior; el seno esfenoidal, al receso esfenoetmoidal. El conducto nasolagrimal se abre en el meato inferior.", "El ostium del seno maxilar está alto en su pared medial: en bipedestación el drenaje depende del transporte mucociliar, lo que favorece la sinusitis maxilar."] },
+      { "titulo": "Laringe: protección y voz", "texto": ["La laringe une la faringe con la tráquea. La epiglotis y el cierre de los pliegues vocales protegen la vía aérea durante la deglución. Los pliegues vocales vibran con el aire espirado para producir la voz; los músculos intrínsecos, inervados por el nervio laríngeo recurrente (salvo el cricotiroideo), regulan su posición y tensión."] }
+    ],
+    "fichas": ["nariz", "cavidad-nasal", "cornetes-nasales", "senos-paranasales", "faringe", "laringe", "epiglotis", "pliegues-vocales"],
+    "preguntas": ["q-meato-medio", "q-faringe-limite", "q-laringe-recurrente"]
+  },
+  {
+    "id": "l-laringe-avanzada",
+    "titulo": "Laringe: cartílagos, músculos e inervación",
+    "nivel": "avanzado",
+    "tema": "vias",
+    "duracionMin": 15,
+    "objetivos": ["Distinguir cartílagos impares y pares y su tipo de cartílago.", "Explicar la función del cricoaritenoideo posterior y las consecuencias de la lesión recurrencial.", "Delimitar los territorios sensitivos supra e infraglóticos."],
+    "secciones": [
+      { "titulo": "Esqueleto laríngeo", "texto": ["Impares: tiroides, cricoides (único anillo completo, a nivel de C6) y epiglotis. Pares: aritenoides, corniculados y cuneiformes. Tiroides, cricoides y la mayor parte del aritenoides son hialinos y pueden osificarse con la edad; epiglotis, corniculados, cuneiformes y proceso vocal son elásticos."] },
+      { "titulo": "Músculos intrínsecos", "texto": ["El cricoaritenoideo posterior es el único abductor: rota los aritenoides y abre la rima glótica. Cricoaritenoideo lateral y aritenoideos (transverso y oblicuos) aducen. El cricotiroideo bascula el tiroides hacia delante y tensa los pliegues; el tiroaritenoideo y el vocal los relajan y ajustan finamente su tensión."], "puntosClave": ["Abre la glotis: cricoaritenoideo posterior.", "Tensa: cricotiroideo (laríngeo superior, rama externa)."] },
+      { "titulo": "Inervación", "texto": ["Laríngeo superior: rama interna sensitiva por encima de los pliegues vocales; rama externa motora del cricotiroideo. Laríngeo recurrente: motor de los demás intrínsecos y sensitivo por debajo de los pliegues vocales.", "El recurrente izquierdo rodea el arco aórtico y el derecho la arteria subclavia: su trayecto explica lesiones en cirugía tiroidea, cardiotorácica o por masas mediastínicas."] },
+      { "titulo": "Origen embrionario", "texto": ["El revestimiento procede del endodermo del divertículo laringotraqueal; los cartílagos y músculos, de los arcos faríngeos 4.º y 6.º. Por eso la inervación laríngea procede de ramas del vago asociadas a esos arcos."] }
+    ],
+    "fichas": ["laringe", "cartilago-tiroides", "cartilago-cricoides", "cartilagos-aritenoides", "pliegues-vocales", "nervio-vago"],
+    "preguntas": ["q-laringe-recurrente", "q-abductor", "q-cricoides"]
+  },
+  {
+    "id": "l-arbol-bronquial",
+    "titulo": "Tráquea y árbol bronquial",
+    "nivel": "intermedio",
+    "tema": "vias",
+    "duracionMin": 15,
+    "objetivos": ["Describir las diferencias entre bronquio principal derecho e izquierdo.", "Enumerar los bronquios lobares de cada lado.", "Diferenciar zona de conducción y zona respiratoria."],
+    "secciones": [
+      { "titulo": "Tráquea y carina", "texto": ["La tráquea va desde el cricoides (C6) hasta su bifurcación, aproximadamente a nivel del ángulo esternal (T4–T5). Sus cartílagos en C, abiertos hacia atrás, mantienen la luz abierta; el músculo traqueal cierra el anillo por detrás, junto al esófago. La carina es la cresta interna de la bifurcación, muy sensible al reflejo tusígeno."] },
+      { "titulo": "Bronquios principales", "texto": ["El derecho es más corto, ancho y vertical; por eso los cuerpos extraños aspirados suelen ir a la derecha. El izquierdo es más largo y horizontal y pasa bajo el arco aórtico.", "A la derecha nace pronto el bronquio lobar superior; el tramo siguiente, el bronquio intermedio, da los lobares medio e inferior. A la izquierda el principal se divide en lobar superior (con su división lingular) y lobar inferior."], "puntosClave": ["Derecha: 3 lobares (superior, medio, inferior).", "Izquierda: 2 lobares (superior con língula, inferior)."] },
+      { "titulo": "Ramificación y generaciones", "texto": ["Cada bronquio lobar se divide en bronquios segmentarios, que ventilan los segmentos broncopulmonares. En el modelo de Weibel la tráquea es la generación 0, los bronquiolos terminales están en torno a la 16 y la zona respiratoria ocupa aproximadamente las generaciones 17–23.", "Al progresar en la ramificación el cartílago pasa de anillos a placas y desaparece en los bronquiolos (<1 mm); el epitelio se hace más bajo; el músculo liso se mantiene."] },
+      { "titulo": "Conducción vs. intercambio", "texto": ["La zona de conducción (nariz a bronquiolos terminales) constituye el espacio muerto anatómico, de unos 150 mL en un adulto. La zona respiratoria comienza en los bronquiolos respiratorios, que ya tienen alvéolos en su pared."] }
+    ],
+    "fichas": ["traquea", "carina", "bronq-principal-d", "bronq-principal-i", "bronquio-intermedio", "bronq-lobar-sup-d", "bronq-lobar-medio", "bronq-lobar-inf-d", "bronq-lobar-sup-i", "bronq-lingular", "bronq-lobar-inf-i", "bronquiolo-terminal"],
+    "preguntas": ["q-cuerpo-extrano", "q-lobares-izq", "q-zona-respiratoria", "q-espacio-muerto"]
+  },
+  {
+    "id": "l-pulmones-lobulos",
+    "titulo": "Pulmones, lóbulos y cisuras",
+    "nivel": "basico",
+    "tema": "pulmones-torax",
+    "duracionMin": 12,
+    "objetivos": ["Comparar pulmón derecho e izquierdo.", "Localizar las cisuras oblicua y horizontal.", "Reconocer la língula y la escotadura cardíaca."],
+    "secciones": [
+      { "titulo": "Dos pulmones distintos", "texto": ["El pulmón derecho tiene tres lóbulos (superior, medio e inferior) y dos cisuras (oblicua y horizontal). El izquierdo tiene dos lóbulos (superior e inferior) y una cisura (oblicua). El izquierdo deja sitio al corazón con la escotadura cardíaca, bajo la cual se proyecta la língula.", "El derecho es más ancho y corto porque el hígado eleva la cúpula diafragmática derecha."], "puntosClave": ["Derecho: 3 lóbulos, 2 cisuras.", "Izquierdo: 2 lóbulos, 1 cisura, língula."] },
+      { "titulo": "Cisuras", "texto": ["La cisura oblicua va de posterosuperior a anteroinferior: por detrás comienza alto (en torno a T2–T4 según la fuente) y por delante termina cerca de la 6.ª articulación costocondral. La cisura horizontal, solo derecha, sigue aproximadamente el 4.º cartílago costal hasta unirse a la oblicua en la línea axilar media.", "Consecuencia práctica: por delante se auscultan sobre todo los lóbulos superiores (y el medio a la derecha); por detrás, sobre todo los inferiores."] },
+      { "titulo": "Caras y relaciones", "texto": ["Cada pulmón tiene vértice, base, cara costal y cara mediastínica. En la mediastínica, el derecho muestra impresiones de la vena cava superior, del arco de la ácigos y del esófago; el izquierdo, del arco aórtico, la aorta descendente y una impresión cardíaca profunda."] },
+      { "titulo": "Variantes frecuentes", "texto": ["Las cisuras pueden ser incompletas, sobre todo la horizontal. Existen cisuras accesorias, como la del lóbulo de la ácigos. Estas variantes importan en imagen y en cirugía y no son errores del modelo: el atlas de PulmoLab muestra el patrón más habitual."] }
+    ],
+    "fichas": ["pulmon-derecho", "pulmon-izquierdo", "lobulo-superior-derecho", "lobulo-medio", "lobulo-inferior-derecho", "lobulo-superior-izquierdo", "lobulo-inferior-izquierdo", "lingula", "cisura-oblicua-d", "cisura-horizontal", "cisura-oblicua-i"],
+    "preguntas": ["q-lobulos", "q-cisura-horizontal", "q-lingula", "q-auscultacion"]
+  },
+  {
+    "id": "l-segmentos",
+    "titulo": "Segmentos broncopulmonares",
+    "nivel": "avanzado",
+    "tema": "pulmones-torax",
+    "duracionMin": 18,
+    "objetivos": ["Enumerar los 10 segmentos derechos y los segmentos izquierdos con sus fusiones habituales.", "Explicar por qué el segmento es una unidad quirúrgica.", "Relacionar la postura con los segmentos afectados en la aspiración."],
+    "secciones": [
+      { "titulo": "Qué es un segmento", "texto": ["Un segmento broncopulmonar es el territorio ventilado por un bronquio segmentario, acompañado de su rama de la arteria pulmonar. Las venas pulmonares discurren entre segmentos (intersegmentarias). Esto permite resecar un segmento con relativamente poca pérdida de sangre y de aire."] },
+      { "titulo": "Pulmón derecho (10)", "texto": ["Lóbulo superior: apical (S1), posterior (S2), anterior (S3). Lóbulo medio: lateral (S4), medial (S5). Lóbulo inferior: superior (S6), basal medial (S7), basal anterior (S8), basal lateral (S9), basal posterior (S10)."] },
+      { "titulo": "Pulmón izquierdo (8–10)", "texto": ["Lóbulo superior: apicoposterior (S1+2), anterior (S3), lingular superior (S4), lingular inferior (S5). Lóbulo inferior: superior (S6), basal anteromedial (S7+8), basal lateral (S9), basal posterior (S10).", "Según se cuenten por separado S1/S2 y S7/S8, el izquierdo tiene entre 8 y 10 segmentos. Es una variante de nomenclatura y anatomía, no un error."], "puntosClave": ["Izquierdo: fusiones frecuentes S1+2 y S7+8.", "S4–S5: lóbulo medio a la derecha, língula a la izquierda."] },
+      { "titulo": "Aplicación clínica: aspiración", "texto": ["En decúbito supino, el material aspirado tiende a ir a los segmentos posteriores: S6 de los lóbulos inferiores y S2 del lóbulo superior derecho. En bipedestación, a los segmentos basales, más a menudo del lado derecho."] }
+    ],
+    "fichas": ["seg-d-1", "seg-d-6", "seg-i-1-2", "seg-i-7-8", "bronq-lobar-inf-d"],
+    "laboratorio": null,
+    "preguntas": ["q-segmentos-der", "q-segmento-aspiracion", "q-venas-intersegmentarias", "q-seg-izq"]
+  },
+  {
+    "id": "l-hilio-circulaciones",
+    "titulo": "Hilio, raíz y las dos circulaciones",
+    "nivel": "intermedio",
+    "tema": "pulmones-torax",
+    "duracionMin": 15,
+    "objetivos": ["Describir la disposición de bronquio, arteria y venas en cada hilio.", "Distinguir circulación pulmonar y bronquial.", "Situar frénico y vago respecto a la raíz."],
+    "secciones": [
+      { "titulo": "Disposición hiliar", "texto": ["En ambos hilios las venas pulmonares son anteriores e inferiores y el bronquio es posterior. A la derecha, el bronquio lobar superior está por encima de la arteria pulmonar (eparterial) y la arteria queda delante del bronquio. A la izquierda, la arteria pulmonar es la estructura más alta y arquea por encima del bronquio.", "Regla mnemotécnica orientativa: la arteria es anterior a la derecha y superior a la izquierda."] },
+      { "titulo": "Circulación pulmonar", "texto": ["Funcional: el ventrículo derecho bombea todo el gasto cardíaco a través de las arterias pulmonares, que siguen a los bronquios. Trabaja a baja presión (media en reposo en torno a 15 mmHg). Las venas pulmonares, intersegmentarias, devuelven sangre oxigenada a la aurícula izquierda."] },
+      { "titulo": "Circulación bronquial", "texto": ["Nutricia y sistémica: arterias bronquiales de la aorta torácica (y a la derecha a menudo de la 3.ª intercostal posterior). Irrigan bronquios hasta los bronquiolos respiratorios, el tejido conectivo y la pleura visceral. Parte de su retorno distal entra en las venas pulmonares: es uno de los componentes del cortocircuito fisiológico.", "Clínicamente, la hemoptisis masiva suele originarse en arterias bronquiales."], "puntosClave": ["Pulmonar: baja presión, intercambio, todo el gasto cardíaco.", "Bronquial: presión sistémica, nutrición, ~1–2 % del gasto."] },
+      { "titulo": "Nervios y linfáticos", "texto": ["El frénico pasa por delante de la raíz y el vago por detrás, donde forma el plexo pulmonar. La linfa va de los plexos subpleural y peribroncovascular a los ganglios broncopulmonares (hiliares), traqueobronquiales y troncos broncomediastínicos."] }
+    ],
+    "fichas": ["hilio-pulmonar", "raiz-pulmonar", "tronco-pulmonar", "arteria-pulmonar-d", "arteria-pulmonar-i", "venas-pulmonares-d", "arterias-bronquiales", "venas-bronquiales", "ganglios-broncopulmonares", "plexo-pulmonar", "nervio-frenico"],
+    "preguntas": ["q-hilio-izq", "q-circ-bronquial", "q-frenico-raiz", "q-eparterial"]
+  },
+  {
+    "id": "l-pleura-mecanica",
+    "titulo": "Pleuras, diafragma y músculos de la respiración",
+    "nivel": "intermedio",
+    "tema": "pulmones-torax",
+    "duracionMin": 15,
+    "objetivos": ["Diferenciar pleura visceral y parietal y su inervación.", "Explicar el papel del diafragma y de los intercostales.", "Situar los límites pleurales y pulmonares."],
+    "secciones": [
+      { "titulo": "Dos hojas y un espacio", "texto": ["La pleura visceral recubre el pulmón y carece de sensibilidad dolorosa somática; la parietal tapiza pared, diafragma y mediastino y es muy sensible. Entre ellas, la cavidad pleural contiene una fina capa de líquido que acopla pulmón y pared."] },
+      { "titulo": "Presión pleural negativa", "texto": ["El pulmón tiende a colapsarse por su retroceso elástico y la pared torácica tiende a expandirse. Esta oposición mantiene una presión pleural subatmosférica (≈ −5 cmH2O al final de una espiración tranquila). Si entra aire (neumotórax), el pulmón se retrae y la pared se expande."] },
+      { "titulo": "Diafragma", "texto": ["Es el músculo inspiratorio principal. Al contraerse desciende y aumenta el diámetro vertical; además, apoyado en las vísceras abdominales, eleva las costillas inferiores. Su inervación motora es exclusivamente frénica (C3–C5). Orificios: cava inferior a T8, esófago a T10, aorta a T12."] },
+      { "titulo": "Caja torácica", "texto": ["Los intercostales externos elevan las costillas: las superiores con movimiento de 'brazo de bomba' (aumenta el diámetro anteroposterior) y las inferiores con movimiento de 'asa de cubo' (aumenta el transversal). En la inspiración forzada se suman escalenos y esternocleidomastoideo. La espiración tranquila es pasiva; la forzada usa los músculos abdominales y los intercostales internos (porción interósea)."], "puntosClave": ["Espiración tranquila = pasiva.", "Frénico: C3–C5."] },
+      { "titulo": "Límites de superficie", "texto": ["Pleura parietal: 8.ª costilla en la línea medioclavicular, 10.ª en la axilar media y 12.ª junto a la columna. Bordes pulmonares en respiración tranquila: unas dos costillas más arriba. El espacio resultante son los recesos, que el pulmón ocupa en inspiración profunda."] }
+    ],
+    "fichas": ["pleura-visceral", "pleura-parietal", "cavidad-pleural", "receso-costodiafragmatico", "diafragma", "intercostales-externos", "intercostales-internos", "musculos-accesorios", "musculos-espiratorios"],
+    "laboratorio": "ventilacion",
+    "preguntas": ["q-pleura-dolor", "q-diafragma-nervio", "q-espiracion-pasiva", "q-orificios"]
+  },
+  {
+    "id": "l-histologia",
+    "titulo": "Histología: del epitelio respiratorio al alvéolo",
+    "nivel": "intermedio",
+    "tema": "micro-fisio",
+    "duracionMin": 15,
+    "objetivos": ["Describir los cambios histológicos a lo largo del árbol bronquial.", "Comparar neumocitos tipo I y II.", "Enumerar las capas de la barrera alveolocapilar."],
+    "secciones": [
+      { "titulo": "Gradiente histológico", "texto": ["Tráquea y bronquios: epitelio pseudoestratificado cilíndrico ciliado con caliciformes, glándulas submucosas y cartílago. Bronquiolos: sin cartílago ni glándulas, epitelio cilíndrico simple a cúbico con células club y músculo liso. Bronquiolos respiratorios: epitelio cúbico interrumpido por alvéolos.", "Para ver preparaciones reales se recomienda un atlas histológico externo (por ejemplo histologyguide.com, que requiere conexión). Los esquemas de PulmoLab son ilustraciones propias."] },
+      { "titulo": "Neumocitos", "texto": ["Tipo I: aplanados, cubren alrededor del 95 % de la superficie alveolar, forman la barrera. Tipo II: cúbicos, más numerosos pero con poca superficie; contienen cuerpos lamelares, secretan surfactante y regeneran el epitelio. Los macrófagos alveolares eliminan partículas."], "puntosClave": ["Superficie: tipo I.", "Número y surfactante: tipo II."] },
+      { "titulo": "Barrera alveolocapilar", "texto": ["De la luz alveolar a la sangre: película de surfactante y líquido, citoplasma del neumocito I, membranas basales (fusionadas en las zonas finas), endotelio capilar. En las zonas finas mide del orden de 0,2–0,6 µm. Su gran área y su escaso espesor explican la eficiencia de la difusión."] }
+    ],
+    "fichas": ["epitelio-respiratorio", "bronquiolos", "alveolo", "neumocito-1", "neumocito-2", "macrofago-alveolar", "barrera-alveolocapilar", "acino-pulmonar"],
+    "preguntas": ["q-neumocito", "q-cartilago-bronquiolo", "q-barrera-capas"]
+  },
+  {
+    "id": "l-mecanica",
+    "titulo": "Mecánica ventilatoria: presiones, distensibilidad y resistencia",
+    "nivel": "intermedio",
+    "tema": "micro-fisio",
+    "duracionMin": 18,
+    "objetivos": ["Explicar el flujo de aire con la ley de Boyle.", "Seguir las presiones alveolar, pleural y transpulmonar en un ciclo.", "Interpretar distensibilidad y resistencia."],
+    "secciones": [
+      { "titulo": "El aire sigue a la presión", "texto": ["El aire fluye de mayor a menor presión. En la inspiración, la contracción del diafragma y de los intercostales aumenta el volumen torácico; según la ley de Boyle, la presión alveolar cae por debajo de la atmosférica y entra aire. En la espiración tranquila, el retroceso elástico reduce el volumen, la presión alveolar supera la atmosférica y el aire sale."] },
+      { "titulo": "Presiones en un ciclo tranquilo", "texto": ["Presión pleural: ≈ −5 cmH2O al final de la espiración y ≈ −7,5 a −8 cmH2O al final de la inspiración. Presión alveolar: 0 en reposo (sin flujo), ligeramente negativa (≈ −1 cmH2O) a mitad de inspiración y ligeramente positiva (≈ +1 cmH2O) en la espiración. Presión transpulmonar = Palv − Ppl: es la que mantiene distendido el pulmón."] },
+      { "titulo": "Distensibilidad", "texto": ["C = ΔV/ΔP. Valores didácticos: ≈ 200 mL/cmH2O para los pulmones solos y ≈ 100–110 mL/cmH2O para el sistema pulmón–tórax. Disminuye en la fibrosis o el edema y con déficit de surfactante; aumenta en el enfisema (pero con menor retroceso elástico, lo que dificulta la espiración)."] },
+      { "titulo": "Resistencia y trabajo", "texto": ["La resistencia depende sobre todo del radio. Paradójicamente, la mayor resistencia total está en los bronquios de mediano calibre: las vías pequeñas son muchísimas en paralelo. La broncoconstricción, el moco y el edema de pared la aumentan. El trabajo respiratorio total suma el trabajo elástico y el resistivo."] }
+    ],
+    "fichas": ["diafragma", "cavidad-pleural", "surfactante"],
+    "laboratorio": "ventilacion",
+    "preguntas": ["q-boyle", "q-ppl-valor", "q-compliance-enfisema", "q-resistencia"]
+  },
+  {
+    "id": "l-volumenes",
+    "titulo": "Volúmenes, capacidades y espirometría",
+    "nivel": "basico",
+    "tema": "micro-fisio",
+    "duracionMin": 15,
+    "objetivos": ["Definir los cuatro volúmenes y las cuatro capacidades.", "Saber qué mide y qué no mide la espirometría.", "Reconocer los patrones obstructivo y restrictivo de forma didáctica."],
+    "secciones": [
+      { "titulo": "Cuatro volúmenes", "texto": ["Volumen corriente (≈ 500 mL), volumen de reserva inspiratorio (≈ 3000 mL), volumen de reserva espiratorio (≈ 1100 mL) y volumen residual (≈ 1200 mL). Son valores de referencia didácticos para un adulto joven; los valores reales dependen de sexo, edad, talla y origen étnico y se expresan en condiciones BTPS."] },
+      { "titulo": "Cuatro capacidades", "texto": ["Cada capacidad es una suma de volúmenes. Capacidad inspiratoria = VC + VRI (≈ 3500 mL). Capacidad residual funcional = VRE + VR (≈ 2300 mL). Capacidad vital = VRI + VC + VRE (≈ 4600 mL). Capacidad pulmonar total = CV + VR (≈ 5800 mL)."], "puntosClave": ["CV y VR NO son lo mismo: CV se espira; VR nunca sale.", "VR, CRF y CPT no se miden con espirometría simple."] },
+      { "titulo": "Lo que la espirometría no ve", "texto": ["El espirómetro solo registra el aire que entra y sale. Por eso el volumen residual, y todas las capacidades que lo incluyen (CRF y CPT), requieren otras técnicas: dilución de helio, lavado de nitrógeno o pletismografía corporal."] },
+      { "titulo": "Maniobra forzada y patrones", "texto": ["Desde CPT se espira con máximo esfuerzo. FEV1 es el volumen del primer segundo y FVC el total. Obstructivo: FEV1/FVC reducido (asma, EPOC), curva flujo–volumen 'excavada'. Restrictivo: volúmenes reducidos con cociente normal o alto; la confirmación de restricción requiere medir la CPT.", "En PulmoLab la espirometría es una simulación didáctica: no sirve para diagnosticar a ninguna persona."] }
+    ],
+    "fichas": [],
+    "laboratorio": "espirometria",
+    "preguntas": ["q-cv-vr", "q-crf", "q-espirometria-vr", "q-obstructivo"]
+  },
+  {
+    "id": "l-intercambio",
+    "titulo": "Difusión, perfusión y relación V/Q",
+    "nivel": "avanzado",
+    "tema": "micro-fisio",
+    "duracionMin": 20,
+    "objetivos": ["Aplicar la ley de Fick a la barrera alveolocapilar.", "Calcular la PAO2 con la ecuación del gas alveolar.", "Explicar las consecuencias de V/Q alta, baja, shunt y espacio muerto."],
+    "secciones": [
+      { "titulo": "Difusión", "texto": ["Según la ley de Fick, la difusión aumenta con el área y el gradiente de presión parcial y disminuye con el espesor. El CO2 difunde unas 20 veces más rápido que el O2, sobre todo por su mayor solubilidad. En reposo, la sangre recorre el capilar en ≈ 0,75 s y el O2 se equilibra en el primer tercio (≈ 0,25 s): existe reserva para el ejercicio, salvo si la barrera está engrosada."] },
+      { "titulo": "Gas alveolar", "texto": ["PIO2 = FiO2 × (Patm − PH2O) = 0,21 × (760 − 47) ≈ 150 mmHg. PAO2 ≈ PIO2 − PaCO2/R = 150 − 40/0,8 ≈ 100 mmHg. El gradiente A–a compara esta PAO2 con la PaO2 medida."] },
+      { "titulo": "V/Q", "texto": ["Ventilación alveolar ≈ 4 L/min y perfusión ≈ 5 L/min dan una V/Q global ≈ 0,8. En bipedestación, ventilación y perfusión aumentan hacia las bases, pero la perfusión aumenta más: V/Q es alta en los vértices y baja en las bases.", "V/Q = 0 es shunt (perfusión sin ventilación); V/Q = ∞ es espacio muerto (ventilación sin perfusión). Las unidades de V/Q baja e intermedia son las que más contribuyen a la hipoxemia en muchas enfermedades."], "puntosClave": ["Shunt: la hipoxemia corrige poco con O2 al 100 %.", "Espacio muerto: aumenta la ventilación necesaria para eliminar CO2."] },
+      { "titulo": "Vasoconstricción pulmonar hipóxica", "texto": ["Las arteriolas de zonas mal ventiladas se contraen y desvían la sangre hacia zonas mejor ventiladas. Es un mecanismo local que mejora el ajuste V/Q; si es generalizado (altitud, hipoxia crónica) puede producir hipertensión pulmonar."] }
+    ],
+    "fichas": ["barrera-alveolocapilar", "alveolo", "tronco-pulmonar"],
+    "laboratorio": "vq",
+    "preguntas": ["q-fick", "q-pao2", "q-shunt-o2", "q-vq-vertice", "q-co2-difusion"]
+  },
+  {
+    "id": "l-transporte",
+    "titulo": "Transporte de O2 y CO2",
+    "nivel": "intermedio",
+    "tema": "micro-fisio",
+    "duracionMin": 18,
+    "objetivos": ["Calcular el contenido arterial de O2.", "Interpretar la curva de disociación y sus desplazamientos.", "Describir las tres formas de transporte del CO2."],
+    "secciones": [
+      { "titulo": "Oxígeno", "texto": ["La mayor parte del O2 viaja unido a la hemoglobina (en torno al 98 %); una pequeña fracción va disuelta. CaO2 = 1,34 × Hb × SaO2 + 0,003 × PaO2. Con Hb 15 g/dL, SaO2 0,97 y PaO2 100 mmHg: ≈ 19,8 mL O2/dL."] },
+      { "titulo": "Curva de disociación", "texto": ["Es sigmoidea por la cooperatividad. La meseta superior garantiza una saturación alta aunque la PO2 alveolar disminuya algo; la pendiente central permite liberar mucho O2 en los tejidos con pequeñas caídas de PO2. P50 ≈ 26–27 mmHg.", "Desplazamiento a la derecha (menor afinidad, más liberación): aumento de CO2, de H+ (efecto Bohr), de temperatura y de 2,3-BPG. A la izquierda: lo contrario, la hemoglobina fetal y el monóxido de carbono."], "puntosClave": ["Derecha = 'descarga': CADET (CO2, ácido, 2,3-BPG, ejercicio, temperatura)."] },
+      { "titulo": "Dióxido de carbono", "texto": ["En torno al 70 % viaja como bicarbonato (tras la acción de la anhidrasa carbónica en el eritrocito y el desplazamiento de cloruro), alrededor de un 20–23 % como carbaminohemoglobina y un 7–10 % disuelto. El efecto Haldane: la sangre desoxigenada transporta más CO2."] }
+    ],
+    "fichas": [],
+    "laboratorio": "transporte",
+    "preguntas": ["q-cao2", "q-derecha", "q-co2-bicarbonato", "q-co-intox"]
+  },
+  {
+    "id": "l-control-acidobase",
+    "titulo": "Control de la respiración y equilibrio ácido–base",
+    "nivel": "avanzado",
+    "tema": "micro-fisio",
+    "duracionMin": 18,
+    "objetivos": ["Situar los centros respiratorios y su función.", "Comparar quimiorreceptores centrales y periféricos.", "Interpretar una gasometría con Henderson–Hasselbalch y reglas de compensación."],
+    "secciones": [
+      { "titulo": "Generador del ritmo", "texto": ["En el bulbo, el grupo respiratorio dorsal integra aferencias y el ventral contiene el complejo pre-Bötzinger, principal generador del ritmo. El grupo pontino modula la transición inspiración–espiración. La corteza permite el control voluntario (hablar, apnea voluntaria)."] },
+      { "titulo": "Quimiorreceptores", "texto": ["Centrales: responden al H+ del líquido intersticial cerebral derivado del CO2; son el principal estímulo en reposo. Periféricos (carotídeos sobre todo): responden a PaO2 baja (de forma marcada por debajo de ~60 mmHg), a PaCO2 alta y a acidemia."] },
+      { "titulo": "Henderson–Hasselbalch", "texto": ["pH = 6,1 + log10[HCO3− / (0,03 × PaCO2)]. Con HCO3− 24 mmol/L y PaCO2 40 mmHg: 6,1 + log10(20) ≈ 7,40. El pulmón regula el CO2 en minutos; el riñón ajusta el HCO3− en horas a días."] },
+      { "titulo": "Lectura didáctica de una gasometría", "texto": ["1) ¿Acidemia o alcalemia? 2) ¿El cambio primario es respiratorio (PaCO2) o metabólico (HCO3−)? 3) ¿La compensación es la esperada? Reglas aproximadas: en acidosis metabólica, PaCO2 esperada ≈ 1,5 × HCO3− + 8 (± 2) (fórmula de Winter); en acidosis respiratoria aguda el HCO3− sube ≈ 1 mmol/L por cada 10 mmHg de PaCO2, y en la crónica ≈ 3,5–4.", "El intérprete del laboratorio aplica estas reglas a valores introducidos por el estudiante; no sustituye la valoración clínica."] }
+    ],
+    "fichas": ["centros-respiratorios", "quimiorreceptores"],
+    "laboratorio": "acidobase",
+    "preguntas": ["q-quimio-central", "q-hh", "q-winter"]
+  },
+  {
+    "id": "l-desarrollo",
+    "titulo": "Desarrollo del aparato respiratorio",
+    "nivel": "intermedio",
+    "tema": "desarrollo-clinica",
+    "duracionMin": 15,
+    "objetivos": ["Ordenar las fases del desarrollo pulmonar.", "Relacionar la maduración del surfactante con la viabilidad del prematuro.", "Explicar el origen de la fístula traqueoesofágica y de la hipoplasia pulmonar."],
+    "secciones": [
+      { "titulo": "Origen", "texto": ["Hacia la 4.ª semana aparece el divertículo respiratorio (yema pulmonar) en la pared ventral del intestino anterior. Los pliegues traqueoesofágicos forman el tabique que separa tráquea y esófago. El epitelio deriva del endodermo; cartílago, músculo y tejido conectivo, del mesodermo esplácnico."] },
+      { "titulo": "Fases", "texto": ["Embrionaria (≈ semanas 4–7): yemas bronquiales principales y lobares. Pseudoglandular (≈ 5–17): ramificación hasta bronquiolos terminales; aún no hay intercambio posible. Canalicular (≈ 16–26): bronquiolos respiratorios y vascularización; al final, primeros neumocitos tipo II. Sacular (≈ 24/26 semanas hasta el nacimiento): sacos terminales, adelgazamiento de la barrera, aumento del surfactante. Alveolar (final de la gestación hasta la infancia, al menos ~8 años): formación de la mayor parte de los alvéolos por tabicación.", "Los límites entre fases se solapan y varían según el texto consultado."], "puntosClave": ["Viabilidad extrauterina: a partir de la fase canalicular avanzada/sacular.", "La mayoría de los alvéolos se forman tras el nacimiento."] },
+      { "titulo": "Al nacer", "texto": ["El líquido pulmonar fetal se reabsorbe, el pulmón se airea y la resistencia vascular pulmonar cae bruscamente, lo que redirige el flujo hacia los pulmones. Los movimientos respiratorios fetales y un volumen adecuado de líquido amniótico son necesarios para el crecimiento pulmonar."] },
+      { "titulo": "Anomalías", "texto": ["Fístula traqueoesofágica (la forma más frecuente asocia atresia esofágica proximal con fístula distal). Hipoplasia pulmonar (hernia diafragmática congénita, oligohidramnios). Síndrome de dificultad respiratoria del prematuro por déficit de surfactante."] }
+    ],
+    "fichas": ["traquea", "surfactante", "neumocito-2", "diafragma"],
+    "preguntas": ["q-fases", "q-surfactante-semana", "q-diverticulo"]
+  },
+  {
+    "id": "l-clinica",
+    "titulo": "Correlaciones clínicas: asma, neumonía, EPOC y neumotórax",
+    "nivel": "avanzado",
+    "tema": "desarrollo-clinica",
+    "duracionMin": 20,
+    "objetivos": ["Relacionar cada enfermedad con su base anatómica y fisiológica.", "Predecir su efecto sobre espirometría, V/Q y gases de forma didáctica."],
+    "secciones": [
+      { "titulo": "Asma", "texto": ["Inflamación crónica con hiperreactividad bronquial, edema, moco y broncoconstricción de vías medianas y pequeñas. Obstrucción variable y en gran parte reversible: FEV1/FVC bajo durante la crisis, con mejoría tras broncodilatador. Las zonas mal ventiladas crean unidades de V/Q baja e hipoxemia; al principio suele haber hipocapnia por hiperventilación, y una PaCO2 normal o alta en una crisis grave es un signo de alarma."] },
+      { "titulo": "EPOC", "texto": ["Limitación persistente del flujo aéreo. En el enfisema, la destrucción de tabiques reduce el área de difusión y el retroceso elástico; las vías pequeñas pierden tracción radial y se colapsan en la espiración (atrapamiento aéreo: aumentan VR, CRF y a menudo CPT). En la bronquitis crónica predominan la hipersecreción y la inflamación de vías pequeñas."] },
+      { "titulo": "Neumonía", "texto": ["El exudado ocupa los alvéolos: la sangre perfunde unidades no ventiladas (shunt o V/Q muy baja), por lo que la hipoxemia puede responder solo parcialmente al O2. La consolidación lobar puede borrar siluetas (lóbulo medio y borde cardíaco derecho; língula y borde izquierdo)."] },
+      { "titulo": "Neumotórax", "texto": ["Aire en la cavidad pleural: se pierde el acoplamiento pulmón–pared y el pulmón se retrae. El primario espontáneo es típico de jóvenes altos y delgados (bullas apicales); el secundario, de pulmones enfermos (EPOC). El neumotórax a tensión desplaza el mediastino, compromete el retorno venoso y es una emergencia que requiere descompresión inmediata."] },
+      { "titulo": "Alteraciones V/Q", "texto": ["Embolia pulmonar: unidades ventiladas sin perfusión (espacio muerto) y redistribución del flujo, con hipoxemia multifactorial. Atelectasia y edema: shunt. Hipoventilación pura (p. ej., opioides): hipercapnia con gradiente A–a normal."] }
+    ],
+    "fichas": ["bronquiolos", "alveolo", "cavidad-pleural", "surfactante"],
+    "preguntas": ["q-asma-reversible", "q-epoc-vr", "q-neumotorax-tension", "q-tep", "q-hipoventilacion"]
+  }
+]

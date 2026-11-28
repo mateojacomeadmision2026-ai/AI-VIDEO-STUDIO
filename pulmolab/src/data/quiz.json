@@ -1,0 +1,282 @@
+[
+  { "id": "q-meato-medio", "tema": "vias", "nivel": "intermedio", "enunciado": "¿Qué estructura NO drena en el meato medio?", "correcta": 2, "opciones": [
+    { "texto": "Seno maxilar", "explicacion": "Sí drena en el meato medio, a través del hiato semilunar." },
+    { "texto": "Seno frontal", "explicacion": "Sí drena en el meato medio (receso o conducto frontonasal)." },
+    { "texto": "Seno esfenoidal", "explicacion": "Correcto: el seno esfenoidal drena en el receso esfenoetmoidal, por encima del cornete superior." },
+    { "texto": "Celdillas etmoidales anteriores", "explicacion": "Sí drenan en el meato medio." } ] },
+  { "id": "q-faringe-limite", "tema": "vias", "nivel": "basico", "enunciado": "La faringe se continúa con el esófago aproximadamente a nivel de:", "correcta": 1, "opciones": [
+    { "texto": "C3, a la altura del hioides", "explicacion": "El hioides está más alto; a ese nivel está la orofaringe/laringofaringe superior." },
+    { "texto": "C6, borde inferior del cartílago cricoides", "explicacion": "Correcto: el cricoides marca el final de faringe y laringe." },
+    { "texto": "T4, ángulo esternal", "explicacion": "A ese nivel se bifurca la tráquea, no termina la faringe." },
+    { "texto": "C1, atlas", "explicacion": "Ese nivel corresponde a la nasofaringe/orofaringe alta." } ] },
+  { "id": "q-laringe-recurrente", "tema": "vias", "nivel": "intermedio", "enunciado": "¿Qué músculo intrínseco de la laringe NO está inervado por el nervio laríngeo recurrente?", "correcta": 0, "opciones": [
+    { "texto": "Cricotiroideo", "explicacion": "Correcto: lo inerva la rama externa del laríngeo superior." },
+    { "texto": "Cricoaritenoideo posterior", "explicacion": "Lo inerva el recurrente; es el único abductor." },
+    { "texto": "Aritenoideo transverso", "explicacion": "Lo inerva el recurrente." },
+    { "texto": "Tiroaritenoideo", "explicacion": "Lo inerva el recurrente." } ] },
+  { "id": "q-abductor", "tema": "vias", "nivel": "avanzado", "enunciado": "El único músculo que abre (abduce) la rima glótica es:", "correcta": 3, "opciones": [
+    { "texto": "Cricoaritenoideo lateral", "explicacion": "Es aductor: cierra la porción intermembranosa." },
+    { "texto": "Cricotiroideo", "explicacion": "Tensa los pliegues vocales, no los abduce." },
+    { "texto": "Vocal", "explicacion": "Ajusta la tensión y el grosor del pliegue." },
+    { "texto": "Cricoaritenoideo posterior", "explicacion": "Correcto: rota lateralmente los procesos vocales y abre la glotis." } ] },
+  { "id": "q-cricoides", "tema": "vias", "nivel": "intermedio", "enunciado": "¿Qué característica es exclusiva del cartílago cricoides?", "correcta": 1, "opciones": [
+    { "texto": "Es de cartílago elástico", "explicacion": "Es hialino; la epiglotis sí es elástica." },
+    { "texto": "Es el único anillo cartilaginoso completo de la vía aérea", "explicacion": "Correcto: los traqueales tienen forma de C." },
+    { "texto": "Forma la prominencia laríngea", "explicacion": "Esa es del tiroides." },
+    { "texto": "Es par", "explicacion": "Es impar." } ] },
+  { "id": "q-cuerpo-extrano", "tema": "vias", "nivel": "basico", "enunciado": "Un cuerpo extraño aspirado en un adulto en bipedestación se aloja con más frecuencia en:", "correcta": 0, "opciones": [
+    { "texto": "El árbol bronquial derecho", "explicacion": "Correcto: el bronquio principal derecho es más ancho, corto y vertical." },
+    { "texto": "El árbol bronquial izquierdo", "explicacion": "El izquierdo es más horizontal y estrecho." },
+    { "texto": "La nasofaringe", "explicacion": "Un cuerpo aspirado llega por la laringe a la tráquea; la nasofaringe está por encima." },
+    { "texto": "Por igual en ambos lados", "explicacion": "La asimetría anatómica favorece el lado derecho." } ] },
+  { "id": "q-lobares-izq", "tema": "vias", "nivel": "basico", "enunciado": "¿Cuántos bronquios lobares tiene el pulmón izquierdo?", "correcta": 1, "opciones": [
+    { "texto": "Uno", "explicacion": "El bronquio principal se divide en dos lobares." },
+    { "texto": "Dos", "explicacion": "Correcto: superior (con división lingular) e inferior." },
+    { "texto": "Tres", "explicacion": "Ese es el número del pulmón derecho." },
+    { "texto": "Cuatro", "explicacion": "No existe esa disposición." } ] },
+  { "id": "q-zona-respiratoria", "tema": "vias", "nivel": "intermedio", "enunciado": "La zona respiratoria comienza en:", "correcta": 2, "opciones": [
+    { "texto": "La tráquea", "explicacion": "La tráquea es zona de conducción." },
+    { "texto": "Los bronquiolos terminales", "explicacion": "Son la última vía exclusivamente conductora." },
+    { "texto": "Los bronquiolos respiratorios", "explicacion": "Correcto: ya tienen alvéolos en su pared." },
+    { "texto": "Los bronquios segmentarios", "explicacion": "Son conductores." } ] },
+  { "id": "q-espacio-muerto", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "Con VT = 500 mL, espacio muerto anatómico = 150 mL y frecuencia = 12/min, la ventilación alveolar es:", "correcta": 2, "opciones": [
+    { "texto": "6,0 L/min", "explicacion": "Esa es la ventilación minuto (500 × 12)." },
+    { "texto": "1,8 L/min", "explicacion": "Esa es la ventilación del espacio muerto (150 × 12)." },
+    { "texto": "4,2 L/min", "explicacion": "Correcto: (500 − 150) × 12 = 4200 mL/min." },
+    { "texto": "7,8 L/min", "explicacion": "Se ha sumado el espacio muerto en lugar de restarlo." } ] },
+  { "id": "q-lobulos", "tema": "pulmones-torax", "nivel": "basico", "enunciado": "¿Qué combinación es correcta?", "correcta": 3, "opciones": [
+    { "texto": "Pulmón izquierdo: 3 lóbulos y 2 cisuras", "explicacion": "Esa es la del pulmón derecho." },
+    { "texto": "Pulmón derecho: 2 lóbulos y 1 cisura", "explicacion": "Esa es la del pulmón izquierdo." },
+    { "texto": "Ambos pulmones tienen cisura horizontal", "explicacion": "La horizontal es solo derecha." },
+    { "texto": "Pulmón derecho: 3 lóbulos y 2 cisuras", "explicacion": "Correcto: oblicua y horizontal." } ] },
+  { "id": "q-cisura-horizontal", "tema": "pulmones-torax", "nivel": "basico", "enunciado": "La cisura horizontal separa:", "correcta": 0, "opciones": [
+    { "texto": "Lóbulo superior y lóbulo medio derechos", "explicacion": "Correcto." },
+    { "texto": "Lóbulo medio y lóbulo inferior derechos", "explicacion": "Los separa la cisura oblicua." },
+    { "texto": "Lóbulos superior e inferior izquierdos", "explicacion": "Los separa la cisura oblicua izquierda." },
+    { "texto": "La língula del resto del lóbulo superior", "explicacion": "No existe cisura constante para la língula (puede haber accesoria)." } ] },
+  { "id": "q-lingula", "tema": "pulmones-torax", "nivel": "intermedio", "enunciado": "La língula pertenece a:", "correcta": 1, "opciones": [
+    { "texto": "El lóbulo inferior izquierdo", "explicacion": "Está por encima de la cisura oblicua." },
+    { "texto": "El lóbulo superior izquierdo", "explicacion": "Correcto: segmentos S4 y S5 izquierdos." },
+    { "texto": "El lóbulo medio", "explicacion": "Es su homólogo topográfico, pero está en el pulmón izquierdo." },
+    { "texto": "Es un lóbulo independiente", "explicacion": "No es un lóbulo." } ] },
+  { "id": "q-auscultacion", "tema": "pulmones-torax", "nivel": "intermedio", "enunciado": "Al auscultar la espalda por debajo de la escápula se explora principalmente:", "correcta": 2, "opciones": [
+    { "texto": "Los lóbulos superiores", "explicacion": "Por detrás, la cisura oblicua empieza alta: los superiores ocupan poco espacio posterior bajo." },
+    { "texto": "El lóbulo medio", "explicacion": "Es sobre todo anterior." },
+    { "texto": "Los lóbulos inferiores", "explicacion": "Correcto: ocupan la mayor parte de la cara posterior." },
+    { "texto": "La língula", "explicacion": "Es anterior." } ] },
+  { "id": "q-segmentos-der", "tema": "pulmones-torax", "nivel": "avanzado", "enunciado": "¿Qué segmentos forman el lóbulo medio?", "correcta": 0, "opciones": [
+    { "texto": "Lateral (S4) y medial (S5)", "explicacion": "Correcto." },
+    { "texto": "Lingular superior e inferior", "explicacion": "Son del lóbulo superior izquierdo." },
+    { "texto": "Apical, posterior y anterior", "explicacion": "Son del lóbulo superior derecho." },
+    { "texto": "Superior (S6) y basal medial (S7)", "explicacion": "Son del lóbulo inferior derecho." } ] },
+  { "id": "q-segmento-aspiracion", "tema": "pulmones-torax", "nivel": "avanzado", "enunciado": "Un paciente en decúbito supino aspira contenido gástrico. ¿Qué segmento es un destino típico?", "correcta": 3, "opciones": [
+    { "texto": "Segmento anterior del lóbulo superior (S3)", "explicacion": "Es anterior: no es declive en supino." },
+    { "texto": "Segmento medial del lóbulo medio (S5)", "explicacion": "Es anterior." },
+    { "texto": "Segmento lingular inferior (S5 izquierdo)", "explicacion": "Es anterior." },
+    { "texto": "Segmento superior del lóbulo inferior (S6)", "explicacion": "Correcto: su bronquio se dirige posteriormente; junto con S2 derecho es típico en supino." } ] },
+  { "id": "q-venas-intersegmentarias", "tema": "pulmones-torax", "nivel": "avanzado", "enunciado": "En un segmento broncopulmonar, ¿qué estructura discurre típicamente entre segmentos?", "correcta": 2, "opciones": [
+    { "texto": "El bronquio segmentario", "explicacion": "Es central (eje del segmento)." },
+    { "texto": "La rama de la arteria pulmonar", "explicacion": "Acompaña al bronquio en el centro." },
+    { "texto": "Las tributarias de las venas pulmonares", "explicacion": "Correcto: son intersegmentarias y sirven de referencia quirúrgica." },
+    { "texto": "La arteria bronquial", "explicacion": "Acompaña a los bronquios." } ] },
+  { "id": "q-seg-izq", "tema": "pulmones-torax", "nivel": "avanzado", "enunciado": "¿Por qué se dice que el pulmón izquierdo tiene 8–10 segmentos?", "correcta": 1, "opciones": [
+    { "texto": "Porque carece de lóbulo inferior", "explicacion": "Tiene lóbulo inferior." },
+    { "texto": "Porque S1/S2 y S7/S8 suelen compartir bronquio y se cuentan fusionados o separados", "explicacion": "Correcto: es una variación anatómica y de nomenclatura." },
+    { "texto": "Porque la língula es un lóbulo", "explicacion": "La língula forma parte del lóbulo superior." },
+    { "texto": "Porque se trata de un error de los atlas", "explicacion": "Es variabilidad real, no un error." } ] },
+  { "id": "q-hilio-izq", "tema": "pulmones-torax", "nivel": "intermedio", "enunciado": "En el hilio izquierdo, la estructura más superior suele ser:", "correcta": 0, "opciones": [
+    { "texto": "La arteria pulmonar", "explicacion": "Correcto: arquea por encima del bronquio principal izquierdo." },
+    { "texto": "El bronquio principal", "explicacion": "A la izquierda queda por debajo y detrás de la arteria." },
+    { "texto": "La vena pulmonar superior", "explicacion": "Las venas son anteriores e inferiores." },
+    { "texto": "El nervio frénico", "explicacion": "Pasa anterior a la raíz, no dentro del hilio." } ] },
+  { "id": "q-circ-bronquial", "tema": "pulmones-torax", "nivel": "avanzado", "enunciado": "¿Qué afirmación sobre la circulación bronquial es correcta?", "correcta": 2, "opciones": [
+    { "texto": "Recibe todo el gasto del ventrículo derecho", "explicacion": "Eso describe la circulación pulmonar." },
+    { "texto": "Lleva sangre desoxigenada para el intercambio", "explicacion": "Es sangre arterial sistémica, nutricia." },
+    { "texto": "Es sistémica y nutre bronquios, tejido conectivo y pleura visceral", "explicacion": "Correcto." },
+    { "texto": "Sus venas drenan solo en la vena cava inferior", "explicacion": "Drenan al sistema ácigos y parcialmente a venas pulmonares." } ] },
+  { "id": "q-frenico-raiz", "tema": "pulmones-torax", "nivel": "intermedio", "enunciado": "Respecto a la raíz pulmonar, el nervio frénico y el vago se sitúan:", "correcta": 1, "opciones": [
+    { "texto": "Frénico posterior, vago anterior", "explicacion": "Es al revés." },
+    { "texto": "Frénico anterior, vago posterior", "explicacion": "Correcto." },
+    { "texto": "Ambos anteriores", "explicacion": "El vago es posterior." },
+    { "texto": "Ambos dentro del hilio junto al bronquio", "explicacion": "Pasan por delante y por detrás de la raíz." } ] },
+  { "id": "q-eparterial", "tema": "pulmones-torax", "nivel": "avanzado", "enunciado": "El término clásico 'bronquio eparterial' se refiere a:", "correcta": 3, "opciones": [
+    { "texto": "El bronquio lobar superior izquierdo", "explicacion": "A la izquierda la arteria es superior al bronquio." },
+    { "texto": "El bronquio intermedio", "explicacion": "Queda por debajo de la arteria." },
+    { "texto": "Cualquier bronquio segmentario", "explicacion": "No es un término genérico." },
+    { "texto": "El bronquio lobar superior derecho, por encima de la arteria pulmonar derecha", "explicacion": "Correcto." } ] },
+  { "id": "q-pleura-dolor", "tema": "pulmones-torax", "nivel": "intermedio", "enunciado": "La irritación de la pleura diafragmática central produce dolor referido a:", "correcta": 0, "opciones": [
+    { "texto": "Cuello y hombro (C3–C5, nervio frénico)", "explicacion": "Correcto." },
+    { "texto": "Pared abdominal (nervios intercostales inferiores)", "explicacion": "Eso ocurre con la periferia diafragmática." },
+    { "texto": "No produce dolor porque es visceral", "explicacion": "La pleura diafragmática es parietal y sensible." },
+    { "texto": "Región lumbar", "explicacion": "No corresponde a su inervación." } ] },
+  { "id": "q-diafragma-nervio", "tema": "pulmones-torax", "nivel": "basico", "enunciado": "La inervación motora del diafragma procede de:", "correcta": 2, "opciones": [
+    { "texto": "Los nervios intercostales T7–T11", "explicacion": "Aportan sensibilidad periférica, no motricidad." },
+    { "texto": "El nervio vago", "explicacion": "No inerva el diafragma." },
+    { "texto": "Los nervios frénicos (C3–C5)", "explicacion": "Correcto." },
+    { "texto": "El nervio accesorio", "explicacion": "Inerva ECM y trapecio." } ] },
+  { "id": "q-espiracion-pasiva", "tema": "micro-fisio", "nivel": "basico", "enunciado": "En reposo, la espiración se produce principalmente por:", "correcta": 1, "opciones": [
+    { "texto": "La contracción de los intercostales externos", "explicacion": "Son inspiratorios." },
+    { "texto": "El retroceso elástico del pulmón y la pared al relajarse los músculos inspiratorios", "explicacion": "Correcto: es pasiva." },
+    { "texto": "La contracción del diafragma", "explicacion": "El diafragma es inspiratorio." },
+    { "texto": "La contracción de los escalenos", "explicacion": "Son inspiratorios accesorios." } ] },
+  { "id": "q-orificios", "tema": "pulmones-torax", "nivel": "intermedio", "enunciado": "¿Qué pareja estructura–nivel del diafragma es correcta?", "correcta": 3, "opciones": [
+    { "texto": "Aorta – T8", "explicacion": "La aorta pasa a nivel de T12." },
+    { "texto": "Esófago – T12", "explicacion": "El esófago pasa a nivel de T10." },
+    { "texto": "Vena cava inferior – T10", "explicacion": "La VCI pasa a nivel de T8." },
+    { "texto": "Vena cava inferior – T8, por el centro tendinoso", "explicacion": "Correcto." } ] },
+  { "id": "q-neumocito", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "¿Qué célula produce el surfactante?", "correcta": 1, "opciones": [
+    { "texto": "Neumocito tipo I", "explicacion": "Forma la barrera; no produce surfactante." },
+    { "texto": "Neumocito tipo II", "explicacion": "Correcto: lo almacena en cuerpos lamelares." },
+    { "texto": "Macrófago alveolar", "explicacion": "Recicla parte del surfactante, pero no lo produce." },
+    { "texto": "Célula caliciforme", "explicacion": "Produce moco en la vía de conducción." } ] },
+  { "id": "q-cartilago-bronquiolo", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "¿Qué distingue histológicamente a un bronquiolo de un bronquio?", "correcta": 0, "opciones": [
+    { "texto": "Ausencia de cartílago y de glándulas submucosas", "explicacion": "Correcto." },
+    { "texto": "Ausencia de músculo liso", "explicacion": "Los bronquiolos tienen músculo liso relativamente abundante." },
+    { "texto": "Presencia de cartílago en anillos completos", "explicacion": "Eso no ocurre en ninguna vía intrapulmonar." },
+    { "texto": "Epitelio plano estratificado", "explicacion": "Es cilíndrico o cúbico simple." } ] },
+  { "id": "q-barrera-capas", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "¿Cuál NO forma parte de la barrera alveolocapilar?", "correcta": 2, "opciones": [
+    { "texto": "Citoplasma del neumocito tipo I", "explicacion": "Sí forma parte." },
+    { "texto": "Membrana basal fusionada", "explicacion": "Sí forma parte." },
+    { "texto": "Cartílago hialino", "explicacion": "Correcto: no existe en el alvéolo." },
+    { "texto": "Endotelio capilar", "explicacion": "Sí forma parte." } ] },
+  { "id": "q-boyle", "tema": "micro-fisio", "nivel": "basico", "enunciado": "Al contraerse el diafragma, la presión alveolar:", "correcta": 1, "opciones": [
+    { "texto": "Aumenta por encima de la atmosférica", "explicacion": "Eso ocurre en la espiración." },
+    { "texto": "Disminuye por debajo de la atmosférica y entra aire", "explicacion": "Correcto (ley de Boyle)." },
+    { "texto": "No cambia", "explicacion": "Sin gradiente no habría flujo." },
+    { "texto": "Iguala a la presión pleural", "explicacion": "La presión pleural sigue siendo más negativa." } ] },
+  { "id": "q-ppl-valor", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "Valor didáctico típico de la presión pleural al final de una espiración tranquila:", "correcta": 0, "opciones": [
+    { "texto": "≈ −5 cmH2O", "explicacion": "Correcto." },
+    { "texto": "≈ 0 cmH2O", "explicacion": "Ese es el valor de la presión alveolar sin flujo." },
+    { "texto": "≈ +5 cmH2O", "explicacion": "Una presión pleural positiva colapsaría el pulmón." },
+    { "texto": "≈ −40 cmH2O", "explicacion": "Solo se alcanza en inspiraciones forzadas extremas." } ] },
+  { "id": "q-compliance-enfisema", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "En el enfisema, la distensibilidad pulmonar:", "correcta": 2, "opciones": [
+    { "texto": "Disminuye por fibrosis", "explicacion": "Eso describe la fibrosis pulmonar." },
+    { "texto": "No cambia", "explicacion": "La destrucción de tabiques sí la modifica." },
+    { "texto": "Aumenta, con menor retroceso elástico y atrapamiento aéreo", "explicacion": "Correcto." },
+    { "texto": "Se hace negativa", "explicacion": "No tiene sentido físico." } ] },
+  { "id": "q-resistencia", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "En un pulmón sano, la mayor parte de la resistencia de la vía aérea inferior está en:", "correcta": 1, "opciones": [
+    { "texto": "Los bronquiolos terminales", "explicacion": "Son muchos en paralelo: su resistencia total es baja." },
+    { "texto": "Los bronquios de calibre medio", "explicacion": "Correcto." },
+    { "texto": "Los alvéolos", "explicacion": "No contribuyen apreciablemente a la resistencia." },
+    { "texto": "Los conductos alveolares", "explicacion": "Su área total es enorme." } ] },
+  { "id": "q-cv-vr", "tema": "micro-fisio", "nivel": "basico", "enunciado": "¿Qué diferencia hay entre capacidad vital (CV) y volumen residual (VR)?", "correcta": 3, "opciones": [
+    { "texto": "Son sinónimos", "explicacion": "Son magnitudes distintas." },
+    { "texto": "El VR es la suma de la CV y la CRF", "explicacion": "La CPT es CV + VR." },
+    { "texto": "Ambos se miden con espirometría simple", "explicacion": "El VR no puede medirse así." },
+    { "texto": "La CV es el volumen máximo que puede espirarse; el VR es el que queda tras espirar al máximo", "explicacion": "Correcto." } ] },
+  { "id": "q-crf", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "La capacidad residual funcional es:", "correcta": 0, "opciones": [
+    { "texto": "VRE + VR", "explicacion": "Correcto: ≈ 1100 + 1200 = 2300 mL." },
+    { "texto": "VC + VRI", "explicacion": "Esa es la capacidad inspiratoria." },
+    { "texto": "VRI + VC + VRE", "explicacion": "Esa es la capacidad vital." },
+    { "texto": "CV + VR", "explicacion": "Esa es la capacidad pulmonar total." } ] },
+  { "id": "q-espirometria-vr", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "¿Cuál de estos valores NO puede obtenerse con un espirómetro simple?", "correcta": 2, "opciones": [
+    { "texto": "Capacidad vital", "explicacion": "Se espira y se registra." },
+    { "texto": "FEV1", "explicacion": "Se mide en la maniobra forzada." },
+    { "texto": "Capacidad pulmonar total", "explicacion": "Correcto: incluye el VR, que nunca se espira." },
+    { "texto": "Volumen corriente", "explicacion": "Se registra en la respiración tranquila." } ] },
+  { "id": "q-obstructivo", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "En un patrón espirométrico obstructivo didáctico, lo característico es:", "correcta": 1, "opciones": [
+    { "texto": "FEV1/FVC normal con FVC baja", "explicacion": "Sugiere restricción (que debe confirmarse con CPT)." },
+    { "texto": "FEV1/FVC reducido", "explicacion": "Correcto." },
+    { "texto": "FEV1 mayor que FVC", "explicacion": "Imposible: el FEV1 es parte de la FVC." },
+    { "texto": "CPT reducida", "explicacion": "Es propio de la restricción; en la obstrucción puede estar aumentada." } ] },
+  { "id": "q-fick", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "Según la ley de Fick, ¿qué REDUCE la difusión de O2?", "correcta": 3, "opciones": [
+    { "texto": "Aumentar el área de intercambio", "explicacion": "Aumenta la difusión." },
+    { "texto": "Aumentar la PAO2", "explicacion": "Aumenta el gradiente y la difusión." },
+    { "texto": "Reducir el espesor de la barrera", "explicacion": "Aumenta la difusión." },
+    { "texto": "Engrosar la barrera (fibrosis intersticial)", "explicacion": "Correcto." } ] },
+  { "id": "q-pao2", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "A nivel del mar, con FiO2 0,21, PaCO2 40 mmHg y R 0,8, la PAO2 aproximada es:", "correcta": 2, "opciones": [
+    { "texto": "160 mmHg", "explicacion": "Es la PO2 del aire seco (0,21 × 760)." },
+    { "texto": "150 mmHg", "explicacion": "Es la PIO2 humidificada, antes de restar PaCO2/R." },
+    { "texto": "100 mmHg", "explicacion": "Correcto: 150 − 40/0,8 ≈ 100." },
+    { "texto": "40 mmHg", "explicacion": "Es la PO2 venosa mixta." } ] },
+  { "id": "q-shunt-o2", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "¿Qué mecanismo de hipoxemia responde peor a O2 al 100 %?", "correcta": 0, "opciones": [
+    { "texto": "Shunt verdadero", "explicacion": "Correcto: la sangre no contacta con el gas enriquecido." },
+    { "texto": "Hipoventilación", "explicacion": "Corrige bien con O2." },
+    { "texto": "V/Q baja (no nula)", "explicacion": "Corrige al aumentar la PAO2 de esas unidades." },
+    { "texto": "FiO2 baja (altitud)", "explicacion": "Se corrige aumentando la FiO2." } ] },
+  { "id": "q-vq-vertice", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "En bipedestación, la relación V/Q en los vértices pulmonares es:", "correcta": 1, "opciones": [
+    { "texto": "Más baja que en las bases", "explicacion": "Es al revés." },
+    { "texto": "Más alta que en las bases", "explicacion": "Correcto: la perfusión cae más que la ventilación hacia el vértice." },
+    { "texto": "Igual en todo el pulmón", "explicacion": "La gravedad crea heterogeneidad." },
+    { "texto": "Cero", "explicacion": "Eso sería shunt." } ] },
+  { "id": "q-co2-difusion", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "El CO2 difunde unas 20 veces más rápido que el O2 principalmente por:", "correcta": 2, "opciones": [
+    { "texto": "Su menor peso molecular", "explicacion": "De hecho pesa más que el O2." },
+    { "texto": "Su mayor gradiente de presión parcial", "explicacion": "Su gradiente es mucho menor (≈ 6 mmHg frente a ≈ 60)." },
+    { "texto": "Su mayor solubilidad", "explicacion": "Correcto." },
+    { "texto": "El transporte activo", "explicacion": "La difusión es pasiva." } ] },
+  { "id": "q-cao2", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "Con Hb 15 g/dL, SaO2 0,97 y PaO2 100 mmHg, el CaO2 es aproximadamente:", "correcta": 1, "opciones": [
+    { "texto": "0,3 mL/dL", "explicacion": "Es solo el O2 disuelto." },
+    { "texto": "19,8 mL/dL", "explicacion": "Correcto: 1,34 × 15 × 0,97 + 0,003 × 100." },
+    { "texto": "97 mL/dL", "explicacion": "Confunde saturación con contenido." },
+    { "texto": "15 mL/dL", "explicacion": "Ese es el valor de la Hb, no del contenido." } ] },
+  { "id": "q-derecha", "tema": "micro-fisio", "nivel": "intermedio", "enunciado": "¿Qué desplaza la curva de disociación de la Hb a la DERECHA?", "correcta": 3, "opciones": [
+    { "texto": "Hipotermia", "explicacion": "Desplaza a la izquierda." },
+    { "texto": "Alcalosis", "explicacion": "Desplaza a la izquierda." },
+    { "texto": "Hemoglobina fetal", "explicacion": "Tiene mayor afinidad (izquierda)." },
+    { "texto": "Aumento de PCO2 y de 2,3-BPG", "explicacion": "Correcto." } ] },
+  { "id": "q-co2-bicarbonato", "tema": "micro-fisio", "nivel": "basico", "enunciado": "La forma principal de transporte de CO2 en sangre es:", "correcta": 0, "opciones": [
+    { "texto": "Bicarbonato", "explicacion": "Correcto (en torno al 70 %)." },
+    { "texto": "Disuelto", "explicacion": "Es una fracción pequeña (7–10 %)." },
+    { "texto": "Carbaminohemoglobina", "explicacion": "Minoritaria (≈ 20–23 %)." },
+    { "texto": "Unido a albúmina", "explicacion": "No es una forma relevante." } ] },
+  { "id": "q-co-intox", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "En la intoxicación por monóxido de carbono típica:", "correcta": 2, "opciones": [
+    { "texto": "La PaO2 cae siempre de forma marcada", "explicacion": "La PaO2 puede ser normal." },
+    { "texto": "La curva se desplaza a la derecha", "explicacion": "Se desplaza a la izquierda." },
+    { "texto": "Disminuye el contenido de O2 aunque la PaO2 pueda ser normal", "explicacion": "Correcto: el CO ocupa la hemoglobina." },
+    { "texto": "La pulsioximetría convencional detecta bien la carboxihemoglobina", "explicacion": "La pulsioximetría estándar no distingue COHb de oxihemoglobina." } ] },
+  { "id": "q-quimio-central", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "El principal estímulo de la ventilación en reposo en una persona sana es:", "correcta": 1, "opciones": [
+    { "texto": "La PaO2 detectada por cuerpos carotídeos", "explicacion": "La respuesta a la PaO2 se hace intensa sobre todo con PaO2 < ~60 mmHg." },
+    { "texto": "La PaCO2, vía H+ en los quimiorreceptores centrales", "explicacion": "Correcto." },
+    { "texto": "La temperatura corporal", "explicacion": "Influye, pero no es el estímulo principal." },
+    { "texto": "La presión arterial sistémica", "explicacion": "Los barorreceptores tienen efectos menores." } ] },
+  { "id": "q-hh", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "Con HCO3− 24 mmol/L y PaCO2 40 mmHg, Henderson–Hasselbalch da un pH de:", "correcta": 3, "opciones": [
+    { "texto": "7,10", "explicacion": "Requeriría un cociente bicarbonato/CO2 disuelto mucho menor." },
+    { "texto": "7,60", "explicacion": "Requeriría un cociente mayor." },
+    { "texto": "6,10", "explicacion": "Es el pK, no el pH." },
+    { "texto": "≈ 7,40", "explicacion": "Correcto: 6,1 + log10(24/1,2) = 6,1 + 1,30." } ] },
+  { "id": "q-winter", "tema": "micro-fisio", "nivel": "avanzado", "enunciado": "Acidosis metabólica con HCO3− 12 mmol/L. Según Winter, la PaCO2 esperada es:", "correcta": 0, "opciones": [
+    { "texto": "≈ 26 ± 2 mmHg", "explicacion": "Correcto: 1,5 × 12 + 8 = 26." },
+    { "texto": "≈ 40 mmHg", "explicacion": "Indicaría ausencia de compensación respiratoria." },
+    { "texto": "≈ 12 mmHg", "explicacion": "Se ha igualado PaCO2 a HCO3−." },
+    { "texto": "≈ 50 mmHg", "explicacion": "Indicaría acidosis respiratoria añadida." } ] },
+  { "id": "q-fases", "tema": "desarrollo-clinica", "nivel": "intermedio", "enunciado": "¿En qué fase se forma la mayor parte de los alvéolos?", "correcta": 2, "opciones": [
+    { "texto": "Pseudoglandular", "explicacion": "Se ramifican las vías de conducción." },
+    { "texto": "Canalicular", "explicacion": "Aparecen bronquiolos respiratorios y vascularización." },
+    { "texto": "Alveolar (sobre todo tras el nacimiento)", "explicacion": "Correcto." },
+    { "texto": "Embrionaria", "explicacion": "Se forman las yemas bronquiales." } ] },
+  { "id": "q-surfactante-semana", "tema": "desarrollo-clinica", "nivel": "intermedio", "enunciado": "La producción de surfactante suele ser suficiente para respirar sin dificultad hacia:", "correcta": 1, "opciones": [
+    { "texto": "La semana 12", "explicacion": "Demasiado pronto: fase pseudoglandular." },
+    { "texto": "Las semanas 34–36", "explicacion": "Correcto (valor orientativo)." },
+    { "texto": "Los 2 años de vida", "explicacion": "Ya existe en el recién nacido a término." },
+    { "texto": "La semana 20", "explicacion": "Todavía es insuficiente." } ] },
+  { "id": "q-diverticulo", "tema": "desarrollo-clinica", "nivel": "intermedio", "enunciado": "El divertículo respiratorio se origina en:", "correcta": 0, "opciones": [
+    { "texto": "La pared ventral del intestino anterior", "explicacion": "Correcto." },
+    { "texto": "El ectodermo de las placodas nasales", "explicacion": "Originan la cavidad nasal, no los pulmones." },
+    { "texto": "El septum transversum", "explicacion": "Contribuye al diafragma." },
+    { "texto": "La notocorda", "explicacion": "No origina el pulmón." } ] },
+  { "id": "q-asma-reversible", "tema": "desarrollo-clinica", "nivel": "avanzado", "enunciado": "Dato didáctico más característico del asma frente a la EPOC:", "correcta": 3, "opciones": [
+    { "texto": "Volumen residual normal siempre", "explicacion": "Puede haber atrapamiento en crisis." },
+    { "texto": "DLCO muy reducida", "explicacion": "Es más propia del enfisema." },
+    { "texto": "Patrón restrictivo", "explicacion": "El asma es obstructiva." },
+    { "texto": "Obstrucción variable y en gran parte reversible", "explicacion": "Correcto." } ] },
+  { "id": "q-epoc-vr", "tema": "desarrollo-clinica", "nivel": "avanzado", "enunciado": "En la EPOC con enfisema, el volumen residual tiende a:", "correcta": 0, "opciones": [
+    { "texto": "Aumentar por atrapamiento aéreo", "explicacion": "Correcto." },
+    { "texto": "Disminuir", "explicacion": "Es más propio de la restricción." },
+    { "texto": "Desaparecer", "explicacion": "Siempre queda volumen residual." },
+    { "texto": "Medirse directamente con espirometría", "explicacion": "Requiere pletismografía o dilución." } ] },
+  { "id": "q-neumotorax-tension", "tema": "desarrollo-clinica", "nivel": "avanzado", "enunciado": "Hallazgo esperable en un neumotórax a tensión derecho:", "correcta": 2, "opciones": [
+    { "texto": "Desviación traqueal hacia la derecha", "explicacion": "El mediastino se desplaza hacia el lado contrario." },
+    { "texto": "Matidez a la percusión derecha", "explicacion": "El aire da hiperclaridad (timpanismo)." },
+    { "texto": "Desplazamiento mediastínico hacia la izquierda y compromiso hemodinámico", "explicacion": "Correcto." },
+    { "texto": "Aumento de los ruidos respiratorios en el lado afectado", "explicacion": "Están disminuidos o abolidos." } ] },
+  { "id": "q-tep", "tema": "desarrollo-clinica", "nivel": "avanzado", "enunciado": "En una embolia pulmonar, las unidades distales al émbolo tienen:", "correcta": 1, "opciones": [
+    { "texto": "V/Q = 0 (shunt)", "explicacion": "Eso ocurre con alvéolos perfundidos no ventilados." },
+    { "texto": "V/Q muy alta (espacio muerto)", "explicacion": "Correcto: ventiladas pero no perfundidas." },
+    { "texto": "V/Q normal", "explicacion": "La perfusión está interrumpida." },
+    { "texto": "Ausencia de ventilación", "explicacion": "La vía aérea está permeable." } ] },
+  { "id": "q-hipoventilacion", "tema": "desarrollo-clinica", "nivel": "avanzado", "enunciado": "Hipoxemia con hipercapnia y gradiente A–a normal sugiere:", "correcta": 0, "opciones": [
+    { "texto": "Hipoventilación alveolar (p. ej., depresión por opioides)", "explicacion": "Correcto." },
+    { "texto": "Shunt intrapulmonar", "explicacion": "Aumentaría el gradiente A–a." },
+    { "texto": "Defecto de difusión", "explicacion": "Aumentaría el gradiente A–a." },
+    { "texto": "Desequilibrio V/Q", "explicacion": "Aumentaría el gradiente A–a." } ] }
+]
