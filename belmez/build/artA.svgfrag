@@ -1,0 +1,107 @@
+  <defs>
+    <radialGradient id="glow" cx="540" cy="560" r="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9a94b" stop-opacity=".55"/>
+      <stop offset=".35" stop-color="#a8692a" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1118"/><stop offset="1" stop-color="#18212b"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d1f22"/><stop offset="1" stop-color="#08090b"/>
+    </linearGradient>
+    <linearGradient id="moonwin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a5368"/><stop offset="1" stop-color="#121c26"/>
+    </linearGradient>
+    <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur22" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="blur50"><feGaussianBlur stdDeviation="50"/></filter>
+    <filter id="cement" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4"/>
+      <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .5 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <clipPath id="floorclip"><path d="M0,1440 L1080,1440 L1080,1920 L0,1920 Z"/></clipPath>
+  </defs>
+
+  <!-- wall -->
+  <rect width="1080" height="1440" fill="url(#wall)"/>
+  <!-- tile skirting (azulejo) -->
+  <g opacity=".25" stroke="#2c3946" stroke-width="2" fill="none">
+    <rect x="0" y="1180" width="1080" height="260"/>
+    <path d="M0,1245 H1080 M0,1310 H1080 M0,1375 H1080"/>
+    <path d="M65,1180 V1440 M130,1180 V1440 M195,1180 V1440 M260,1180 V1440 M325,1180 V1440 M390,1180 V1440 M455,1180 V1440 M520,1180 V1440 M585,1180 V1440 M650,1180 V1440 M715,1180 V1440 M780,1180 V1440 M845,1180 V1440 M910,1180 V1440 M975,1180 V1440 M1040,1180 V1440"/>
+  </g>
+
+  <!-- window with reja + moon -->
+  <g transform="translate(130,560)">
+    <rect width="260" height="360" rx="130" ry="130" fill="url(#moonwin)" />
+    <circle cx="170" cy="110" r="44" fill="#c9d6df" opacity=".85"/>
+    <circle cx="170" cy="110" r="110" fill="#c9d6df" opacity=".12" filter="url(#blur22)"/>
+    <g stroke="#05080b" stroke-width="10">
+      <path d="M65,40 V360 M130,0 V360 M195,40 V360 M0,200 H260 M0,290 H260"/>
+    </g>
+    <rect width="260" height="360" rx="130" ry="130" fill="none" stroke="#05080b" stroke-width="18"/>
+    <rect x="-30" y="360" width="320" height="22" fill="#05080b"/>
+  </g>
+
+  <!-- shelf & pots (silhouettes) -->
+  <g fill="#05070a">
+    <rect x="700" y="760" width="320" height="16"/>
+    <path d="M730,760 q0,-70 40,-70 q40,0 40,70z"/>
+    <rect x="840" y="700" width="50" height="60" rx="6"/>
+    <path d="M920,760 l10,-90 h50 l10,90z"/>
+    <!-- counter -->
+    <rect x="760" y="1150" width="320" height="290"/>
+    <rect x="740" y="1130" width="340" height="28"/>
+  </g>
+
+  <!-- warm light -->
+  <rect width="1080" height="1920" fill="url(#glow)" class="bulb"/>
+
+  <!-- hanging lamp -->
+  <g class="lamp">
+    <line x1="540" y1="0" x2="540" y2="470" stroke="#05070a" stroke-width="4"/>
+    <path d="M490,470 h100 l30,60 h-160z" fill="#05070a"/>
+    <g class="bulb">
+      <ellipse cx="540" cy="548" rx="26" ry="22" fill="#ffd89a"/>
+      <circle cx="540" cy="548" r="90" fill="#e9a94b" opacity=".45" filter="url(#blur22)"/>
+    </g>
+  </g>
+
+  <!-- floor in perspective -->
+  <rect y="1440" width="1080" height="480" fill="url(#floor)"/>
+  <rect y="1440" width="1080" height="480" fill="#777" filter="url(#cement)" opacity=".35"/>
+  <g clip-path="url(#floorclip)" stroke="#000" stroke-opacity=".45" stroke-width="3">
+    <path d="M540,1440 L-700,1920 M540,1440 L-250,1920 M540,1440 L120,1920 M540,1440 L540,1920 M540,1440 L960,1920 M540,1440 L1330,1920 M540,1440 L1780,1920"/>
+    <path d="M0,1490 H1080 M0,1560 H1080 M0,1660 H1080 M0,1800 H1080"/>
+  </g>
+
+  <!-- diffuse "face" on floor: only blurred, abstract shapes -->
+  <g class="floorface" transform="translate(300,1700) scale(1,.42)" filter="url(#blur8)" fill="#000">
+    <ellipse cx="0" cy="0" rx="120" ry="150" fill="#5a3c22" opacity=".9" filter="url(#blur22)"/>
+    <ellipse cx="-42" cy="-35" rx="22" ry="14"/>
+    <ellipse cx="42" cy="-35" rx="22" ry="14"/>
+    <ellipse cx="0" cy="20" rx="9" ry="26" opacity=".7"/>
+    <ellipse cx="0" cy="75" rx="40" ry="11"/>
+  </g>
+
+  <!-- woman silhouette, head bowed toward the floor -->
+  <g fill="#020305">
+    <ellipse cx="652" cy="862" rx="46" ry="54" transform="rotate(18 652 862)"/>
+    <circle cx="690" cy="826" r="27"/>
+    <path d="M612,900 Q640,925 672,905
+             C708,918 734,938 742,982 L764,1185 Q752,1196 741,1186 L724,1030 L732,1120
+             C764,1260 794,1380 806,1520 L476,1520
+             C488,1380 518,1260 550,1120 L558,1030 L540,1186 Q529,1196 518,1185 L540,982
+             C548,935 578,915 612,900 Z"/>
+    <ellipse cx="641" cy="1525" rx="190" ry="18" opacity=".7"/>
+  </g>
+  <!-- rim light on silhouette -->
+  <path d="M672,905 C708,918 734,938 742,982 L764,1185" fill="none" stroke="#e9a94b" stroke-opacity=".35" stroke-width="3"/>
+
+  <!-- fog -->
+  <g class="fog" opacity=".22" filter="url(#blur50)" fill="#8aa3b6">
+    <ellipse cx="200" cy="1600" rx="420" ry="90"/>
+    <ellipse cx="880" cy="1680" rx="380" ry="80"/>
+  </g>

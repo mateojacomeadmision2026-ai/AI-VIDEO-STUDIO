@@ -1,2 +1,8 @@
 belmez/voices/
 belmez/preview/*_raw.*
+belmez/build/frames/
+belmez/build/test/
+belmez/build/test2/
+belmez/build/vo/
+belmez/build/*.wav
+belmez/build/*.jpg
