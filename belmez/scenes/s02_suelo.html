@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  @keyframes appear { 0%,100%{opacity:.45} 50%{opacity:.85} }
+  @keyframes flick { 0%,100%{opacity:1} 30%{opacity:.82} 31%{opacity:1} 70%{opacity:.9} }
+  @keyframes drift { from{transform:translate(-60px,0)} to{transform:translate(60px,-30px)} }
+  .face { animation: appear 4s ease-in-out infinite; }
+  .light { animation: flick 3.2s infinite; }
+  .fog { animation: drift 10s ease-in-out infinite alternate; }
+</style></head>
+<body><div class="stage">
+<svg class="art" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="concrete" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="4" seed="7" result="big"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="3" result="fine"/>
+      <feBlend in="big" in2="fine" mode="multiply" result="mix"/>
+      <feColorMatrix in="mix" type="matrix" values=".33 .33 .33 0 0  .32 .32 .32 0 0  .3 .3 .3 0 0  0 0 0 0 1"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft4"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft40"><feGaussianBlur stdDeviation="40"/></filter>
+    <radialGradient id="spot" cx="540" cy="900" r="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9a94b" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#000" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".9"/>
+    </radialGradient>
+  </defs>
+
+  <!-- top-down cement floor -->
+  <rect width="1080" height="1920" fill="#3a3936"/>
+  <rect width="1080" height="1920" filter="url(#concrete)" opacity=".95"/>
+  <!-- cracks -->
+  <g stroke="#0d0d0c" stroke-width="3" fill="none" opacity=".7">
+    <path d="M0,420 C140,440 210,520 330,500 S520,560 600,540"/>
+    <path d="M1080,1250 C960,1230 900,1300 820,1290 S700,1340 640,1420"/>
+    <path d="M200,1900 C230,1760 300,1720 290,1600"/>
+  </g>
+
+  <!-- the cut-out slab outline (cement cut for study) -->
+  <g opacity=".75">
+    <rect x="250" y="560" width="580" height="700" fill="none" stroke="#0b0b0a" stroke-width="10" stroke-dasharray="40 14"/>
+    <rect x="250" y="560" width="580" height="700" fill="none" stroke="#bfb6a6" stroke-opacity=".25" stroke-width="2" transform="translate(5,5)"/>
+  </g>
+
+  <!-- diffuse face: abstract stains only, deliberately vague (pareidolia) -->
+  <g class="face" transform="translate(540,905)">
+    <ellipse cx="0" cy="0" rx="210" ry="270" fill="#2a1d12" opacity=".55" filter="url(#soft40)"/>
+    <g fill="#120c07" filter="url(#soft)">
+      <ellipse cx="-78" cy="-70" rx="46" ry="26"/>
+      <ellipse cx="78" cy="-62" rx="44" ry="28"/>
+      <path d="M-8,-30 C-20,20 -22,60 -2,78 C12,80 20,70 14,40 Z" opacity=".75"/>
+      <ellipse cx="0" cy="140" rx="74" ry="18"/>
+    </g>
+    <g fill="#000" filter="url(#soft4)" opacity=".5">
+      <ellipse cx="-78" cy="-70" rx="16" ry="10"/>
+      <ellipse cx="78" cy="-62" rx="16" ry="10"/>
+    </g>
+  </g>
+
+  <!-- lamp light from above -->
+  <rect width="1080" height="1920" fill="url(#spot)" class="light"/>
+
+  <!-- fog -->
+  <g class="fog" opacity=".18" filter="url(#soft40)" fill="#9fb3c2">
+    <ellipse cx="260" cy="1500" rx="460" ry="120"/>
+    <ellipse cx="860" cy="380" rx="420" ry="110"/>
+  </g>
+</svg>
+
+<svg class="grain" viewBox="0 0 1180 2020"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+<div class="vignette"></div>
+
+<div class="kicker">Bélmez · Jaén</div>
+<div class="sub" style="top:1370px">Lo intentaron borrar… <em>y volvió</em><span class="small">(según se contó)</span></div>
+</div></body></html>
