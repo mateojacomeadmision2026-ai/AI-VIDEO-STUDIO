@@ -9,6 +9,7 @@ MODEL="${WHISPER_MODEL:-/tmp/claude-0/whisper-small-ct2}"
 mkdir -p out public
 python3 pipeline/build_voice.py
 python3 pipeline/align.py "$MODEL"
+python3 pipeline/refine.py
 python3 pipeline/envelope.py
 DUR=$(python3 -c "import json;print(json.load(open('src/timeline.json'))['duration'])")
 python3 pipeline/music.py "$DUR" public/music.wav
