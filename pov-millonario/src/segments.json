@@ -1,0 +1,621 @@
+{
+ "duration": 588.151,
+ "segments": [
+  {
+   "id": "c01_01",
+   "chapter": 1,
+   "speaker": "Narrador",
+   "text": "Tienes veinticuatro años, trabajas en un call center y en tu cuenta hay exactamente once dólares con cuarenta centavos.\n\nUn martes compras pan, te sobra un dólar de vuelto, y la señora de la tienda te dice:",
+   "start": 0.8,
+   "end": 13.2
+  },
+  {
+   "id": "c01_02",
+   "chapter": 1,
+   "speaker": "Señora",
+   "text": "Llévate un boleto, mijo. Uno nunca sabe.",
+   "start": 13.7,
+   "end": 16.07
+  },
+  {
+   "id": "c01_03",
+   "chapter": 1,
+   "speaker": "Narrador",
+   "text": "Lo compras solo para no llevar monedas en el bolsillo.\n\nEl domingo, acostado en tu colchón, revisas los números… y lo revisas otra vez. Y otra. Y otra.\n\nCuatro millones doscientos mil dólares.\n\nNo gritas. No saltas. Te quedas mirando el techo, porque en ese momento piensas una sola cosa: si alguien se entera, tu vida se acaba. Y la tuya no es perfecta… pero es tuya.",
+   "start": 16.57,
+   "end": 40.69
+  },
+  {
+   "id": "c02_01",
+   "chapter": 2,
+   "speaker": "Narrador",
+   "text": "Al día siguiente pides permiso en el trabajo diciendo que tienes cita en el dentista y vas a ver a un asesor financiero. Se llama Ortega, habla bajito y no se sorprende de nada.",
+   "start": 42.89,
+   "end": 54.04
+  },
+  {
+   "id": "c02_02",
+   "chapter": 2,
+   "speaker": "Ortega",
+   "text": "Te voy a decir lo que le digo a todos los que ganan mucho de golpe. Casi todos pierden el dinero en pocos años. Y no por mala suerte… sino porque todo el mundo se entera.",
+   "start": 54.54,
+   "end": 67.1
+  },
+  {
+   "id": "c02_03",
+   "chapter": 2,
+   "speaker": "Narrador",
+   "text": "Te pone tres reglas sobre la mesa.",
+   "start": 67.6,
+   "end": 68.94
+  },
+  {
+   "id": "c02_04",
+   "chapter": 2,
+   "speaker": "Ortega",
+   "text": "Regla uno: durante un año, nada de lo que se vea puede cambiar. Ni ropa, ni carro, ni casa.",
+   "start": 69.44,
+   "end": 77.54
+  },
+  {
+   "id": "c02_05",
+   "chapter": 2,
+   "speaker": "Ortega",
+   "text": "Regla dos: no se lo cuentas a nadie. Ni a tu mamá. Ni a tu mejor amigo. Ni a tu pareja.",
+   "start": 77.89,
+   "end": 84.72
+  },
+  {
+   "id": "c02_06",
+   "chapter": 2,
+   "speaker": "Ortega",
+   "text": "Y regla tres: si quieres ayudar a alguien, lo haces en silencio.",
+   "start": 85.07,
+   "end": 89.22
+  },
+  {
+   "id": "c02_07",
+   "chapter": 2,
+   "speaker": "Narrador",
+   "text": "Firmas unos papeles, el dinero se queda donde nadie lo ve… y sales de esa oficina a tomar el mismo bus de siempre, con once dólares con cuarenta en el bolsillo y cuatro millones en la conciencia.",
+   "start": 89.72,
+   "end": 100.49
+  },
+  {
+   "id": "c03_01",
+   "chapter": 3,
+   "speaker": "Narrador",
+   "text": "El lunes vuelves al call center. Lo primero que escuchas es a Ramírez, tu jefe.",
+   "start": 102.69,
+   "end": 107.36
+  },
+  {
+   "id": "c03_02",
+   "chapter": 3,
+   "speaker": "Ramírez",
+   "text": "¡Llegas dos minutos tarde! Dos minutos son dos llamadas. Dos llamadas son plata. ¿Tú sabes lo que es la plata?",
+   "start": 107.86,
+   "end": 119.19
+  },
+  {
+   "id": "c03_03",
+   "chapter": 3,
+   "speaker": "Narrador",
+   "text": "Y tú, que antes te hubieras muerto de nervios, solo sonríes.",
+   "start": 119.69,
+   "end": 122.84
+  },
+  {
+   "id": "c03_04",
+   "chapter": 3,
+   "speaker": "Tú",
+   "text": "Sí, jefe. Más o menos.",
+   "start": 123.34,
+   "end": 124.76
+  },
+  {
+   "id": "c03_05",
+   "chapter": 3,
+   "speaker": "Daniela",
+   "text": "¿Y tú por qué estás tan feliz? Ramírez te acaba de gritar.",
+   "start": 125.26,
+   "end": 128.49
+  },
+  {
+   "id": "c03_06",
+   "chapter": 3,
+   "speaker": "Tú",
+   "text": "Dormí bien.",
+   "start": 128.99,
+   "end": 129.61
+  },
+  {
+   "id": "c03_07",
+   "chapter": 3,
+   "speaker": "Narrador",
+   "text": "Lo curioso es que el trabajo se vuelve más fácil. El cliente que te insulta por el internet ya no te arruina el día. Ramírez descontándote media hora ya no te quita el sueño. No es que te guste más… es que ya no le tienes miedo.\n\nY eso, sin que nadie lo sepa, te cambia la cara.",
+   "start": 130.11,
+   "end": 146.4
+  },
+  {
+   "id": "c04_01",
+   "chapter": 4,
+   "speaker": "Narrador",
+   "text": "El domingo vas a almorzar donde tu mamá. Ella tiene una costumbre: cuando está preocupada, sirve más arroz.\n\nHoy te sirve una montaña.",
+   "start": 148.6,
+   "end": 157.46
+  },
+  {
+   "id": "c04_02",
+   "chapter": 4,
+   "speaker": "Mamá",
+   "text": "No es nada, mijo. Es la deuda de la casa. Me llegó otra carta del banco.",
+   "start": 157.96,
+   "end": 162.62
+  },
+  {
+   "id": "c04_03",
+   "chapter": 4,
+   "speaker": "Narrador",
+   "text": "Te muerdes la lengua tan fuerte que casi te sale sangre. Podrías pagarlo todo con tu celular, ahí mismo, debajo de la mesa.\n\nPero recuerdas la regla tres.\n\nEl martes le pides a Ortega que la deuda se pague a través de un abogado, sin tu nombre.\n\nDos semanas después tu mamá te llama llorando.",
+   "start": 163.12,
+   "end": 182.45
+  },
+  {
+   "id": "c04_04",
+   "chapter": 4,
+   "speaker": "Mamá",
+   "text": "¡Mijo! Dice el banco que la casa ya está pagada. ¡Que alguien la pagó! ¡Yo creo que fue la Virgen!",
+   "start": 182.95,
+   "end": 188.78
+  },
+  {
+   "id": "c04_05",
+   "chapter": 4,
+   "speaker": "Tú",
+   "text": "Seguro que sí, mamá.",
+   "start": 189.28,
+   "end": 190.16
+  },
+  {
+   "id": "c04_06",
+   "chapter": 4,
+   "speaker": "Narrador",
+   "text": "Ese día, por primera vez desde que tienes memoria, tu mamá te sirve una porción normal de arroz.\n\nY entonces aparece tu hermano Bryan.",
+   "start": 190.66,
+   "end": 199.05
+  },
+  {
+   "id": "c04_07",
+   "chapter": 4,
+   "speaker": "Bryan",
+   "text": "Oye… ¿me prestas cincuenta dólares? Te los devuelvo el viernes.",
+   "start": 199.55,
+   "end": 203.92
+  },
+  {
+   "id": "c04_08",
+   "chapter": 4,
+   "speaker": "Narrador",
+   "text": "Tienes cuatro millones de dólares. Y le dices:",
+   "start": 204.42,
+   "end": 206.79
+  },
+  {
+   "id": "c04_09",
+   "chapter": 4,
+   "speaker": "Tú",
+   "text": "Te presto veinte. Y me los devuelves el viernes.",
+   "start": 207.29,
+   "end": 209.73
+  },
+  {
+   "id": "c04_10",
+   "chapter": 4,
+   "speaker": "Narrador",
+   "text": "Porque si de repente le prestas cincuenta sin pestañear… Bryan va a sospechar.\n\nEl viernes te devuelve diez. Algunas cosas no cambian ni con millones.",
+   "start": 210.23,
+   "end": 218.64
+  },
+  {
+   "id": "c05_01",
+   "chapter": 5,
+   "speaker": "Narrador",
+   "text": "Kevin es tu amigo del colegio. Kevin gana lo mismo que tú. Pero Kevin, de alguna forma, siempre tiene un carro nuevo.",
+   "start": 220.84,
+   "end": 227.74
+  },
+  {
+   "id": "c05_02",
+   "chapter": 5,
+   "speaker": "Kevin",
+   "text": "¿Te gusta? Es mío.",
+   "start": 228.24,
+   "end": 230.237
+  },
+  {
+   "id": "c05_03",
+   "chapter": 5,
+   "speaker": "Tú",
+   "text": "¿Tuyo, tuyo?",
+   "start": 230.737,
+   "end": 231.577
+  },
+  {
+   "id": "c05_04",
+   "chapter": 5,
+   "speaker": "Kevin",
+   "text": "Bueno… es alquilado. Pero las fotos son mías.",
+   "start": 232.077,
+   "end": 235.792
+  },
+  {
+   "id": "c05_05",
+   "chapter": 5,
+   "speaker": "Narrador",
+   "text": "Kevin te invita a una discoteca donde la mesa cuesta más que tu sueldo. Pide botellas con luces, se toma fotos con ellas… y a la hora de pagar se le olvida la billetera.\n\nY ahí estás tú, el millonario secreto, sacando la tarjeta de débito de toda la vida.",
+   "start": 236.292,
+   "end": 250.072
+  },
+  {
+   "id": "c05_06",
+   "chapter": 5,
+   "speaker": "Kevin",
+   "text": "Uff, hermano, gracias. Pero tú tranquilo… algún día vas a tener plata como yo.",
+   "start": 250.572,
+   "end": 256.331
+  },
+  {
+   "id": "c05_07",
+   "chapter": 5,
+   "speaker": "Narrador",
+   "text": "Tú lo miras. Él tiene un carro que no es suyo, unas botellas que no pagó y una vida que solo existe en las fotos. Tú tienes todo lo contrario.",
+   "start": 256.831,
+   "end": 265.671
+  },
+  {
+   "id": "c05_08",
+   "chapter": 5,
+   "speaker": "Tú",
+   "text": "Ojalá, Kevin. Ojalá.",
+   "start": 266.171,
+   "end": 267.421
+  },
+  {
+   "id": "c06_01",
+   "chapter": 6,
+   "speaker": "Narrador",
+   "text": "Un sábado no aguantas más. Entras a un concesionario solo a mirar. Con tu gorro de siempre y tu mochila gastada.\n\nEl vendedor te ve de arriba abajo y se va a atender a otra persona.\n\nTe quedas parado al lado de un carro, ese carro que soñabas desde los quince años. Podrías comprarlo hoy. En efectivo. Podrías comprar cinco.",
+   "start": 269.621,
+   "end": 292.051
+  },
+  {
+   "id": "c06_02",
+   "chapter": 6,
+   "speaker": "Vendedor",
+   "text": "Joven, el baño es para clientes.",
+   "start": 292.551,
+   "end": 294.121
+  },
+  {
+   "id": "c06_03",
+   "chapter": 6,
+   "speaker": "Narrador",
+   "text": "Y ahí está la tentación. Sacar el celular, mostrarle la cuenta y ver su cara.\n\nPero piensas en la regla uno. Y piensas en algo más: si compras ese carro, mañana todos te van a preguntar de dónde salió.\n\nAsí que sales de ahí, caminas hasta la parada… y descubres algo raro. Saber que puedes comprarlo se siente casi igual de bien que comprarlo.\n\nCasi.",
+   "start": 294.621,
+   "end": 316.951
+  },
+  {
+   "id": "c07_01",
+   "chapter": 7,
+   "speaker": "Narrador",
+   "text": "Daniela y tú descubren que toman el mismo bus de vuelta a casa. Y de tanto bus, empiezan a almorzar juntos en el comedor de Doña Rosa. Almuerzo completo, dos dólares cincuenta, con jugo.\n\nUn día te pregunta:",
+   "start": 319.151,
+   "end": 332.861
+  },
+  {
+   "id": "c07_02",
+   "chapter": 7,
+   "speaker": "Daniela",
+   "text": "¿Tú qué harías si te ganaras la lotería?",
+   "start": 333.361,
+   "end": 335.541
+  },
+  {
+   "id": "c07_03",
+   "chapter": 7,
+   "speaker": "Narrador",
+   "text": "Te atoras con el jugo.",
+   "start": 336.041,
+   "end": 336.901
+  },
+  {
+   "id": "c07_04",
+   "chapter": 7,
+   "speaker": "Tú",
+   "text": "No sé… ¿pagar la casa de mi mamá?",
+   "start": 337.401,
+   "end": 339.651
+  },
+  {
+   "id": "c07_05",
+   "chapter": 7,
+   "speaker": "Daniela",
+   "text": "Qué aburrido. Yo me iría a ver el mar. Nunca he visto el mar.",
+   "start": 340.151,
+   "end": 343.831
+  },
+  {
+   "id": "c07_06",
+   "chapter": 7,
+   "speaker": "Narrador",
+   "text": "Y lo anotas. No en un papel… en la cabeza. Para siempre.\n\nLo que más te gusta de ella es que le gustas tú. El del gorro verde, el que toma el bus, el que pide el almuerzo de dos cincuenta. No le gusta el dinero… porque no sabe que existe.\n\nEse mismo día Doña Rosa les cuenta, casi en secreto, que va a cerrar. Le subieron el arriendo y no le alcanza.",
+   "start": 344.331,
+   "end": 367.211
+  },
+  {
+   "id": "c07_07",
+   "chapter": 7,
+   "speaker": "Doña Rosa",
+   "text": "Treinta años cocinando aquí, mijos. Treinta.",
+   "start": 367.711,
+   "end": 370.981
+  },
+  {
+   "id": "c07_08",
+   "chapter": 7,
+   "speaker": "Narrador",
+   "text": "Esa noche llamas a Ortega.\n\nUn mes después, el dueño del local le avisa a Doña Rosa que le van a bajar el arriendo a la mitad. Por cinco años. Por un \"nuevo inversionista\" que nadie conoce.\n\nDoña Rosa celebra regalando jugo a todo el barrio. A ti te da dos.",
+   "start": 371.481,
+   "end": 386.271
+  },
+  {
+   "id": "c08_01",
+   "chapter": 8,
+   "speaker": "Narrador",
+   "text": "Todo iba perfecto… hasta el día en que vas al banco a firmar unos papeles y te hacen pasar a la sala privada. La de los sillones de cuero y el café gratis.\n\nY justo cuando sales… te cruzas con alguien de tu trabajo.\n\nRamírez.",
+   "start": 388.471,
+   "end": 402.771
+  },
+  {
+   "id": "c08_02",
+   "chapter": 8,
+   "speaker": "Ramírez",
+   "text": "¿Y tú qué hacías ahí adentro?",
+   "start": 403.271,
+   "end": 405.201
+  },
+  {
+   "id": "c08_03",
+   "chapter": 8,
+   "speaker": "Narrador",
+   "text": "Tu cerebro, que nunca piensa rápido, ese día piensa rapidísimo.",
+   "start": 405.701,
+   "end": 409.431
+  },
+  {
+   "id": "c08_04",
+   "chapter": 8,
+   "speaker": "Tú",
+   "text": "Fui a… pedir un préstamo. Me lo negaron. Por eso me dieron café, por pena.",
+   "start": 409.931,
+   "end": 414.781
+  },
+  {
+   "id": "c08_05",
+   "chapter": 8,
+   "speaker": "Ramírez",
+   "text": "Ja. Normal. Con lo que te pago…",
+   "start": 415.281,
+   "end": 418.431
+  },
+  {
+   "id": "c08_06",
+   "chapter": 8,
+   "speaker": "Narrador",
+   "text": "Te salvas. Pero el lunes en la oficina ya hay un rumor: que estás tan endeudado que el banco te tiene en una sala especial.\n\nY ese rumor, sin querer, es el mejor disfraz que has tenido.",
+   "start": 418.931,
+   "end": 430.681
+  },
+  {
+   "id": "c09_01",
+   "chapter": 9,
+   "speaker": "Narrador",
+   "text": "Un viernes Ramírez reúne a todos. Por primera vez no grita.",
+   "start": 432.881,
+   "end": 436.091
+  },
+  {
+   "id": "c09_02",
+   "chapter": 9,
+   "speaker": "Ramírez",
+   "text": "La empresa tiene problemas. Si nadie la compra… el próximo mes cerramos. Todos.",
+   "start": 436.591,
+   "end": 444.291
+  },
+  {
+   "id": "c09_03",
+   "chapter": 9,
+   "speaker": "Narrador",
+   "text": "Ochenta personas. Ochenta familias. Daniela. Tú. Y sí… también Ramírez.\n\nEsa noche vuelves a mirar el techo, como el día que ganaste. Y haces la llamada más grande de tu vida.",
+   "start": 444.791,
+   "end": 457.401
+  },
+  {
+   "id": "c09_04",
+   "chapter": 9,
+   "speaker": "Ortega",
+   "text": "¿Quieres comprar… el call center donde trabajas?",
+   "start": 457.901,
+   "end": 462.251
+  },
+  {
+   "id": "c09_05",
+   "chapter": 9,
+   "speaker": "Tú",
+   "text": "Con una condición. Nadie se queda sin trabajo. Y nadie sabe que fui yo.",
+   "start": 462.751,
+   "end": 467.621
+  },
+  {
+   "id": "c09_06",
+   "chapter": 9,
+   "speaker": "Narrador",
+   "text": "Tres semanas después llega el anuncio: un grupo inversionista compró la empresa. Nadie será despedido. Y los nuevos dueños piden dos cosas: aumento de sueldo para los operadores… y que los jefes dejen de gritar.",
+   "start": 468.121,
+   "end": 481.241
+  },
+  {
+   "id": "c09_07",
+   "chapter": 9,
+   "speaker": "Ramírez",
+   "text": "Bueno… señores… ¿alguien quiere… un cafecito?",
+   "start": 481.741,
+   "end": 486.281
+  },
+  {
+   "id": "c09_08",
+   "chapter": 9,
+   "speaker": "Narrador",
+   "text": "Y tú, desde tu cubículo, contestas la siguiente llamada con la mejor voz de tu vida.",
+   "start": 486.781,
+   "end": 491.011
+  },
+  {
+   "id": "c10_01",
+   "chapter": 10,
+   "speaker": "Narrador",
+   "text": "Un día Daniela viene a tu cuarto y ve un sobre del banco encima de la mesa. Tú lo dejaste ahí. Por descuido. O tal vez no tanto.",
+   "start": 493.211,
+   "end": 501.051
+  },
+  {
+   "id": "c10_02",
+   "chapter": 10,
+   "speaker": "Daniela",
+   "text": "Aquí dice… que eres el dueño… de donde trabajamos.",
+   "start": 501.551,
+   "end": 505.581
+  },
+  {
+   "id": "c10_03",
+   "chapter": 10,
+   "speaker": "Tú",
+   "text": "Ajá.",
+   "start": 506.081,
+   "end": 506.531
+  },
+  {
+   "id": "c10_04",
+   "chapter": 10,
+   "speaker": "Daniela",
+   "text": "Y vives… en un cuarto… sin cama.",
+   "start": 507.031,
+   "end": 509.811
+  },
+  {
+   "id": "c10_05",
+   "chapter": 10,
+   "speaker": "Tú",
+   "text": "Tengo colchón.",
+   "start": 510.311,
+   "end": 510.991
+  },
+  {
+   "id": "c10_06",
+   "chapter": 10,
+   "speaker": "Narrador",
+   "text": "Le cuentas todo. El boleto, las reglas, la casa de tu mamá, el comedor de Doña Rosa. Ella no dice nada por un rato largo. Y después pregunta lo único que importa:",
+   "start": 511.491,
+   "end": 521.241
+  },
+  {
+   "id": "c10_07",
+   "chapter": 10,
+   "speaker": "Daniela",
+   "text": "¿Y por qué sigues tomando el bus?",
+   "start": 521.741,
+   "end": 523.401
+  },
+  {
+   "id": "c10_08",
+   "chapter": 10,
+   "speaker": "Tú",
+   "text": "Porque en ese bus vas tú.",
+   "start": 523.901,
+   "end": 524.871
+  },
+  {
+   "id": "c10_09",
+   "chapter": 10,
+   "speaker": "Narrador",
+   "text": "Te pega en el brazo. Pero se queda.",
+   "start": 525.371,
+   "end": 527.251
+  },
+  {
+   "id": "c11_01",
+   "chapter": 11,
+   "speaker": "Narrador",
+   "text": "Se cumple un año. La regla uno ya no existe. Podrías comprarte la casa, el carro, el reloj. Podrías subir la foto que Kevin lleva toda la vida intentando tomarse.\n\nPero en lugar de eso, haces una sola cosa grande.\n\nLlevas a Daniela a ver el mar.",
+   "start": 529.451,
+   "end": 544.251
+  },
+  {
+   "id": "c11_02",
+   "chapter": 11,
+   "speaker": "Daniela",
+   "text": "Ya te puedes comprar lo que quieras, ¿no?",
+   "start": 544.751,
+   "end": 546.671
+  },
+  {
+   "id": "c11_03",
+   "chapter": 11,
+   "speaker": "Tú",
+   "text": "Sí.",
+   "start": 547.171,
+   "end": 547.481
+  },
+  {
+   "id": "c11_04",
+   "chapter": 11,
+   "speaker": "Daniela",
+   "text": "¿Y qué te vas a comprar?",
+   "start": 547.981,
+   "end": 549.121
+  },
+  {
+   "id": "c11_05",
+   "chapter": 11,
+   "speaker": "Narrador",
+   "text": "Lo piensas. Piensas en tu mamá sirviendo arroz normal. En Doña Rosa regalando jugo. En Ramírez preguntando si alguien quiere café.",
+   "start": 549.621,
+   "end": 558.211
+  },
+  {
+   "id": "c11_06",
+   "chapter": 11,
+   "speaker": "Tú",
+   "text": "Una cama.",
+   "start": 558.711,
+   "end": 559.201
+  },
+  {
+   "id": "c11_07",
+   "chapter": 11,
+   "speaker": "Narrador",
+   "text": "Porque al final descubriste algo que casi nadie descubre: el dinero no te cambió la vida. Te cambió el miedo. Y sin miedo, la misma vida de siempre… se ve completamente distinta.",
+   "start": 559.701,
+   "end": 571.541
+  },
+  {
+   "id": "c12_01",
+   "chapter": 12,
+   "speaker": "Narrador",
+   "text": "Y tú… si te hicieras millonario mañana, ¿lo ocultarías o se lo contarías a todos? Déjalo en los comentarios. Y si te gustó, suscríbete… que es gratis. Eso sí lo puedo pagar.",
+   "start": 573.741,
+   "end": 586.151
+  }
+ ]
+}

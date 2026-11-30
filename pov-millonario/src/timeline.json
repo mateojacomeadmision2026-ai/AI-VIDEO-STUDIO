@@ -1,0 +1,10001 @@
+{
+"duration": 588.151,
+"lines": [
+{
+"id": "c01_01",
+"chapter": 1,
+"speaker": "Narrador",
+"text": "Tienes veinticuatro años, trabajas en un call center y en tu cuenta hay exactamente once dólares con cuarenta centavos.\n\nUn martes compras pan, te sobra un dólar de vuelto, y la señora de la tienda te dice:",
+"start": 0.8,
+"end": 13.2
+},
+{
+"id": "c01_02",
+"chapter": 1,
+"speaker": "Señora",
+"text": "Llévate un boleto, mijo. Uno nunca sabe.",
+"start": 13.7,
+"end": 16.07
+},
+{
+"id": "c01_03",
+"chapter": 1,
+"speaker": "Narrador",
+"text": "Lo compras solo para no llevar monedas en el bolsillo.\n\nEl domingo, acostado en tu colchón, revisas los números… y lo revisas otra vez. Y otra. Y otra.\n\nCuatro millones doscientos mil dólares.\n\nNo gritas. No saltas. Te quedas mirando el techo, porque en ese momento piensas una sola cosa: si alguien se entera, tu vida se acaba. Y la tuya no es perfecta… pero es tuya.",
+"start": 16.57,
+"end": 40.69
+},
+{
+"id": "c02_01",
+"chapter": 2,
+"speaker": "Narrador",
+"text": "Al día siguiente pides permiso en el trabajo diciendo que tienes cita en el dentista y vas a ver a un asesor financiero. Se llama Ortega, habla bajito y no se sorprende de nada.",
+"start": 42.89,
+"end": 54.04
+},
+{
+"id": "c02_02",
+"chapter": 2,
+"speaker": "Ortega",
+"text": "Te voy a decir lo que le digo a todos los que ganan mucho de golpe. Casi todos pierden el dinero en pocos años. Y no por mala suerte… sino porque todo el mundo se entera.",
+"start": 54.54,
+"end": 67.1
+},
+{
+"id": "c02_03",
+"chapter": 2,
+"speaker": "Narrador",
+"text": "Te pone tres reglas sobre la mesa.",
+"start": 67.6,
+"end": 68.94
+},
+{
+"id": "c02_04",
+"chapter": 2,
+"speaker": "Ortega",
+"text": "Regla uno: durante un año, nada de lo que se vea puede cambiar. Ni ropa, ni carro, ni casa.",
+"start": 69.44,
+"end": 77.54
+},
+{
+"id": "c02_05",
+"chapter": 2,
+"speaker": "Ortega",
+"text": "Regla dos: no se lo cuentas a nadie. Ni a tu mamá. Ni a tu mejor amigo. Ni a tu pareja.",
+"start": 77.89,
+"end": 84.72
+},
+{
+"id": "c02_06",
+"chapter": 2,
+"speaker": "Ortega",
+"text": "Y regla tres: si quieres ayudar a alguien, lo haces en silencio.",
+"start": 85.07,
+"end": 89.22
+},
+{
+"id": "c02_07",
+"chapter": 2,
+"speaker": "Narrador",
+"text": "Firmas unos papeles, el dinero se queda donde nadie lo ve… y sales de esa oficina a tomar el mismo bus de siempre, con once dólares con cuarenta en el bolsillo y cuatro millones en la conciencia.",
+"start": 89.72,
+"end": 100.49
+},
+{
+"id": "c03_01",
+"chapter": 3,
+"speaker": "Narrador",
+"text": "El lunes vuelves al call center. Lo primero que escuchas es a Ramírez, tu jefe.",
+"start": 102.69,
+"end": 107.36
+},
+{
+"id": "c03_02",
+"chapter": 3,
+"speaker": "Ramírez",
+"text": "¡Llegas dos minutos tarde! Dos minutos son dos llamadas. Dos llamadas son plata. ¿Tú sabes lo que es la plata?",
+"start": 107.86,
+"end": 119.19
+},
+{
+"id": "c03_03",
+"chapter": 3,
+"speaker": "Narrador",
+"text": "Y tú, que antes te hubieras muerto de nervios, solo sonríes.",
+"start": 119.69,
+"end": 122.84
+},
+{
+"id": "c03_04",
+"chapter": 3,
+"speaker": "Tú",
+"text": "Sí, jefe. Más o menos.",
+"start": 123.34,
+"end": 124.76
+},
+{
+"id": "c03_05",
+"chapter": 3,
+"speaker": "Daniela",
+"text": "¿Y tú por qué estás tan feliz? Ramírez te acaba de gritar.",
+"start": 125.26,
+"end": 128.49
+},
+{
+"id": "c03_06",
+"chapter": 3,
+"speaker": "Tú",
+"text": "Dormí bien.",
+"start": 128.99,
+"end": 129.61
+},
+{
+"id": "c03_07",
+"chapter": 3,
+"speaker": "Narrador",
+"text": "Lo curioso es que el trabajo se vuelve más fácil. El cliente que te insulta por el internet ya no te arruina el día. Ramírez descontándote media hora ya no te quita el sueño. No es que te guste más… es que ya no le tienes miedo.\n\nY eso, sin que nadie lo sepa, te cambia la cara.",
+"start": 130.11,
+"end": 146.4
+},
+{
+"id": "c04_01",
+"chapter": 4,
+"speaker": "Narrador",
+"text": "El domingo vas a almorzar donde tu mamá. Ella tiene una costumbre: cuando está preocupada, sirve más arroz.\n\nHoy te sirve una montaña.",
+"start": 148.6,
+"end": 157.46
+},
+{
+"id": "c04_02",
+"chapter": 4,
+"speaker": "Mamá",
+"text": "No es nada, mijo. Es la deuda de la casa. Me llegó otra carta del banco.",
+"start": 157.96,
+"end": 162.62
+},
+{
+"id": "c04_03",
+"chapter": 4,
+"speaker": "Narrador",
+"text": "Te muerdes la lengua tan fuerte que casi te sale sangre. Podrías pagarlo todo con tu celular, ahí mismo, debajo de la mesa.\n\nPero recuerdas la regla tres.\n\nEl martes le pides a Ortega que la deuda se pague a través de un abogado, sin tu nombre.\n\nDos semanas después tu mamá te llama llorando.",
+"start": 163.12,
+"end": 182.45
+},
+{
+"id": "c04_04",
+"chapter": 4,
+"speaker": "Mamá",
+"text": "¡Mijo! Dice el banco que la casa ya está pagada. ¡Que alguien la pagó! ¡Yo creo que fue la Virgen!",
+"start": 182.95,
+"end": 188.78
+},
+{
+"id": "c04_05",
+"chapter": 4,
+"speaker": "Tú",
+"text": "Seguro que sí, mamá.",
+"start": 189.28,
+"end": 190.16
+},
+{
+"id": "c04_06",
+"chapter": 4,
+"speaker": "Narrador",
+"text": "Ese día, por primera vez desde que tienes memoria, tu mamá te sirve una porción normal de arroz.\n\nY entonces aparece tu hermano Bryan.",
+"start": 190.66,
+"end": 199.05
+},
+{
+"id": "c04_07",
+"chapter": 4,
+"speaker": "Bryan",
+"text": "Oye… ¿me prestas cincuenta dólares? Te los devuelvo el viernes.",
+"start": 199.55,
+"end": 203.92
+},
+{
+"id": "c04_08",
+"chapter": 4,
+"speaker": "Narrador",
+"text": "Tienes cuatro millones de dólares. Y le dices:",
+"start": 204.42,
+"end": 206.79
+},
+{
+"id": "c04_09",
+"chapter": 4,
+"speaker": "Tú",
+"text": "Te presto veinte. Y me los devuelves el viernes.",
+"start": 207.29,
+"end": 209.73
+},
+{
+"id": "c04_10",
+"chapter": 4,
+"speaker": "Narrador",
+"text": "Porque si de repente le prestas cincuenta sin pestañear… Bryan va a sospechar.\n\nEl viernes te devuelve diez. Algunas cosas no cambian ni con millones.",
+"start": 210.23,
+"end": 218.64
+},
+{
+"id": "c05_01",
+"chapter": 5,
+"speaker": "Narrador",
+"text": "Kevin es tu amigo del colegio. Kevin gana lo mismo que tú. Pero Kevin, de alguna forma, siempre tiene un carro nuevo.",
+"start": 220.84,
+"end": 227.74
+},
+{
+"id": "c05_02",
+"chapter": 5,
+"speaker": "Kevin",
+"text": "¿Te gusta? Es mío.",
+"start": 228.24,
+"end": 230.237
+},
+{
+"id": "c05_03",
+"chapter": 5,
+"speaker": "Tú",
+"text": "¿Tuyo, tuyo?",
+"start": 230.737,
+"end": 231.577
+},
+{
+"id": "c05_04",
+"chapter": 5,
+"speaker": "Kevin",
+"text": "Bueno… es alquilado. Pero las fotos son mías.",
+"start": 232.077,
+"end": 235.792
+},
+{
+"id": "c05_05",
+"chapter": 5,
+"speaker": "Narrador",
+"text": "Kevin te invita a una discoteca donde la mesa cuesta más que tu sueldo. Pide botellas con luces, se toma fotos con ellas… y a la hora de pagar se le olvida la billetera.\n\nY ahí estás tú, el millonario secreto, sacando la tarjeta de débito de toda la vida.",
+"start": 236.292,
+"end": 250.072
+},
+{
+"id": "c05_06",
+"chapter": 5,
+"speaker": "Kevin",
+"text": "Uff, hermano, gracias. Pero tú tranquilo… algún día vas a tener plata como yo.",
+"start": 250.572,
+"end": 256.331
+},
+{
+"id": "c05_07",
+"chapter": 5,
+"speaker": "Narrador",
+"text": "Tú lo miras. Él tiene un carro que no es suyo, unas botellas que no pagó y una vida que solo existe en las fotos. Tú tienes todo lo contrario.",
+"start": 256.831,
+"end": 265.671
+},
+{
+"id": "c05_08",
+"chapter": 5,
+"speaker": "Tú",
+"text": "Ojalá, Kevin. Ojalá.",
+"start": 266.171,
+"end": 267.421
+},
+{
+"id": "c06_01",
+"chapter": 6,
+"speaker": "Narrador",
+"text": "Un sábado no aguantas más. Entras a un concesionario solo a mirar. Con tu gorro de siempre y tu mochila gastada.\n\nEl vendedor te ve de arriba abajo y se va a atender a otra persona.\n\nTe quedas parado al lado de un carro, ese carro que soñabas desde los quince años. Podrías comprarlo hoy. En efectivo. Podrías comprar cinco.",
+"start": 269.621,
+"end": 292.051
+},
+{
+"id": "c06_02",
+"chapter": 6,
+"speaker": "Vendedor",
+"text": "Joven, el baño es para clientes.",
+"start": 292.551,
+"end": 294.121
+},
+{
+"id": "c06_03",
+"chapter": 6,
+"speaker": "Narrador",
+"text": "Y ahí está la tentación. Sacar el celular, mostrarle la cuenta y ver su cara.\n\nPero piensas en la regla uno. Y piensas en algo más: si compras ese carro, mañana todos te van a preguntar de dónde salió.\n\nAsí que sales de ahí, caminas hasta la parada… y descubres algo raro. Saber que puedes comprarlo se siente casi igual de bien que comprarlo.\n\nCasi.",
+"start": 294.621,
+"end": 316.951
+},
+{
+"id": "c07_01",
+"chapter": 7,
+"speaker": "Narrador",
+"text": "Daniela y tú descubren que toman el mismo bus de vuelta a casa. Y de tanto bus, empiezan a almorzar juntos en el comedor de Doña Rosa. Almuerzo completo, dos dólares cincuenta, con jugo.\n\nUn día te pregunta:",
+"start": 319.151,
+"end": 332.861
+},
+{
+"id": "c07_02",
+"chapter": 7,
+"speaker": "Daniela",
+"text": "¿Tú qué harías si te ganaras la lotería?",
+"start": 333.361,
+"end": 335.541
+},
+{
+"id": "c07_03",
+"chapter": 7,
+"speaker": "Narrador",
+"text": "Te atoras con el jugo.",
+"start": 336.041,
+"end": 336.901
+},
+{
+"id": "c07_04",
+"chapter": 7,
+"speaker": "Tú",
+"text": "No sé… ¿pagar la casa de mi mamá?",
+"start": 337.401,
+"end": 339.651
+},
+{
+"id": "c07_05",
+"chapter": 7,
+"speaker": "Daniela",
+"text": "Qué aburrido. Yo me iría a ver el mar. Nunca he visto el mar.",
+"start": 340.151,
+"end": 343.831
+},
+{
+"id": "c07_06",
+"chapter": 7,
+"speaker": "Narrador",
+"text": "Y lo anotas. No en un papel… en la cabeza. Para siempre.\n\nLo que más te gusta de ella es que le gustas tú. El del gorro verde, el que toma el bus, el que pide el almuerzo de dos cincuenta. No le gusta el dinero… porque no sabe que existe.\n\nEse mismo día Doña Rosa les cuenta, casi en secreto, que va a cerrar. Le subieron el arriendo y no le alcanza.",
+"start": 344.331,
+"end": 367.211
+},
+{
+"id": "c07_07",
+"chapter": 7,
+"speaker": "Doña Rosa",
+"text": "Treinta años cocinando aquí, mijos. Treinta.",
+"start": 367.711,
+"end": 370.981
+},
+{
+"id": "c07_08",
+"chapter": 7,
+"speaker": "Narrador",
+"text": "Esa noche llamas a Ortega.\n\nUn mes después, el dueño del local le avisa a Doña Rosa que le van a bajar el arriendo a la mitad. Por cinco años. Por un \"nuevo inversionista\" que nadie conoce.\n\nDoña Rosa celebra regalando jugo a todo el barrio. A ti te da dos.",
+"start": 371.481,
+"end": 386.271
+},
+{
+"id": "c08_01",
+"chapter": 8,
+"speaker": "Narrador",
+"text": "Todo iba perfecto… hasta el día en que vas al banco a firmar unos papeles y te hacen pasar a la sala privada. La de los sillones de cuero y el café gratis.\n\nY justo cuando sales… te cruzas con alguien de tu trabajo.\n\nRamírez.",
+"start": 388.471,
+"end": 402.771
+},
+{
+"id": "c08_02",
+"chapter": 8,
+"speaker": "Ramírez",
+"text": "¿Y tú qué hacías ahí adentro?",
+"start": 403.271,
+"end": 405.201
+},
+{
+"id": "c08_03",
+"chapter": 8,
+"speaker": "Narrador",
+"text": "Tu cerebro, que nunca piensa rápido, ese día piensa rapidísimo.",
+"start": 405.701,
+"end": 409.431
+},
+{
+"id": "c08_04",
+"chapter": 8,
+"speaker": "Tú",
+"text": "Fui a… pedir un préstamo. Me lo negaron. Por eso me dieron café, por pena.",
+"start": 409.931,
+"end": 414.781
+},
+{
+"id": "c08_05",
+"chapter": 8,
+"speaker": "Ramírez",
+"text": "Ja. Normal. Con lo que te pago…",
+"start": 415.281,
+"end": 418.431
+},
+{
+"id": "c08_06",
+"chapter": 8,
+"speaker": "Narrador",
+"text": "Te salvas. Pero el lunes en la oficina ya hay un rumor: que estás tan endeudado que el banco te tiene en una sala especial.\n\nY ese rumor, sin querer, es el mejor disfraz que has tenido.",
+"start": 418.931,
+"end": 430.681
+},
+{
+"id": "c09_01",
+"chapter": 9,
+"speaker": "Narrador",
+"text": "Un viernes Ramírez reúne a todos. Por primera vez no grita.",
+"start": 432.881,
+"end": 436.091
+},
+{
+"id": "c09_02",
+"chapter": 9,
+"speaker": "Ramírez",
+"text": "La empresa tiene problemas. Si nadie la compra… el próximo mes cerramos. Todos.",
+"start": 436.591,
+"end": 444.291
+},
+{
+"id": "c09_03",
+"chapter": 9,
+"speaker": "Narrador",
+"text": "Ochenta personas. Ochenta familias. Daniela. Tú. Y sí… también Ramírez.\n\nEsa noche vuelves a mirar el techo, como el día que ganaste. Y haces la llamada más grande de tu vida.",
+"start": 444.791,
+"end": 457.401
+},
+{
+"id": "c09_04",
+"chapter": 9,
+"speaker": "Ortega",
+"text": "¿Quieres comprar… el call center donde trabajas?",
+"start": 457.901,
+"end": 462.251
+},
+{
+"id": "c09_05",
+"chapter": 9,
+"speaker": "Tú",
+"text": "Con una condición. Nadie se queda sin trabajo. Y nadie sabe que fui yo.",
+"start": 462.751,
+"end": 467.621
+},
+{
+"id": "c09_06",
+"chapter": 9,
+"speaker": "Narrador",
+"text": "Tres semanas después llega el anuncio: un grupo inversionista compró la empresa. Nadie será despedido. Y los nuevos dueños piden dos cosas: aumento de sueldo para los operadores… y que los jefes dejen de gritar.",
+"start": 468.121,
+"end": 481.241
+},
+{
+"id": "c09_07",
+"chapter": 9,
+"speaker": "Ramírez",
+"text": "Bueno… señores… ¿alguien quiere… un cafecito?",
+"start": 481.741,
+"end": 486.281
+},
+{
+"id": "c09_08",
+"chapter": 9,
+"speaker": "Narrador",
+"text": "Y tú, desde tu cubículo, contestas la siguiente llamada con la mejor voz de tu vida.",
+"start": 486.781,
+"end": 491.011
+},
+{
+"id": "c10_01",
+"chapter": 10,
+"speaker": "Narrador",
+"text": "Un día Daniela viene a tu cuarto y ve un sobre del banco encima de la mesa. Tú lo dejaste ahí. Por descuido. O tal vez no tanto.",
+"start": 493.211,
+"end": 501.051
+},
+{
+"id": "c10_02",
+"chapter": 10,
+"speaker": "Daniela",
+"text": "Aquí dice… que eres el dueño… de donde trabajamos.",
+"start": 501.551,
+"end": 505.581
+},
+{
+"id": "c10_03",
+"chapter": 10,
+"speaker": "Tú",
+"text": "Ajá.",
+"start": 506.081,
+"end": 506.531
+},
+{
+"id": "c10_04",
+"chapter": 10,
+"speaker": "Daniela",
+"text": "Y vives… en un cuarto… sin cama.",
+"start": 507.031,
+"end": 509.811
+},
+{
+"id": "c10_05",
+"chapter": 10,
+"speaker": "Tú",
+"text": "Tengo colchón.",
+"start": 510.311,
+"end": 510.991
+},
+{
+"id": "c10_06",
+"chapter": 10,
+"speaker": "Narrador",
+"text": "Le cuentas todo. El boleto, las reglas, la casa de tu mamá, el comedor de Doña Rosa. Ella no dice nada por un rato largo. Y después pregunta lo único que importa:",
+"start": 511.491,
+"end": 521.241
+},
+{
+"id": "c10_07",
+"chapter": 10,
+"speaker": "Daniela",
+"text": "¿Y por qué sigues tomando el bus?",
+"start": 521.741,
+"end": 523.401
+},
+{
+"id": "c10_08",
+"chapter": 10,
+"speaker": "Tú",
+"text": "Porque en ese bus vas tú.",
+"start": 523.901,
+"end": 524.871
+},
+{
+"id": "c10_09",
+"chapter": 10,
+"speaker": "Narrador",
+"text": "Te pega en el brazo. Pero se queda.",
+"start": 525.371,
+"end": 527.251
+},
+{
+"id": "c11_01",
+"chapter": 11,
+"speaker": "Narrador",
+"text": "Se cumple un año. La regla uno ya no existe. Podrías comprarte la casa, el carro, el reloj. Podrías subir la foto que Kevin lleva toda la vida intentando tomarse.\n\nPero en lugar de eso, haces una sola cosa grande.\n\nLlevas a Daniela a ver el mar.",
+"start": 529.451,
+"end": 544.251
+},
+{
+"id": "c11_02",
+"chapter": 11,
+"speaker": "Daniela",
+"text": "Ya te puedes comprar lo que quieras, ¿no?",
+"start": 544.751,
+"end": 546.671
+},
+{
+"id": "c11_03",
+"chapter": 11,
+"speaker": "Tú",
+"text": "Sí.",
+"start": 547.171,
+"end": 547.481
+},
+{
+"id": "c11_04",
+"chapter": 11,
+"speaker": "Daniela",
+"text": "¿Y qué te vas a comprar?",
+"start": 547.981,
+"end": 549.121
+},
+{
+"id": "c11_05",
+"chapter": 11,
+"speaker": "Narrador",
+"text": "Lo piensas. Piensas en tu mamá sirviendo arroz normal. En Doña Rosa regalando jugo. En Ramírez preguntando si alguien quiere café.",
+"start": 549.621,
+"end": 558.211
+},
+{
+"id": "c11_06",
+"chapter": 11,
+"speaker": "Tú",
+"text": "Una cama.",
+"start": 558.711,
+"end": 559.201
+},
+{
+"id": "c11_07",
+"chapter": 11,
+"speaker": "Narrador",
+"text": "Porque al final descubriste algo que casi nadie descubre: el dinero no te cambió la vida. Te cambió el miedo. Y sin miedo, la misma vida de siempre… se ve completamente distinta.",
+"start": 559.701,
+"end": 571.541
+},
+{
+"id": "c12_01",
+"chapter": 12,
+"speaker": "Narrador",
+"text": "Y tú… si te hicieras millonario mañana, ¿lo ocultarías o se lo contarías a todos? Déjalo en los comentarios. Y si te gustó, suscríbete… que es gratis. Eso sí lo puedo pagar.",
+"start": 573.741,
+"end": 586.151
+}
+],
+"words": [
+{
+"w": "Tienes",
+"line": 0,
+"start": 0.8,
+"end": 1.01
+},
+{
+"w": "veinticuatro",
+"line": 0,
+"start": 1.01,
+"end": 1.35
+},
+{
+"w": "años,",
+"line": 0,
+"start": 1.35,
+"end": 1.67
+},
+{
+"w": "trabajas",
+"line": 0,
+"start": 2.25,
+"end": 2.67
+},
+{
+"w": "en",
+"line": 0,
+"start": 2.67,
+"end": 2.75
+},
+{
+"w": "un",
+"line": 0,
+"start": 2.75,
+"end": 2.85
+},
+{
+"w": "call",
+"line": 0,
+"start": 2.85,
+"end": 2.99
+},
+{
+"w": "center",
+"line": 0,
+"start": 2.99,
+"end": 3.31
+},
+{
+"w": "y",
+"line": 0,
+"start": 3.31,
+"end": 3.97
+},
+{
+"w": "en",
+"line": 0,
+"start": 3.97,
+"end": 4.05
+},
+{
+"w": "tu",
+"line": 0,
+"start": 4.05,
+"end": 4.17
+},
+{
+"w": "cuenta",
+"line": 0,
+"start": 4.17,
+"end": 4.45
+},
+{
+"w": "hay",
+"line": 0,
+"start": 4.45,
+"end": 5.25
+},
+{
+"w": "exactamente",
+"line": 0,
+"start": 5.25,
+"end": 5.67
+},
+{
+"w": "once",
+"line": 0,
+"start": 5.67,
+"end": 6.15
+},
+{
+"w": "dólares",
+"line": 0,
+"start": 6.15,
+"end": 6.49
+},
+{
+"w": "con",
+"line": 0,
+"start": 6.49,
+"end": 6.75
+},
+{
+"w": "cuarenta",
+"line": 0,
+"start": 6.75,
+"end": 7.15
+},
+{
+"w": "centavos.",
+"line": 0,
+"start": 7.15,
+"end": 7.81
+},
+{
+"w": "Un",
+"line": 0,
+"start": 8.29,
+"end": 8.47
+},
+{
+"w": "martes",
+"line": 0,
+"start": 8.47,
+"end": 8.91
+},
+{
+"w": "compras",
+"line": 0,
+"start": 8.91,
+"end": 9.27
+},
+{
+"w": "pan,",
+"line": 0,
+"start": 9.27,
+"end": 9.55
+},
+{
+"w": "te",
+"line": 0,
+"start": 9.81,
+"end": 10.01
+},
+{
+"w": "sobra",
+"line": 0,
+"start": 10.01,
+"end": 10.37
+},
+{
+"w": "un",
+"line": 0,
+"start": 10.37,
+"end": 10.71
+},
+{
+"w": "dólar",
+"line": 0,
+"start": 10.71,
+"end": 11.03
+},
+{
+"w": "de",
+"line": 0,
+"start": 11.03,
+"end": 11.13
+},
+{
+"w": "vuelto,",
+"line": 0,
+"start": 11.13,
+"end": 11.55
+},
+{
+"w": "y",
+"line": 0,
+"start": 11.55,
+"end": 11.91
+},
+{
+"w": "la",
+"line": 0,
+"start": 11.91,
+"end": 12.01
+},
+{
+"w": "señora",
+"line": 0,
+"start": 12.01,
+"end": 12.19
+},
+{
+"w": "de",
+"line": 0,
+"start": 12.19,
+"end": 12.35
+},
+{
+"w": "la",
+"line": 0,
+"start": 12.35,
+"end": 12.43
+},
+{
+"w": "tienda",
+"line": 0,
+"start": 12.43,
+"end": 12.73
+},
+{
+"w": "te",
+"line": 0,
+"start": 12.73,
+"end": 12.87
+},
+{
+"w": "dice:",
+"line": 0,
+"start": 12.87,
+"end": 13.09
+},
+{
+"w": "Llévate",
+"line": 1,
+"start": 13.7,
+"end": 14.03
+},
+{
+"w": "un",
+"line": 1,
+"start": 14.03,
+"end": 14.19
+},
+{
+"w": "boleto,",
+"line": 1,
+"start": 14.19,
+"end": 14.59
+},
+{
+"w": "mijo.",
+"line": 1,
+"start": 14.59,
+"end": 15.19
+},
+{
+"w": "Uno",
+"line": 1,
+"start": 15.19,
+"end": 15.31
+},
+{
+"w": "nunca",
+"line": 1,
+"start": 15.31,
+"end": 15.55
+},
+{
+"w": "sabe.",
+"line": 1,
+"start": 15.55,
+"end": 15.93
+},
+{
+"w": "Lo",
+"line": 2,
+"start": 16.57,
+"end": 16.68
+},
+{
+"w": "compras",
+"line": 2,
+"start": 16.68,
+"end": 16.96
+},
+{
+"w": "solo",
+"line": 2,
+"start": 16.96,
+"end": 17.14
+},
+{
+"w": "para",
+"line": 2,
+"start": 17.14,
+"end": 17.32
+},
+{
+"w": "no",
+"line": 2,
+"start": 17.32,
+"end": 17.44
+},
+{
+"w": "llevar",
+"line": 2,
+"start": 17.44,
+"end": 17.6
+},
+{
+"w": "monedas",
+"line": 2,
+"start": 17.6,
+"end": 18.06
+},
+{
+"w": "en",
+"line": 2,
+"start": 18.06,
+"end": 18.18
+},
+{
+"w": "el",
+"line": 2,
+"start": 18.18,
+"end": 18.28
+},
+{
+"w": "bolsillo.",
+"line": 2,
+"start": 18.28,
+"end": 18.62
+},
+{
+"w": "El",
+"line": 2,
+"start": 19.06,
+"end": 19.28
+},
+{
+"w": "domingo,",
+"line": 2,
+"start": 19.28,
+"end": 19.7
+},
+{
+"w": "acostado",
+"line": 2,
+"start": 19.84,
+"end": 20.2
+},
+{
+"w": "en",
+"line": 2,
+"start": 20.2,
+"end": 20.3
+},
+{
+"w": "tu",
+"line": 2,
+"start": 20.3,
+"end": 20.42
+},
+{
+"w": "colchón,",
+"line": 2,
+"start": 20.42,
+"end": 20.8
+},
+{
+"w": "revisas",
+"line": 2,
+"start": 21.08,
+"end": 21.4
+},
+{
+"w": "los",
+"line": 2,
+"start": 21.4,
+"end": 21.58
+},
+{
+"w": "números…",
+"line": 2,
+"start": 21.58,
+"end": 21.88
+},
+{
+"w": "y",
+"line": 2,
+"start": 22.36,
+"end": 22.5
+},
+{
+"w": "lo",
+"line": 2,
+"start": 22.5,
+"end": 22.56
+},
+{
+"w": "revisas",
+"line": 2,
+"start": 22.56,
+"end": 22.94
+},
+{
+"w": "otra",
+"line": 2,
+"start": 22.94,
+"end": 23.68
+},
+{
+"w": "vez.",
+"line": 2,
+"start": 23.68,
+"end": 24.02
+},
+{
+"w": "Y",
+"line": 2,
+"start": 24.48,
+"end": 24.62
+},
+{
+"w": "otra.",
+"line": 2,
+"start": 24.62,
+"end": 24.86
+},
+{
+"w": "Y",
+"line": 2,
+"start": 25.24,
+"end": 25.38
+},
+{
+"w": "otra.",
+"line": 2,
+"start": 25.38,
+"end": 25.6
+},
+{
+"w": "Cuatro",
+"line": 2,
+"start": 26.06,
+"end": 26.24
+},
+{
+"w": "millones",
+"line": 2,
+"start": 26.24,
+"end": 26.56
+},
+{
+"w": "doscientos",
+"line": 2,
+"start": 26.56,
+"end": 26.92
+},
+{
+"w": "mil",
+"line": 2,
+"start": 26.92,
+"end": 27.54
+},
+{
+"w": "dólares.",
+"line": 2,
+"start": 27.54,
+"end": 27.9
+},
+{
+"w": "No",
+"line": 2,
+"start": 28.34,
+"end": 28.46
+},
+{
+"w": "gritas.",
+"line": 2,
+"start": 28.46,
+"end": 28.8
+},
+{
+"w": "No",
+"line": 2,
+"start": 29.24,
+"end": 29.42
+},
+{
+"w": "saltas.",
+"line": 2,
+"start": 29.42,
+"end": 29.9
+},
+{
+"w": "Te",
+"line": 2,
+"start": 30.58,
+"end": 30.68
+},
+{
+"w": "quedas",
+"line": 2,
+"start": 30.68,
+"end": 30.94
+},
+{
+"w": "mirando",
+"line": 2,
+"start": 30.94,
+"end": 31.24
+},
+{
+"w": "el",
+"line": 2,
+"start": 31.24,
+"end": 31.36
+},
+{
+"w": "techo,",
+"line": 2,
+"start": 31.36,
+"end": 31.66
+},
+{
+"w": "porque",
+"line": 2,
+"start": 32.38,
+"end": 32.7
+},
+{
+"w": "en",
+"line": 2,
+"start": 32.7,
+"end": 32.84
+},
+{
+"w": "ese",
+"line": 2,
+"start": 32.84,
+"end": 32.98
+},
+{
+"w": "momento",
+"line": 2,
+"start": 32.98,
+"end": 33.26
+},
+{
+"w": "piensas",
+"line": 2,
+"start": 33.26,
+"end": 33.86
+},
+{
+"w": "una",
+"line": 2,
+"start": 33.86,
+"end": 34.08
+},
+{
+"w": "sola",
+"line": 2,
+"start": 34.08,
+"end": 34.3
+},
+{
+"w": "cosa:",
+"line": 2,
+"start": 34.3,
+"end": 34.66
+},
+{
+"w": "si",
+"line": 2,
+"start": 35.18,
+"end": 35.32
+},
+{
+"w": "alguien",
+"line": 2,
+"start": 35.32,
+"end": 35.56
+},
+{
+"w": "se",
+"line": 2,
+"start": 35.56,
+"end": 35.68
+},
+{
+"w": "entera,",
+"line": 2,
+"start": 35.68,
+"end": 36.02
+},
+{
+"w": "tu",
+"line": 2,
+"start": 36.46,
+"end": 36.5
+},
+{
+"w": "vida",
+"line": 2,
+"start": 36.5,
+"end": 36.68
+},
+{
+"w": "se",
+"line": 2,
+"start": 36.68,
+"end": 36.82
+},
+{
+"w": "acaba.",
+"line": 2,
+"start": 36.82,
+"end": 37.08
+},
+{
+"w": "Y",
+"line": 2,
+"start": 37.92,
+"end": 38.06
+},
+{
+"w": "la",
+"line": 2,
+"start": 38.06,
+"end": 38.18
+},
+{
+"w": "tuya",
+"line": 2,
+"start": 38.18,
+"end": 38.42
+},
+{
+"w": "no",
+"line": 2,
+"start": 38.42,
+"end": 38.56
+},
+{
+"w": "es",
+"line": 2,
+"start": 38.56,
+"end": 38.7
+},
+{
+"w": "perfecta…",
+"line": 2,
+"start": 38.7,
+"end": 39.28
+},
+{
+"w": "pero",
+"line": 2,
+"start": 39.92,
+"end": 40.2
+},
+{
+"w": "es",
+"line": 2,
+"start": 40.2,
+"end": 40.38
+},
+{
+"w": "tuya.",
+"line": 2,
+"start": 40.38,
+"end": 40.7
+},
+{
+"w": "Al",
+"line": 3,
+"start": 42.89,
+"end": 43.04
+},
+{
+"w": "día",
+"line": 3,
+"start": 43.04,
+"end": 43.14
+},
+{
+"w": "siguiente",
+"line": 3,
+"start": 43.14,
+"end": 43.56
+},
+{
+"w": "pides",
+"line": 3,
+"start": 43.56,
+"end": 44.42
+},
+{
+"w": "permiso",
+"line": 3,
+"start": 44.42,
+"end": 44.9
+},
+{
+"w": "en",
+"line": 3,
+"start": 44.9,
+"end": 45.0
+},
+{
+"w": "el",
+"line": 3,
+"start": 45.0,
+"end": 45.08
+},
+{
+"w": "trabajo",
+"line": 3,
+"start": 45.08,
+"end": 45.54
+},
+{
+"w": "diciendo",
+"line": 3,
+"start": 45.54,
+"end": 46.14
+},
+{
+"w": "que",
+"line": 3,
+"start": 46.14,
+"end": 46.4
+},
+{
+"w": "tienes",
+"line": 3,
+"start": 46.4,
+"end": 46.64
+},
+{
+"w": "cita",
+"line": 3,
+"start": 46.64,
+"end": 47.06
+},
+{
+"w": "en",
+"line": 3,
+"start": 47.06,
+"end": 47.18
+},
+{
+"w": "el",
+"line": 3,
+"start": 47.18,
+"end": 47.28
+},
+{
+"w": "dentista",
+"line": 3,
+"start": 47.28,
+"end": 47.8
+},
+{
+"w": "y",
+"line": 3,
+"start": 47.8,
+"end": 48.34
+},
+{
+"w": "vas",
+"line": 3,
+"start": 48.34,
+"end": 48.48
+},
+{
+"w": "a",
+"line": 3,
+"start": 48.48,
+"end": 48.64
+},
+{
+"w": "ver",
+"line": 3,
+"start": 48.64,
+"end": 48.82
+},
+{
+"w": "a",
+"line": 3,
+"start": 48.82,
+"end": 48.96
+},
+{
+"w": "un",
+"line": 3,
+"start": 48.96,
+"end": 49.1
+},
+{
+"w": "asesor",
+"line": 3,
+"start": 49.1,
+"end": 49.44
+},
+{
+"w": "financiero.",
+"line": 3,
+"start": 49.44,
+"end": 50.02
+},
+{
+"w": "Se",
+"line": 3,
+"start": 50.38,
+"end": 50.74
+},
+{
+"w": "llama",
+"line": 3,
+"start": 50.74,
+"end": 50.96
+},
+{
+"w": "Ortega,",
+"line": 3,
+"start": 50.96,
+"end": 51.46
+},
+{
+"w": "habla",
+"line": 3,
+"start": 51.92,
+"end": 52.04
+},
+{
+"w": "bajito",
+"line": 3,
+"start": 52.04,
+"end": 52.54
+},
+{
+"w": "y",
+"line": 3,
+"start": 52.54,
+"end": 52.92
+},
+{
+"w": "no",
+"line": 3,
+"start": 52.92,
+"end": 52.98
+},
+{
+"w": "se",
+"line": 3,
+"start": 52.98,
+"end": 53.08
+},
+{
+"w": "sorprende",
+"line": 3,
+"start": 53.08,
+"end": 53.58
+},
+{
+"w": "de",
+"line": 3,
+"start": 53.58,
+"end": 53.7
+},
+{
+"w": "nada.",
+"line": 3,
+"start": 53.7,
+"end": 53.92
+},
+{
+"w": "Te",
+"line": 4,
+"start": 54.54,
+"end": 54.67
+},
+{
+"w": "voy",
+"line": 4,
+"start": 54.67,
+"end": 54.87
+},
+{
+"w": "a",
+"line": 4,
+"start": 54.87,
+"end": 55.01
+},
+{
+"w": "decir",
+"line": 4,
+"start": 55.01,
+"end": 55.37
+},
+{
+"w": "lo",
+"line": 4,
+"start": 55.37,
+"end": 55.61
+},
+{
+"w": "que",
+"line": 4,
+"start": 55.61,
+"end": 55.77
+},
+{
+"w": "le",
+"line": 4,
+"start": 55.77,
+"end": 55.91
+},
+{
+"w": "digo",
+"line": 4,
+"start": 55.91,
+"end": 56.23
+},
+{
+"w": "a",
+"line": 4,
+"start": 56.23,
+"end": 56.37
+},
+{
+"w": "todos",
+"line": 4,
+"start": 56.37,
+"end": 56.67
+},
+{
+"w": "los",
+"line": 4,
+"start": 56.67,
+"end": 56.93
+},
+{
+"w": "que",
+"line": 4,
+"start": 56.93,
+"end": 57.13
+},
+{
+"w": "ganan",
+"line": 4,
+"start": 57.13,
+"end": 57.55
+},
+{
+"w": "mucho",
+"line": 4,
+"start": 57.55,
+"end": 57.91
+},
+{
+"w": "de",
+"line": 4,
+"start": 57.91,
+"end": 58.11
+},
+{
+"w": "golpe.",
+"line": 4,
+"start": 58.11,
+"end": 58.51
+},
+{
+"w": "Casi",
+"line": 4,
+"start": 59.29,
+"end": 59.83
+},
+{
+"w": "todos",
+"line": 4,
+"start": 59.83,
+"end": 60.13
+},
+{
+"w": "pierden",
+"line": 4,
+"start": 60.13,
+"end": 60.67
+},
+{
+"w": "el",
+"line": 4,
+"start": 60.67,
+"end": 60.83
+},
+{
+"w": "dinero",
+"line": 4,
+"start": 60.83,
+"end": 61.25
+},
+{
+"w": "en",
+"line": 4,
+"start": 61.25,
+"end": 61.43
+},
+{
+"w": "pocos",
+"line": 4,
+"start": 61.43,
+"end": 61.81
+},
+{
+"w": "años.",
+"line": 4,
+"start": 61.81,
+"end": 62.07
+},
+{
+"w": "Y",
+"line": 4,
+"start": 62.89,
+"end": 63.03
+},
+{
+"w": "no",
+"line": 4,
+"start": 63.03,
+"end": 63.17
+},
+{
+"w": "por",
+"line": 4,
+"start": 63.17,
+"end": 63.39
+},
+{
+"w": "mala",
+"line": 4,
+"start": 63.39,
+"end": 63.57
+},
+{
+"w": "suerte…",
+"line": 4,
+"start": 63.57,
+"end": 64.13
+},
+{
+"w": "sino",
+"line": 4,
+"start": 64.63,
+"end": 64.83
+},
+{
+"w": "porque",
+"line": 4,
+"start": 64.83,
+"end": 65.21
+},
+{
+"w": "todo",
+"line": 4,
+"start": 65.21,
+"end": 65.59
+},
+{
+"w": "el",
+"line": 4,
+"start": 65.59,
+"end": 65.83
+},
+{
+"w": "mundo",
+"line": 4,
+"start": 65.83,
+"end": 66.19
+},
+{
+"w": "se",
+"line": 4,
+"start": 66.19,
+"end": 66.39
+},
+{
+"w": "entera.",
+"line": 4,
+"start": 66.39,
+"end": 66.83
+},
+{
+"w": "Te",
+"line": 5,
+"start": 67.6,
+"end": 67.69
+},
+{
+"w": "pone",
+"line": 5,
+"start": 67.69,
+"end": 67.89
+},
+{
+"w": "tres",
+"line": 5,
+"start": 67.89,
+"end": 68.03
+},
+{
+"w": "reglas",
+"line": 5,
+"start": 68.03,
+"end": 68.31
+},
+{
+"w": "sobre",
+"line": 5,
+"start": 68.31,
+"end": 68.47
+},
+{
+"w": "la",
+"line": 5,
+"start": 68.47,
+"end": 68.61
+},
+{
+"w": "mesa.",
+"line": 5,
+"start": 68.61,
+"end": 68.81
+},
+{
+"w": "Regla",
+"line": 6,
+"start": 69.44,
+"end": 69.79
+},
+{
+"w": "uno:",
+"line": 6,
+"start": 69.79,
+"end": 70.05
+},
+{
+"w": "durante",
+"line": 6,
+"start": 70.75,
+"end": 70.93
+},
+{
+"w": "un",
+"line": 6,
+"start": 70.93,
+"end": 71.25
+},
+{
+"w": "año,",
+"line": 6,
+"start": 71.25,
+"end": 71.55
+},
+{
+"w": "nada",
+"line": 6,
+"start": 71.55,
+"end": 72.19
+},
+{
+"w": "de",
+"line": 6,
+"start": 72.19,
+"end": 72.41
+},
+{
+"w": "lo",
+"line": 6,
+"start": 72.41,
+"end": 72.51
+},
+{
+"w": "que",
+"line": 6,
+"start": 72.51,
+"end": 72.69
+},
+{
+"w": "se",
+"line": 6,
+"start": 72.69,
+"end": 72.85
+},
+{
+"w": "vea",
+"line": 6,
+"start": 72.85,
+"end": 73.17
+},
+{
+"w": "puede",
+"line": 6,
+"start": 73.17,
+"end": 73.37
+},
+{
+"w": "cambiar.",
+"line": 6,
+"start": 73.37,
+"end": 73.95
+},
+{
+"w": "Ni",
+"line": 6,
+"start": 74.47,
+"end": 74.77
+},
+{
+"w": "ropa,",
+"line": 6,
+"start": 74.77,
+"end": 75.39
+},
+{
+"w": "ni",
+"line": 6,
+"start": 75.61,
+"end": 75.73
+},
+{
+"w": "carro,",
+"line": 6,
+"start": 75.73,
+"end": 76.23
+},
+{
+"w": "ni",
+"line": 6,
+"start": 76.59,
+"end": 76.69
+},
+{
+"w": "casa.",
+"line": 6,
+"start": 76.69,
+"end": 77.09
+},
+{
+"w": "Regla",
+"line": 7,
+"start": 77.89,
+"end": 78.32
+},
+{
+"w": "dos:",
+"line": 7,
+"start": 78.32,
+"end": 78.58
+},
+{
+"w": "no",
+"line": 7,
+"start": 79.04,
+"end": 79.2
+},
+{
+"w": "se",
+"line": 7,
+"start": 79.2,
+"end": 79.32
+},
+{
+"w": "lo",
+"line": 7,
+"start": 79.32,
+"end": 79.42
+},
+{
+"w": "cuentas",
+"line": 7,
+"start": 79.42,
+"end": 79.86
+},
+{
+"w": "a",
+"line": 7,
+"start": 79.86,
+"end": 79.96
+},
+{
+"w": "nadie.",
+"line": 7,
+"start": 79.96,
+"end": 80.3
+},
+{
+"w": "Ni",
+"line": 7,
+"start": 80.74,
+"end": 80.96
+},
+{
+"w": "a",
+"line": 7,
+"start": 80.96,
+"end": 81.04
+},
+{
+"w": "tu",
+"line": 7,
+"start": 81.04,
+"end": 81.2
+},
+{
+"w": "mamá.",
+"line": 7,
+"start": 81.2,
+"end": 82.08
+},
+{
+"w": "Ni",
+"line": 7,
+"start": 82.2,
+"end": 82.26
+},
+{
+"w": "a",
+"line": 7,
+"start": 82.26,
+"end": 82.32
+},
+{
+"w": "tu",
+"line": 7,
+"start": 82.32,
+"end": 82.46
+},
+{
+"w": "mejor",
+"line": 7,
+"start": 82.46,
+"end": 82.74
+},
+{
+"w": "amigo.",
+"line": 7,
+"start": 82.74,
+"end": 83.1
+},
+{
+"w": "Ni",
+"line": 7,
+"start": 83.74,
+"end": 83.78
+},
+{
+"w": "a",
+"line": 7,
+"start": 83.78,
+"end": 83.84
+},
+{
+"w": "tu",
+"line": 7,
+"start": 83.84,
+"end": 83.98
+},
+{
+"w": "pareja.",
+"line": 7,
+"start": 83.98,
+"end": 84.5
+},
+{
+"w": "Y",
+"line": 8,
+"start": 85.07,
+"end": 85.2
+},
+{
+"w": "regla",
+"line": 8,
+"start": 85.2,
+"end": 85.48
+},
+{
+"w": "tres:",
+"line": 8,
+"start": 85.48,
+"end": 85.74
+},
+{
+"w": "si",
+"line": 8,
+"start": 86.14,
+"end": 86.5
+},
+{
+"w": "quieres",
+"line": 8,
+"start": 86.5,
+"end": 86.74
+},
+{
+"w": "ayudar",
+"line": 8,
+"start": 86.74,
+"end": 87.08
+},
+{
+"w": "a",
+"line": 8,
+"start": 87.08,
+"end": 87.28
+},
+{
+"w": "alguien,",
+"line": 8,
+"start": 87.28,
+"end": 87.58
+},
+{
+"w": "lo",
+"line": 8,
+"start": 87.88,
+"end": 88.1
+},
+{
+"w": "haces",
+"line": 8,
+"start": 88.1,
+"end": 88.36
+},
+{
+"w": "en",
+"line": 8,
+"start": 88.36,
+"end": 88.5
+},
+{
+"w": "silencio.",
+"line": 8,
+"start": 88.5,
+"end": 89.04
+},
+{
+"w": "Firmas",
+"line": 9,
+"start": 89.72,
+"end": 90.03
+},
+{
+"w": "unos",
+"line": 9,
+"start": 90.03,
+"end": 90.13
+},
+{
+"w": "papeles,",
+"line": 9,
+"start": 90.13,
+"end": 90.61
+},
+{
+"w": "el",
+"line": 9,
+"start": 91.21,
+"end": 91.45
+},
+{
+"w": "dinero",
+"line": 9,
+"start": 91.45,
+"end": 91.69
+},
+{
+"w": "se",
+"line": 9,
+"start": 91.69,
+"end": 91.83
+},
+{
+"w": "queda",
+"line": 9,
+"start": 91.83,
+"end": 92.03
+},
+{
+"w": "donde",
+"line": 9,
+"start": 92.03,
+"end": 92.23
+},
+{
+"w": "nadie",
+"line": 9,
+"start": 92.23,
+"end": 92.53
+},
+{
+"w": "lo",
+"line": 9,
+"start": 92.53,
+"end": 92.67
+},
+{
+"w": "ve…",
+"line": 9,
+"start": 92.67,
+"end": 92.85
+},
+{
+"w": "y",
+"line": 9,
+"start": 92.85,
+"end": 93.45
+},
+{
+"w": "sales",
+"line": 9,
+"start": 93.45,
+"end": 93.61
+},
+{
+"w": "de",
+"line": 9,
+"start": 93.61,
+"end": 93.79
+},
+{
+"w": "esa",
+"line": 9,
+"start": 93.79,
+"end": 93.91
+},
+{
+"w": "oficina",
+"line": 9,
+"start": 93.91,
+"end": 94.37
+},
+{
+"w": "a",
+"line": 9,
+"start": 94.37,
+"end": 94.71
+},
+{
+"w": "tomar",
+"line": 9,
+"start": 94.71,
+"end": 94.89
+},
+{
+"w": "el",
+"line": 9,
+"start": 94.89,
+"end": 95.03
+},
+{
+"w": "mismo",
+"line": 9,
+"start": 95.03,
+"end": 95.21
+},
+{
+"w": "bus",
+"line": 9,
+"start": 95.21,
+"end": 95.39
+},
+{
+"w": "de",
+"line": 9,
+"start": 95.39,
+"end": 95.49
+},
+{
+"w": "siempre,",
+"line": 9,
+"start": 95.49,
+"end": 95.77
+},
+{
+"w": "con",
+"line": 9,
+"start": 95.77,
+"end": 96.31
+},
+{
+"w": "once",
+"line": 9,
+"start": 96.31,
+"end": 96.51
+},
+{
+"w": "dólares",
+"line": 9,
+"start": 96.51,
+"end": 96.79
+},
+{
+"w": "con",
+"line": 9,
+"start": 96.79,
+"end": 97.01
+},
+{
+"w": "cuarenta",
+"line": 9,
+"start": 97.01,
+"end": 97.29
+},
+{
+"w": "en",
+"line": 9,
+"start": 97.29,
+"end": 97.99
+},
+{
+"w": "el",
+"line": 9,
+"start": 97.99,
+"end": 98.09
+},
+{
+"w": "bolsillo",
+"line": 9,
+"start": 98.09,
+"end": 98.49
+},
+{
+"w": "y",
+"line": 9,
+"start": 98.49,
+"end": 99.03
+},
+{
+"w": "cuatro",
+"line": 9,
+"start": 99.03,
+"end": 99.27
+},
+{
+"w": "millones",
+"line": 9,
+"start": 99.27,
+"end": 99.57
+},
+{
+"w": "en",
+"line": 9,
+"start": 99.57,
+"end": 99.81
+},
+{
+"w": "la",
+"line": 9,
+"start": 99.81,
+"end": 99.93
+},
+{
+"w": "conciencia.",
+"line": 9,
+"start": 99.93,
+"end": 100.45
+},
+{
+"w": "El",
+"line": 10,
+"start": 102.69,
+"end": 102.88
+},
+{
+"w": "lunes",
+"line": 10,
+"start": 102.88,
+"end": 103.28
+},
+{
+"w": "vuelves",
+"line": 10,
+"start": 103.28,
+"end": 103.82
+},
+{
+"w": "al",
+"line": 10,
+"start": 103.82,
+"end": 103.98
+},
+{
+"w": "call",
+"line": 10,
+"start": 103.98,
+"end": 104.16
+},
+{
+"w": "center.",
+"line": 10,
+"start": 104.16,
+"end": 104.6
+},
+{
+"w": "Lo",
+"line": 10,
+"start": 104.6,
+"end": 104.9
+},
+{
+"w": "primero",
+"line": 10,
+"start": 104.9,
+"end": 105.24
+},
+{
+"w": "que",
+"line": 10,
+"start": 105.24,
+"end": 105.46
+},
+{
+"w": "escuchas",
+"line": 10,
+"start": 105.46,
+"end": 105.9
+},
+{
+"w": "es",
+"line": 10,
+"start": 105.9,
+"end": 106.0
+},
+{
+"w": "a",
+"line": 10,
+"start": 106.0,
+"end": 106.1
+},
+{
+"w": "Ramírez,",
+"line": 10,
+"start": 106.1,
+"end": 106.64
+},
+{
+"w": "tu",
+"line": 10,
+"start": 106.64,
+"end": 106.84
+},
+{
+"w": "jefe.",
+"line": 10,
+"start": 106.84,
+"end": 107.28
+},
+{
+"w": "¡Llegas",
+"line": 11,
+"start": 107.86,
+"end": 108.53
+},
+{
+"w": "dos",
+"line": 11,
+"start": 108.53,
+"end": 108.85
+},
+{
+"w": "minutos",
+"line": 11,
+"start": 108.85,
+"end": 109.59
+},
+{
+"w": "tarde!",
+"line": 11,
+"start": 109.59,
+"end": 110.15
+},
+{
+"w": "Dos",
+"line": 11,
+"start": 110.67,
+"end": 111.23
+},
+{
+"w": "minutos",
+"line": 11,
+"start": 111.23,
+"end": 111.87
+},
+{
+"w": "son",
+"line": 11,
+"start": 111.87,
+"end": 112.39
+},
+{
+"w": "dos",
+"line": 11,
+"start": 112.39,
+"end": 112.77
+},
+{
+"w": "llamadas.",
+"line": 11,
+"start": 112.77,
+"end": 113.65
+},
+{
+"w": "Dos",
+"line": 11,
+"start": 113.87,
+"end": 114.35
+},
+{
+"w": "llamadas",
+"line": 11,
+"start": 114.35,
+"end": 115.13
+},
+{
+"w": "son",
+"line": 11,
+"start": 115.13,
+"end": 115.47
+},
+{
+"w": "plata.",
+"line": 11,
+"start": 115.47,
+"end": 116.11
+},
+{
+"w": "¿Tú",
+"line": 11,
+"start": 116.67,
+"end": 116.95
+},
+{
+"w": "sabes",
+"line": 11,
+"start": 116.95,
+"end": 117.41
+},
+{
+"w": "lo",
+"line": 11,
+"start": 117.41,
+"end": 117.77
+},
+{
+"w": "que",
+"line": 11,
+"start": 117.77,
+"end": 117.95
+},
+{
+"w": "es",
+"line": 11,
+"start": 117.95,
+"end": 118.21
+},
+{
+"w": "la",
+"line": 11,
+"start": 118.21,
+"end": 118.39
+},
+{
+"w": "plata?",
+"line": 11,
+"start": 118.39,
+"end": 118.85
+},
+{
+"w": "Y",
+"line": 12,
+"start": 119.69,
+"end": 119.82
+},
+{
+"w": "tú,",
+"line": 12,
+"start": 119.82,
+"end": 119.96
+},
+{
+"w": "que",
+"line": 12,
+"start": 120.38,
+"end": 120.58
+},
+{
+"w": "antes",
+"line": 12,
+"start": 120.58,
+"end": 120.76
+},
+{
+"w": "te",
+"line": 12,
+"start": 120.76,
+"end": 120.9
+},
+{
+"w": "hubieras",
+"line": 12,
+"start": 120.9,
+"end": 121.24
+},
+{
+"w": "muerto",
+"line": 12,
+"start": 121.24,
+"end": 121.46
+},
+{
+"w": "de",
+"line": 12,
+"start": 121.46,
+"end": 121.56
+},
+{
+"w": "nervios,",
+"line": 12,
+"start": 121.56,
+"end": 122.02
+},
+{
+"w": "solo",
+"line": 12,
+"start": 122.34,
+"end": 122.5
+},
+{
+"w": "sonríes.",
+"line": 12,
+"start": 122.5,
+"end": 122.86
+},
+{
+"w": "Sí,",
+"line": 13,
+"start": 123.34,
+"end": 123.53
+},
+{
+"w": "jefe.",
+"line": 13,
+"start": 123.53,
+"end": 124.07
+},
+{
+"w": "Más",
+"line": 13,
+"start": 124.31,
+"end": 124.47
+},
+{
+"w": "o",
+"line": 13,
+"start": 124.47,
+"end": 124.59
+},
+{
+"w": "menos.",
+"line": 13,
+"start": 124.59,
+"end": 124.71
+},
+{
+"w": "¿Y",
+"line": 14,
+"start": 125.26,
+"end": 125.39
+},
+{
+"w": "tú",
+"line": 14,
+"start": 125.39,
+"end": 125.53
+},
+{
+"w": "por",
+"line": 14,
+"start": 125.53,
+"end": 125.71
+},
+{
+"w": "qué",
+"line": 14,
+"start": 125.71,
+"end": 125.87
+},
+{
+"w": "estás",
+"line": 14,
+"start": 125.87,
+"end": 126.09
+},
+{
+"w": "tan",
+"line": 14,
+"start": 126.09,
+"end": 126.29
+},
+{
+"w": "feliz?",
+"line": 14,
+"start": 126.29,
+"end": 126.63
+},
+{
+"w": "Ramírez",
+"line": 14,
+"start": 127.01,
+"end": 127.43
+},
+{
+"w": "te",
+"line": 14,
+"start": 127.43,
+"end": 127.59
+},
+{
+"w": "acaba",
+"line": 14,
+"start": 127.59,
+"end": 127.81
+},
+{
+"w": "de",
+"line": 14,
+"start": 127.81,
+"end": 128.03
+},
+{
+"w": "gritar.",
+"line": 14,
+"start": 128.03,
+"end": 128.37
+},
+{
+"w": "Dormí",
+"line": 15,
+"start": 128.99,
+"end": 129.36
+},
+{
+"w": "bien.",
+"line": 15,
+"start": 129.36,
+"end": 129.48
+},
+{
+"w": "Lo",
+"line": 16,
+"start": 130.11,
+"end": 130.26
+},
+{
+"w": "curioso",
+"line": 16,
+"start": 130.26,
+"end": 131.1
+},
+{
+"w": "es",
+"line": 16,
+"start": 131.1,
+"end": 131.36
+},
+{
+"w": "que",
+"line": 16,
+"start": 131.36,
+"end": 131.48
+},
+{
+"w": "el",
+"line": 16,
+"start": 131.48,
+"end": 131.58
+},
+{
+"w": "trabajo",
+"line": 16,
+"start": 131.58,
+"end": 131.96
+},
+{
+"w": "se",
+"line": 16,
+"start": 131.96,
+"end": 132.2
+},
+{
+"w": "vuelve",
+"line": 16,
+"start": 132.2,
+"end": 132.46
+},
+{
+"w": "más",
+"line": 16,
+"start": 132.46,
+"end": 132.56
+},
+{
+"w": "fácil.",
+"line": 16,
+"start": 132.56,
+"end": 132.92
+},
+{
+"w": "El",
+"line": 16,
+"start": 133.56,
+"end": 133.66
+},
+{
+"w": "cliente",
+"line": 16,
+"start": 133.66,
+"end": 134.06
+},
+{
+"w": "que",
+"line": 16,
+"start": 134.06,
+"end": 134.14
+},
+{
+"w": "te",
+"line": 16,
+"start": 134.14,
+"end": 134.26
+},
+{
+"w": "insulta",
+"line": 16,
+"start": 134.26,
+"end": 134.7
+},
+{
+"w": "por",
+"line": 16,
+"start": 134.7,
+"end": 134.84
+},
+{
+"w": "el",
+"line": 16,
+"start": 134.84,
+"end": 134.92
+},
+{
+"w": "internet",
+"line": 16,
+"start": 134.92,
+"end": 135.36
+},
+{
+"w": "ya",
+"line": 16,
+"start": 135.36,
+"end": 135.9
+},
+{
+"w": "no",
+"line": 16,
+"start": 135.9,
+"end": 136.0
+},
+{
+"w": "te",
+"line": 16,
+"start": 136.0,
+"end": 136.12
+},
+{
+"w": "arruina",
+"line": 16,
+"start": 136.12,
+"end": 136.4
+},
+{
+"w": "el",
+"line": 16,
+"start": 136.4,
+"end": 136.52
+},
+{
+"w": "día.",
+"line": 16,
+"start": 136.52,
+"end": 136.72
+},
+{
+"w": "Ramírez",
+"line": 16,
+"start": 137.12,
+"end": 137.48
+},
+{
+"w": "descontándote",
+"line": 16,
+"start": 137.48,
+"end": 138.24
+},
+{
+"w": "media",
+"line": 16,
+"start": 138.24,
+"end": 138.48
+},
+{
+"w": "hora",
+"line": 16,
+"start": 138.48,
+"end": 138.84
+},
+{
+"w": "ya",
+"line": 16,
+"start": 139.2,
+"end": 139.32
+},
+{
+"w": "no",
+"line": 16,
+"start": 139.32,
+"end": 139.4
+},
+{
+"w": "te",
+"line": 16,
+"start": 139.4,
+"end": 139.52
+},
+{
+"w": "quita",
+"line": 16,
+"start": 139.52,
+"end": 139.78
+},
+{
+"w": "el",
+"line": 16,
+"start": 139.78,
+"end": 139.86
+},
+{
+"w": "sueño.",
+"line": 16,
+"start": 139.86,
+"end": 140.34
+},
+{
+"w": "No",
+"line": 16,
+"start": 140.76,
+"end": 140.88
+},
+{
+"w": "es",
+"line": 16,
+"start": 140.88,
+"end": 141.0
+},
+{
+"w": "que",
+"line": 16,
+"start": 141.0,
+"end": 141.1
+},
+{
+"w": "te",
+"line": 16,
+"start": 141.1,
+"end": 141.22
+},
+{
+"w": "guste",
+"line": 16,
+"start": 141.22,
+"end": 141.52
+},
+{
+"w": "más…",
+"line": 16,
+"start": 141.52,
+"end": 141.7
+},
+{
+"w": "es",
+"line": 16,
+"start": 141.92,
+"end": 141.98
+},
+{
+"w": "que",
+"line": 16,
+"start": 141.98,
+"end": 142.12
+},
+{
+"w": "ya",
+"line": 16,
+"start": 142.12,
+"end": 142.22
+},
+{
+"w": "no",
+"line": 16,
+"start": 142.22,
+"end": 142.3
+},
+{
+"w": "le",
+"line": 16,
+"start": 142.3,
+"end": 142.38
+},
+{
+"w": "tienes",
+"line": 16,
+"start": 142.38,
+"end": 142.56
+},
+{
+"w": "miedo.",
+"line": 16,
+"start": 142.56,
+"end": 142.92
+},
+{
+"w": "Y",
+"line": 16,
+"start": 143.52,
+"end": 143.68
+},
+{
+"w": "eso,",
+"line": 16,
+"start": 143.68,
+"end": 143.9
+},
+{
+"w": "sin",
+"line": 16,
+"start": 144.34,
+"end": 144.42
+},
+{
+"w": "que",
+"line": 16,
+"start": 144.42,
+"end": 144.56
+},
+{
+"w": "nadie",
+"line": 16,
+"start": 144.56,
+"end": 144.72
+},
+{
+"w": "lo",
+"line": 16,
+"start": 144.72,
+"end": 144.88
+},
+{
+"w": "sepa,",
+"line": 16,
+"start": 144.88,
+"end": 145.34
+},
+{
+"w": "te",
+"line": 16,
+"start": 145.58,
+"end": 145.64
+},
+{
+"w": "cambia",
+"line": 16,
+"start": 145.64,
+"end": 146.0
+},
+{
+"w": "la",
+"line": 16,
+"start": 146.0,
+"end": 146.1
+},
+{
+"w": "cara.",
+"line": 16,
+"start": 146.1,
+"end": 146.34
+},
+{
+"w": "El",
+"line": 17,
+"start": 148.6,
+"end": 148.73
+},
+{
+"w": "domingo",
+"line": 17,
+"start": 148.73,
+"end": 149.19
+},
+{
+"w": "vas",
+"line": 17,
+"start": 149.59,
+"end": 149.95
+},
+{
+"w": "a",
+"line": 17,
+"start": 149.95,
+"end": 150.13
+},
+{
+"w": "almorzar",
+"line": 17,
+"start": 150.13,
+"end": 150.69
+},
+{
+"w": "donde",
+"line": 17,
+"start": 150.69,
+"end": 151.23
+},
+{
+"w": "tu",
+"line": 17,
+"start": 151.23,
+"end": 151.47
+},
+{
+"w": "mamá.",
+"line": 17,
+"start": 151.47,
+"end": 152.49
+},
+{
+"w": "Ella",
+"line": 17,
+"start": 152.49,
+"end": 152.67
+},
+{
+"w": "tiene",
+"line": 17,
+"start": 152.67,
+"end": 152.93
+},
+{
+"w": "una",
+"line": 17,
+"start": 152.93,
+"end": 153.07
+},
+{
+"w": "costumbre:",
+"line": 17,
+"start": 153.07,
+"end": 153.63
+},
+{
+"w": "cuando",
+"line": 17,
+"start": 153.95,
+"end": 154.01
+},
+{
+"w": "está",
+"line": 17,
+"start": 154.01,
+"end": 154.25
+},
+{
+"w": "preocupada,",
+"line": 17,
+"start": 154.25,
+"end": 154.89
+},
+{
+"w": "sirve",
+"line": 17,
+"start": 154.89,
+"end": 155.25
+},
+{
+"w": "más",
+"line": 17,
+"start": 155.25,
+"end": 155.41
+},
+{
+"w": "arroz.",
+"line": 17,
+"start": 155.41,
+"end": 155.75
+},
+{
+"w": "Hoy",
+"line": 17,
+"start": 156.39,
+"end": 156.51
+},
+{
+"w": "te",
+"line": 17,
+"start": 156.51,
+"end": 156.63
+},
+{
+"w": "sirve",
+"line": 17,
+"start": 156.63,
+"end": 156.91
+},
+{
+"w": "una",
+"line": 17,
+"start": 156.91,
+"end": 156.99
+},
+{
+"w": "montaña.",
+"line": 17,
+"start": 156.99,
+"end": 157.45
+},
+{
+"w": "No",
+"line": 18,
+"start": 157.96,
+"end": 158.13
+},
+{
+"w": "es",
+"line": 18,
+"start": 158.13,
+"end": 158.27
+},
+{
+"w": "nada,",
+"line": 18,
+"start": 158.27,
+"end": 158.51
+},
+{
+"w": "mijo.",
+"line": 18,
+"start": 158.61,
+"end": 159.03
+},
+{
+"w": "Es",
+"line": 18,
+"start": 159.33,
+"end": 159.47
+},
+{
+"w": "la",
+"line": 18,
+"start": 159.47,
+"end": 159.63
+},
+{
+"w": "deuda",
+"line": 18,
+"start": 159.63,
+"end": 159.95
+},
+{
+"w": "de",
+"line": 18,
+"start": 159.95,
+"end": 160.11
+},
+{
+"w": "la",
+"line": 18,
+"start": 160.11,
+"end": 160.21
+},
+{
+"w": "casa.",
+"line": 18,
+"start": 160.21,
+"end": 160.53
+},
+{
+"w": "Me",
+"line": 18,
+"start": 160.91,
+"end": 161.09
+},
+{
+"w": "llegó",
+"line": 18,
+"start": 161.09,
+"end": 161.35
+},
+{
+"w": "otra",
+"line": 18,
+"start": 161.35,
+"end": 161.61
+},
+{
+"w": "carta",
+"line": 18,
+"start": 161.61,
+"end": 161.91
+},
+{
+"w": "del",
+"line": 18,
+"start": 161.91,
+"end": 162.15
+},
+{
+"w": "banco.",
+"line": 18,
+"start": 162.15,
+"end": 162.45
+},
+{
+"w": "Te",
+"line": 19,
+"start": 163.12,
+"end": 163.21
+},
+{
+"w": "muerdes",
+"line": 19,
+"start": 163.21,
+"end": 163.47
+},
+{
+"w": "la",
+"line": 19,
+"start": 163.47,
+"end": 163.59
+},
+{
+"w": "lengua",
+"line": 19,
+"start": 163.59,
+"end": 163.93
+},
+{
+"w": "tan",
+"line": 19,
+"start": 163.93,
+"end": 164.07
+},
+{
+"w": "fuerte",
+"line": 19,
+"start": 164.07,
+"end": 164.39
+},
+{
+"w": "que",
+"line": 19,
+"start": 164.39,
+"end": 165.21
+},
+{
+"w": "casi",
+"line": 19,
+"start": 165.21,
+"end": 165.53
+},
+{
+"w": "te",
+"line": 19,
+"start": 165.53,
+"end": 165.69
+},
+{
+"w": "sale",
+"line": 19,
+"start": 165.69,
+"end": 165.93
+},
+{
+"w": "sangre.",
+"line": 19,
+"start": 165.93,
+"end": 166.29
+},
+{
+"w": "Podrías",
+"line": 19,
+"start": 166.97,
+"end": 167.37
+},
+{
+"w": "pagarlo",
+"line": 19,
+"start": 167.37,
+"end": 167.83
+},
+{
+"w": "todo",
+"line": 19,
+"start": 167.83,
+"end": 168.07
+},
+{
+"w": "con",
+"line": 19,
+"start": 168.07,
+"end": 168.29
+},
+{
+"w": "tu",
+"line": 19,
+"start": 168.29,
+"end": 168.39
+},
+{
+"w": "celular,",
+"line": 19,
+"start": 168.39,
+"end": 168.77
+},
+{
+"w": "ahí",
+"line": 19,
+"start": 169.17,
+"end": 169.37
+},
+{
+"w": "mismo,",
+"line": 19,
+"start": 169.37,
+"end": 169.73
+},
+{
+"w": "debajo",
+"line": 19,
+"start": 169.73,
+"end": 170.33
+},
+{
+"w": "de",
+"line": 19,
+"start": 170.33,
+"end": 170.45
+},
+{
+"w": "la",
+"line": 19,
+"start": 170.45,
+"end": 170.55
+},
+{
+"w": "mesa.",
+"line": 19,
+"start": 170.55,
+"end": 170.83
+},
+{
+"w": "Pero",
+"line": 19,
+"start": 171.25,
+"end": 171.37
+},
+{
+"w": "recuerdas",
+"line": 19,
+"start": 171.37,
+"end": 171.89
+},
+{
+"w": "la",
+"line": 19,
+"start": 171.89,
+"end": 171.97
+},
+{
+"w": "regla",
+"line": 19,
+"start": 171.97,
+"end": 172.25
+},
+{
+"w": "tres.",
+"line": 19,
+"start": 172.25,
+"end": 172.51
+},
+{
+"w": "El",
+"line": 19,
+"start": 173.17,
+"end": 173.35
+},
+{
+"w": "martes",
+"line": 19,
+"start": 173.35,
+"end": 173.91
+},
+{
+"w": "le",
+"line": 19,
+"start": 173.91,
+"end": 174.35
+},
+{
+"w": "pides",
+"line": 19,
+"start": 174.35,
+"end": 174.61
+},
+{
+"w": "a",
+"line": 19,
+"start": 174.61,
+"end": 174.73
+},
+{
+"w": "Ortega",
+"line": 19,
+"start": 174.73,
+"end": 175.37
+},
+{
+"w": "que",
+"line": 19,
+"start": 175.37,
+"end": 175.97
+},
+{
+"w": "la",
+"line": 19,
+"start": 175.97,
+"end": 176.09
+},
+{
+"w": "deuda",
+"line": 19,
+"start": 176.09,
+"end": 176.29
+},
+{
+"w": "se",
+"line": 19,
+"start": 176.29,
+"end": 176.45
+},
+{
+"w": "pague",
+"line": 19,
+"start": 176.45,
+"end": 176.77
+},
+{
+"w": "a",
+"line": 19,
+"start": 176.77,
+"end": 177.27
+},
+{
+"w": "través",
+"line": 19,
+"start": 177.27,
+"end": 177.51
+},
+{
+"w": "de",
+"line": 19,
+"start": 177.51,
+"end": 177.67
+},
+{
+"w": "un",
+"line": 19,
+"start": 177.67,
+"end": 177.79
+},
+{
+"w": "abogado,",
+"line": 19,
+"start": 177.79,
+"end": 178.31
+},
+{
+"w": "sin",
+"line": 19,
+"start": 178.63,
+"end": 178.87
+},
+{
+"w": "tu",
+"line": 19,
+"start": 178.87,
+"end": 179.03
+},
+{
+"w": "nombre.",
+"line": 19,
+"start": 179.03,
+"end": 179.29
+},
+{
+"w": "Dos",
+"line": 19,
+"start": 180.01,
+"end": 180.21
+},
+{
+"w": "semanas",
+"line": 19,
+"start": 180.21,
+"end": 180.47
+},
+{
+"w": "después",
+"line": 19,
+"start": 180.47,
+"end": 180.83
+},
+{
+"w": "tu",
+"line": 19,
+"start": 180.83,
+"end": 181.37
+},
+{
+"w": "mamá",
+"line": 19,
+"start": 181.37,
+"end": 181.61
+},
+{
+"w": "te",
+"line": 19,
+"start": 181.61,
+"end": 181.69
+},
+{
+"w": "llama",
+"line": 19,
+"start": 181.69,
+"end": 181.93
+},
+{
+"w": "llorando.",
+"line": 19,
+"start": 181.93,
+"end": 182.37
+},
+{
+"w": "¡Mijo!",
+"line": 20,
+"start": 182.95,
+"end": 183.36
+},
+{
+"w": "Dice",
+"line": 20,
+"start": 183.6,
+"end": 183.9
+},
+{
+"w": "el",
+"line": 20,
+"start": 183.9,
+"end": 184.08
+},
+{
+"w": "banco",
+"line": 20,
+"start": 184.08,
+"end": 184.32
+},
+{
+"w": "que",
+"line": 20,
+"start": 184.32,
+"end": 184.52
+},
+{
+"w": "la",
+"line": 20,
+"start": 184.52,
+"end": 184.64
+},
+{
+"w": "casa",
+"line": 20,
+"start": 184.64,
+"end": 184.88
+},
+{
+"w": "ya",
+"line": 20,
+"start": 184.88,
+"end": 185.08
+},
+{
+"w": "está",
+"line": 20,
+"start": 185.08,
+"end": 185.28
+},
+{
+"w": "pagada.",
+"line": 20,
+"start": 185.28,
+"end": 185.8
+},
+{
+"w": "¡Que",
+"line": 20,
+"start": 186.06,
+"end": 186.2
+},
+{
+"w": "alguien",
+"line": 20,
+"start": 186.2,
+"end": 186.5
+},
+{
+"w": "la",
+"line": 20,
+"start": 186.5,
+"end": 186.66
+},
+{
+"w": "pagó!",
+"line": 20,
+"start": 186.66,
+"end": 187.06
+},
+{
+"w": "¡Yo",
+"line": 20,
+"start": 187.42,
+"end": 187.52
+},
+{
+"w": "creo",
+"line": 20,
+"start": 187.52,
+"end": 187.78
+},
+{
+"w": "que",
+"line": 20,
+"start": 187.78,
+"end": 187.96
+},
+{
+"w": "fue",
+"line": 20,
+"start": 187.96,
+"end": 188.1
+},
+{
+"w": "la",
+"line": 20,
+"start": 188.1,
+"end": 188.24
+},
+{
+"w": "Virgen!",
+"line": 20,
+"start": 188.24,
+"end": 188.62
+},
+{
+"w": "Seguro",
+"line": 21,
+"start": 189.28,
+"end": 189.55
+},
+{
+"w": "que",
+"line": 21,
+"start": 189.55,
+"end": 189.65
+},
+{
+"w": "sí,",
+"line": 21,
+"start": 189.65,
+"end": 189.81
+},
+{
+"w": "mamá.",
+"line": 21,
+"start": 189.89,
+"end": 190.09
+},
+{
+"w": "Ese",
+"line": 22,
+"start": 190.66,
+"end": 190.89
+},
+{
+"w": "día,",
+"line": 22,
+"start": 190.89,
+"end": 191.19
+},
+{
+"w": "por",
+"line": 22,
+"start": 191.63,
+"end": 191.85
+},
+{
+"w": "primera",
+"line": 22,
+"start": 191.85,
+"end": 192.17
+},
+{
+"w": "vez",
+"line": 22,
+"start": 192.17,
+"end": 192.47
+},
+{
+"w": "desde",
+"line": 22,
+"start": 192.47,
+"end": 192.65
+},
+{
+"w": "que",
+"line": 22,
+"start": 192.65,
+"end": 192.83
+},
+{
+"w": "tienes",
+"line": 22,
+"start": 192.83,
+"end": 193.09
+},
+{
+"w": "memoria,",
+"line": 22,
+"start": 193.09,
+"end": 193.57
+},
+{
+"w": "tu",
+"line": 22,
+"start": 193.99,
+"end": 194.03
+},
+{
+"w": "mamá",
+"line": 22,
+"start": 194.01,
+"end": 194.31
+},
+{
+"w": "te",
+"line": 22,
+"start": 194.31,
+"end": 194.35
+},
+{
+"w": "sirve",
+"line": 22,
+"start": 194.35,
+"end": 194.69
+},
+{
+"w": "una",
+"line": 22,
+"start": 194.69,
+"end": 194.87
+},
+{
+"w": "porción",
+"line": 22,
+"start": 194.87,
+"end": 195.33
+},
+{
+"w": "normal",
+"line": 22,
+"start": 195.33,
+"end": 195.71
+},
+{
+"w": "de",
+"line": 22,
+"start": 195.71,
+"end": 195.91
+},
+{
+"w": "arroz.",
+"line": 22,
+"start": 195.91,
+"end": 196.25
+},
+{
+"w": "Y",
+"line": 22,
+"start": 196.25,
+"end": 196.63
+},
+{
+"w": "entonces",
+"line": 22,
+"start": 196.63,
+"end": 196.99
+},
+{
+"w": "aparece",
+"line": 22,
+"start": 196.99,
+"end": 197.71
+},
+{
+"w": "tu",
+"line": 22,
+"start": 197.71,
+"end": 198.03
+},
+{
+"w": "hermano",
+"line": 22,
+"start": 198.03,
+"end": 198.51
+},
+{
+"w": "Bryan.",
+"line": 22,
+"start": 198.51,
+"end": 198.83
+},
+{
+"w": "Oye…",
+"line": 23,
+"start": 199.55,
+"end": 199.88
+},
+{
+"w": "¿me",
+"line": 23,
+"start": 200.44,
+"end": 200.64
+},
+{
+"w": "prestas",
+"line": 23,
+"start": 200.64,
+"end": 201.06
+},
+{
+"w": "cincuenta",
+"line": 23,
+"start": 201.06,
+"end": 201.4
+},
+{
+"w": "dólares?",
+"line": 23,
+"start": 201.4,
+"end": 201.9
+},
+{
+"w": "Te",
+"line": 23,
+"start": 202.64,
+"end": 202.84
+},
+{
+"w": "los",
+"line": 23,
+"start": 202.84,
+"end": 202.98
+},
+{
+"w": "devuelvo",
+"line": 23,
+"start": 202.98,
+"end": 203.34
+},
+{
+"w": "el",
+"line": 23,
+"start": 203.34,
+"end": 203.44
+},
+{
+"w": "viernes.",
+"line": 23,
+"start": 203.44,
+"end": 203.78
+},
+{
+"w": "Tienes",
+"line": 24,
+"start": 204.42,
+"end": 204.65
+},
+{
+"w": "cuatro",
+"line": 24,
+"start": 204.65,
+"end": 204.79
+},
+{
+"w": "millones",
+"line": 24,
+"start": 204.79,
+"end": 205.07
+},
+{
+"w": "de",
+"line": 24,
+"start": 205.07,
+"end": 205.27
+},
+{
+"w": "dólares.",
+"line": 24,
+"start": 205.27,
+"end": 205.51
+},
+{
+"w": "Y",
+"line": 24,
+"start": 205.51,
+"end": 206.27
+},
+{
+"w": "le",
+"line": 24,
+"start": 206.27,
+"end": 206.37
+},
+{
+"w": "dices:",
+"line": 24,
+"start": 206.37,
+"end": 206.63
+},
+{
+"w": "Te",
+"line": 25,
+"start": 207.29,
+"end": 207.4
+},
+{
+"w": "presto",
+"line": 25,
+"start": 207.4,
+"end": 207.7
+},
+{
+"w": "veinte.",
+"line": 25,
+"start": 207.7,
+"end": 207.9
+},
+{
+"w": "Y",
+"line": 25,
+"start": 207.9,
+"end": 208.66
+},
+{
+"w": "me",
+"line": 25,
+"start": 208.66,
+"end": 208.76
+},
+{
+"w": "los",
+"line": 25,
+"start": 208.76,
+"end": 208.86
+},
+{
+"w": "devuelves",
+"line": 25,
+"start": 208.86,
+"end": 209.18
+},
+{
+"w": "el",
+"line": 25,
+"start": 209.18,
+"end": 209.3
+},
+{
+"w": "viernes.",
+"line": 25,
+"start": 209.3,
+"end": 209.62
+},
+{
+"w": "Porque",
+"line": 26,
+"start": 210.23,
+"end": 210.44
+},
+{
+"w": "si",
+"line": 26,
+"start": 210.44,
+"end": 210.6
+},
+{
+"w": "de",
+"line": 26,
+"start": 210.6,
+"end": 210.7
+},
+{
+"w": "repente",
+"line": 26,
+"start": 210.7,
+"end": 210.98
+},
+{
+"w": "le",
+"line": 26,
+"start": 210.98,
+"end": 211.2
+},
+{
+"w": "prestas",
+"line": 26,
+"start": 211.2,
+"end": 211.54
+},
+{
+"w": "cincuenta",
+"line": 26,
+"start": 211.54,
+"end": 211.9
+},
+{
+"w": "sin",
+"line": 26,
+"start": 211.9,
+"end": 212.3
+},
+{
+"w": "pestañear…",
+"line": 26,
+"start": 212.3,
+"end": 212.82
+},
+{
+"w": "Bryan",
+"line": 26,
+"start": 213.32,
+"end": 213.66
+},
+{
+"w": "va",
+"line": 26,
+"start": 213.66,
+"end": 213.84
+},
+{
+"w": "a",
+"line": 26,
+"start": 213.84,
+"end": 213.92
+},
+{
+"w": "sospechar.",
+"line": 26,
+"start": 213.92,
+"end": 214.36
+},
+{
+"w": "El",
+"line": 26,
+"start": 215.0,
+"end": 215.1
+},
+{
+"w": "viernes",
+"line": 26,
+"start": 215.1,
+"end": 215.46
+},
+{
+"w": "te",
+"line": 26,
+"start": 215.46,
+"end": 215.58
+},
+{
+"w": "devuelve",
+"line": 26,
+"start": 215.58,
+"end": 216.0
+},
+{
+"w": "diez.",
+"line": 26,
+"start": 216.0,
+"end": 216.2
+},
+{
+"w": "Algunas",
+"line": 26,
+"start": 216.86,
+"end": 217.22
+},
+{
+"w": "cosas",
+"line": 26,
+"start": 217.22,
+"end": 217.38
+},
+{
+"w": "no",
+"line": 26,
+"start": 217.38,
+"end": 217.56
+},
+{
+"w": "cambian",
+"line": 26,
+"start": 217.56,
+"end": 217.94
+},
+{
+"w": "ni",
+"line": 26,
+"start": 217.94,
+"end": 218.06
+},
+{
+"w": "con",
+"line": 26,
+"start": 218.06,
+"end": 218.22
+},
+{
+"w": "millones.",
+"line": 26,
+"start": 218.22,
+"end": 218.44
+},
+{
+"w": "Kevin",
+"line": 27,
+"start": 220.84,
+"end": 221.07
+},
+{
+"w": "es",
+"line": 27,
+"start": 221.07,
+"end": 221.29
+},
+{
+"w": "tu",
+"line": 27,
+"start": 221.29,
+"end": 221.35
+},
+{
+"w": "amigo",
+"line": 27,
+"start": 221.35,
+"end": 221.55
+},
+{
+"w": "del",
+"line": 27,
+"start": 221.55,
+"end": 221.73
+},
+{
+"w": "colegio.",
+"line": 27,
+"start": 221.73,
+"end": 222.25
+},
+{
+"w": "Kevin",
+"line": 27,
+"start": 222.61,
+"end": 222.97
+},
+{
+"w": "gana",
+"line": 27,
+"start": 222.97,
+"end": 223.25
+},
+{
+"w": "lo",
+"line": 27,
+"start": 223.25,
+"end": 223.35
+},
+{
+"w": "mismo",
+"line": 27,
+"start": 223.35,
+"end": 223.57
+},
+{
+"w": "que",
+"line": 27,
+"start": 223.57,
+"end": 223.77
+},
+{
+"w": "tú.",
+"line": 27,
+"start": 223.77,
+"end": 223.97
+},
+{
+"w": "Pero",
+"line": 27,
+"start": 224.75,
+"end": 224.89
+},
+{
+"w": "Kevin,",
+"line": 27,
+"start": 224.89,
+"end": 225.27
+},
+{
+"w": "de",
+"line": 27,
+"start": 225.27,
+"end": 225.69
+},
+{
+"w": "alguna",
+"line": 27,
+"start": 225.69,
+"end": 225.89
+},
+{
+"w": "forma,",
+"line": 27,
+"start": 225.89,
+"end": 226.33
+},
+{
+"w": "siempre",
+"line": 27,
+"start": 226.33,
+"end": 226.81
+},
+{
+"w": "tiene",
+"line": 27,
+"start": 226.81,
+"end": 227.15
+},
+{
+"w": "un",
+"line": 27,
+"start": 227.15,
+"end": 227.23
+},
+{
+"w": "carro",
+"line": 27,
+"start": 227.23,
+"end": 227.45
+},
+{
+"w": "nuevo.",
+"line": 27,
+"start": 227.45,
+"end": 227.67
+},
+{
+"w": "¿Te",
+"line": 28,
+"start": 228.24,
+"end": 228.43
+},
+{
+"w": "gusta?",
+"line": 28,
+"start": 228.43,
+"end": 228.93
+},
+{
+"w": "Es",
+"line": 28,
+"start": 229.33,
+"end": 229.47
+},
+{
+"w": "mío.",
+"line": 28,
+"start": 229.47,
+"end": 229.97
+},
+{
+"w": "¿Tuyo,",
+"line": 29,
+"start": 230.737,
+"end": 231.087
+},
+{
+"w": "tuyo?",
+"line": 29,
+"start": 231.187,
+"end": 231.467
+},
+{
+"w": "Bueno…",
+"line": 30,
+"start": 232.077,
+"end": 232.407
+},
+{
+"w": "es",
+"line": 30,
+"start": 233.087,
+"end": 233.327
+},
+{
+"w": "alquilado.",
+"line": 30,
+"start": 233.327,
+"end": 233.867
+},
+{
+"w": "Pero",
+"line": 30,
+"start": 234.227,
+"end": 234.427
+},
+{
+"w": "las",
+"line": 30,
+"start": 234.427,
+"end": 234.607
+},
+{
+"w": "fotos",
+"line": 30,
+"start": 234.607,
+"end": 234.807
+},
+{
+"w": "son",
+"line": 30,
+"start": 234.807,
+"end": 235.067
+},
+{
+"w": "mías.",
+"line": 30,
+"start": 235.067,
+"end": 235.387
+},
+{
+"w": "Kevin",
+"line": 31,
+"start": 236.292,
+"end": 236.462
+},
+{
+"w": "te",
+"line": 31,
+"start": 236.462,
+"end": 236.622
+},
+{
+"w": "invita",
+"line": 31,
+"start": 236.622,
+"end": 236.902
+},
+{
+"w": "a",
+"line": 31,
+"start": 236.902,
+"end": 237.002
+},
+{
+"w": "una",
+"line": 31,
+"start": 237.002,
+"end": 237.102
+},
+{
+"w": "discoteca",
+"line": 31,
+"start": 237.102,
+"end": 237.562
+},
+{
+"w": "donde",
+"line": 31,
+"start": 237.562,
+"end": 237.742
+},
+{
+"w": "la",
+"line": 31,
+"start": 237.742,
+"end": 237.922
+},
+{
+"w": "mesa",
+"line": 31,
+"start": 237.922,
+"end": 238.122
+},
+{
+"w": "cuesta",
+"line": 31,
+"start": 238.122,
+"end": 238.442
+},
+{
+"w": "más",
+"line": 31,
+"start": 238.442,
+"end": 238.622
+},
+{
+"w": "que",
+"line": 31,
+"start": 238.622,
+"end": 238.762
+},
+{
+"w": "tu",
+"line": 31,
+"start": 238.762,
+"end": 238.882
+},
+{
+"w": "sueldo.",
+"line": 31,
+"start": 238.882,
+"end": 239.282
+},
+{
+"w": "Pide",
+"line": 31,
+"start": 239.662,
+"end": 239.922
+},
+{
+"w": "botellas",
+"line": 31,
+"start": 239.922,
+"end": 240.362
+},
+{
+"w": "con",
+"line": 31,
+"start": 240.362,
+"end": 240.482
+},
+{
+"w": "luces,",
+"line": 31,
+"start": 240.482,
+"end": 240.842
+},
+{
+"w": "se",
+"line": 31,
+"start": 241.182,
+"end": 241.242
+},
+{
+"w": "toma",
+"line": 31,
+"start": 241.242,
+"end": 241.462
+},
+{
+"w": "fotos",
+"line": 31,
+"start": 241.462,
+"end": 241.702
+},
+{
+"w": "con",
+"line": 31,
+"start": 241.702,
+"end": 241.942
+},
+{
+"w": "ellas…",
+"line": 31,
+"start": 241.942,
+"end": 242.162
+},
+{
+"w": "y",
+"line": 31,
+"start": 242.762,
+"end": 242.982
+},
+{
+"w": "a",
+"line": 31,
+"start": 242.982,
+"end": 243.062
+},
+{
+"w": "la",
+"line": 31,
+"start": 243.062,
+"end": 243.122
+},
+{
+"w": "hora",
+"line": 31,
+"start": 243.122,
+"end": 243.282
+},
+{
+"w": "de",
+"line": 31,
+"start": 243.282,
+"end": 243.382
+},
+{
+"w": "pagar",
+"line": 31,
+"start": 243.382,
+"end": 243.722
+},
+{
+"w": "se",
+"line": 31,
+"start": 243.722,
+"end": 244.122
+},
+{
+"w": "le",
+"line": 31,
+"start": 244.122,
+"end": 244.202
+},
+{
+"w": "olvida",
+"line": 31,
+"start": 244.202,
+"end": 244.422
+},
+{
+"w": "la",
+"line": 31,
+"start": 244.422,
+"end": 244.522
+},
+{
+"w": "billetera.",
+"line": 31,
+"start": 244.522,
+"end": 244.902
+},
+{
+"w": "Y",
+"line": 31,
+"start": 245.482,
+"end": 245.582
+},
+{
+"w": "ahí",
+"line": 31,
+"start": 245.582,
+"end": 245.702
+},
+{
+"w": "estás",
+"line": 31,
+"start": 245.702,
+"end": 245.882
+},
+{
+"w": "tú,",
+"line": 31,
+"start": 245.882,
+"end": 246.142
+},
+{
+"w": "el",
+"line": 31,
+"start": 246.702,
+"end": 246.742
+},
+{
+"w": "millonario",
+"line": 31,
+"start": 246.722,
+"end": 247.102
+},
+{
+"w": "secreto,",
+"line": 31,
+"start": 247.102,
+"end": 247.662
+},
+{
+"w": "sacando",
+"line": 31,
+"start": 247.882,
+"end": 248.202
+},
+{
+"w": "la",
+"line": 31,
+"start": 248.202,
+"end": 248.302
+},
+{
+"w": "tarjeta",
+"line": 31,
+"start": 248.302,
+"end": 248.762
+},
+{
+"w": "de",
+"line": 31,
+"start": 248.762,
+"end": 248.882
+},
+{
+"w": "débito",
+"line": 31,
+"start": 248.882,
+"end": 249.222
+},
+{
+"w": "de",
+"line": 31,
+"start": 249.222,
+"end": 249.362
+},
+{
+"w": "toda",
+"line": 31,
+"start": 249.362,
+"end": 249.582
+},
+{
+"w": "la",
+"line": 31,
+"start": 249.582,
+"end": 249.782
+},
+{
+"w": "vida.",
+"line": 31,
+"start": 249.782,
+"end": 250.002
+},
+{
+"w": "Uff,",
+"line": 32,
+"start": 250.572,
+"end": 251.002
+},
+{
+"w": "hermano,",
+"line": 32,
+"start": 251.262,
+"end": 251.602
+},
+{
+"w": "gracias.",
+"line": 32,
+"start": 251.642,
+"end": 251.822
+},
+{
+"w": "Pero",
+"line": 32,
+"start": 252.422,
+"end": 252.802
+},
+{
+"w": "tú",
+"line": 32,
+"start": 252.802,
+"end": 252.982
+},
+{
+"w": "tranquilo…",
+"line": 32,
+"start": 252.982,
+"end": 253.502
+},
+{
+"w": "algún",
+"line": 32,
+"start": 254.042,
+"end": 254.422
+},
+{
+"w": "día",
+"line": 32,
+"start": 254.422,
+"end": 254.662
+},
+{
+"w": "vas",
+"line": 32,
+"start": 254.662,
+"end": 254.842
+},
+{
+"w": "a",
+"line": 32,
+"start": 254.842,
+"end": 254.942
+},
+{
+"w": "tener",
+"line": 32,
+"start": 254.942,
+"end": 255.142
+},
+{
+"w": "plata",
+"line": 32,
+"start": 255.142,
+"end": 255.402
+},
+{
+"w": "como",
+"line": 32,
+"start": 255.402,
+"end": 255.662
+},
+{
+"w": "yo.",
+"line": 32,
+"start": 255.662,
+"end": 255.822
+},
+{
+"w": "Tú",
+"line": 33,
+"start": 256.831,
+"end": 256.941
+},
+{
+"w": "lo",
+"line": 33,
+"start": 256.941,
+"end": 257.041
+},
+{
+"w": "miras.",
+"line": 33,
+"start": 257.041,
+"end": 257.421
+},
+{
+"w": "Él",
+"line": 33,
+"start": 257.861,
+"end": 258.261
+},
+{
+"w": "tiene",
+"line": 33,
+"start": 258.261,
+"end": 258.461
+},
+{
+"w": "un",
+"line": 33,
+"start": 258.461,
+"end": 258.561
+},
+{
+"w": "carro",
+"line": 33,
+"start": 258.561,
+"end": 258.781
+},
+{
+"w": "que",
+"line": 33,
+"start": 258.781,
+"end": 258.941
+},
+{
+"w": "no",
+"line": 33,
+"start": 258.941,
+"end": 259.061
+},
+{
+"w": "es",
+"line": 33,
+"start": 259.061,
+"end": 259.181
+},
+{
+"w": "suyo,",
+"line": 33,
+"start": 259.181,
+"end": 259.821
+},
+{
+"w": "unas",
+"line": 33,
+"start": 260.061,
+"end": 260.301
+},
+{
+"w": "botellas",
+"line": 33,
+"start": 260.301,
+"end": 260.741
+},
+{
+"w": "que",
+"line": 33,
+"start": 260.741,
+"end": 260.841
+},
+{
+"w": "no",
+"line": 33,
+"start": 260.841,
+"end": 260.961
+},
+{
+"w": "pagó",
+"line": 33,
+"start": 260.961,
+"end": 261.741
+},
+{
+"w": "y",
+"line": 33,
+"start": 261.741,
+"end": 261.861
+},
+{
+"w": "una",
+"line": 33,
+"start": 261.861,
+"end": 262.021
+},
+{
+"w": "vida",
+"line": 33,
+"start": 262.021,
+"end": 262.221
+},
+{
+"w": "que",
+"line": 33,
+"start": 262.221,
+"end": 262.401
+},
+{
+"w": "solo",
+"line": 33,
+"start": 262.401,
+"end": 262.561
+},
+{
+"w": "existe",
+"line": 33,
+"start": 262.561,
+"end": 262.881
+},
+{
+"w": "en",
+"line": 33,
+"start": 262.881,
+"end": 263.081
+},
+{
+"w": "las",
+"line": 33,
+"start": 263.081,
+"end": 263.181
+},
+{
+"w": "fotos.",
+"line": 33,
+"start": 263.181,
+"end": 263.441
+},
+{
+"w": "Tú",
+"line": 33,
+"start": 264.101,
+"end": 264.521
+},
+{
+"w": "tienes",
+"line": 33,
+"start": 264.521,
+"end": 264.761
+},
+{
+"w": "todo",
+"line": 33,
+"start": 264.761,
+"end": 265.041
+},
+{
+"w": "lo",
+"line": 33,
+"start": 265.041,
+"end": 265.181
+},
+{
+"w": "contrario.",
+"line": 33,
+"start": 265.181,
+"end": 265.461
+},
+{
+"w": "Ojalá,",
+"line": 34,
+"start": 266.171,
+"end": 266.481
+},
+{
+"w": "Kevin.",
+"line": 34,
+"start": 266.621,
+"end": 266.681
+},
+{
+"w": "Ojalá.",
+"line": 34,
+"start": 267.121,
+"end": 267.381
+},
+{
+"w": "Un",
+"line": 35,
+"start": 269.621,
+"end": 269.791
+},
+{
+"w": "sábado",
+"line": 35,
+"start": 269.791,
+"end": 270.131
+},
+{
+"w": "no",
+"line": 35,
+"start": 270.571,
+"end": 270.751
+},
+{
+"w": "aguantas",
+"line": 35,
+"start": 270.751,
+"end": 271.051
+},
+{
+"w": "más.",
+"line": 35,
+"start": 271.051,
+"end": 271.311
+},
+{
+"w": "Entras",
+"line": 35,
+"start": 271.871,
+"end": 272.291
+},
+{
+"w": "a",
+"line": 35,
+"start": 272.291,
+"end": 272.471
+},
+{
+"w": "un",
+"line": 35,
+"start": 272.471,
+"end": 272.591
+},
+{
+"w": "concesionario",
+"line": 35,
+"start": 272.591,
+"end": 273.251
+},
+{
+"w": "solo",
+"line": 35,
+"start": 273.251,
+"end": 273.551
+},
+{
+"w": "a",
+"line": 35,
+"start": 273.551,
+"end": 273.691
+},
+{
+"w": "mirar.",
+"line": 35,
+"start": 273.691,
+"end": 274.031
+},
+{
+"w": "Con",
+"line": 35,
+"start": 274.651,
+"end": 274.931
+},
+{
+"w": "tu",
+"line": 35,
+"start": 274.931,
+"end": 275.091
+},
+{
+"w": "gorro",
+"line": 35,
+"start": 275.091,
+"end": 275.371
+},
+{
+"w": "de",
+"line": 35,
+"start": 275.371,
+"end": 275.511
+},
+{
+"w": "siempre",
+"line": 35,
+"start": 275.511,
+"end": 275.871
+},
+{
+"w": "y",
+"line": 35,
+"start": 275.871,
+"end": 276.131
+},
+{
+"w": "tu",
+"line": 35,
+"start": 276.131,
+"end": 276.211
+},
+{
+"w": "mochila",
+"line": 35,
+"start": 276.211,
+"end": 276.571
+},
+{
+"w": "gastada.",
+"line": 35,
+"start": 276.571,
+"end": 277.091
+},
+{
+"w": "El",
+"line": 35,
+"start": 278.091,
+"end": 278.271
+},
+{
+"w": "vendedor",
+"line": 35,
+"start": 278.271,
+"end": 278.671
+},
+{
+"w": "te",
+"line": 35,
+"start": 278.671,
+"end": 278.831
+},
+{
+"w": "ve",
+"line": 35,
+"start": 278.831,
+"end": 278.971
+},
+{
+"w": "de",
+"line": 35,
+"start": 278.971,
+"end": 279.051
+},
+{
+"w": "arriba",
+"line": 35,
+"start": 279.051,
+"end": 279.231
+},
+{
+"w": "abajo",
+"line": 35,
+"start": 279.391,
+"end": 279.651
+},
+{
+"w": "y",
+"line": 35,
+"start": 279.651,
+"end": 280.111
+},
+{
+"w": "se",
+"line": 35,
+"start": 280.111,
+"end": 280.211
+},
+{
+"w": "va",
+"line": 35,
+"start": 280.211,
+"end": 280.391
+},
+{
+"w": "a",
+"line": 35,
+"start": 280.391,
+"end": 280.551
+},
+{
+"w": "atender",
+"line": 35,
+"start": 280.551,
+"end": 280.811
+},
+{
+"w": "a",
+"line": 35,
+"start": 280.811,
+"end": 280.971
+},
+{
+"w": "otra",
+"line": 35,
+"start": 280.971,
+"end": 281.191
+},
+{
+"w": "persona.",
+"line": 35,
+"start": 281.191,
+"end": 281.671
+},
+{
+"w": "Te",
+"line": 35,
+"start": 282.571,
+"end": 282.791
+},
+{
+"w": "quedas",
+"line": 35,
+"start": 282.791,
+"end": 283.111
+},
+{
+"w": "parado",
+"line": 35,
+"start": 283.111,
+"end": 283.551
+},
+{
+"w": "al",
+"line": 35,
+"start": 283.551,
+"end": 283.731
+},
+{
+"w": "lado",
+"line": 35,
+"start": 283.731,
+"end": 283.971
+},
+{
+"w": "de",
+"line": 35,
+"start": 283.971,
+"end": 284.151
+},
+{
+"w": "un",
+"line": 35,
+"start": 284.151,
+"end": 284.291
+},
+{
+"w": "carro,",
+"line": 35,
+"start": 284.291,
+"end": 284.571
+},
+{
+"w": "ese",
+"line": 35,
+"start": 285.131,
+"end": 285.291
+},
+{
+"w": "carro",
+"line": 35,
+"start": 285.291,
+"end": 285.551
+},
+{
+"w": "que",
+"line": 35,
+"start": 285.551,
+"end": 285.711
+},
+{
+"w": "soñabas",
+"line": 35,
+"start": 285.711,
+"end": 286.211
+},
+{
+"w": "desde",
+"line": 35,
+"start": 286.211,
+"end": 286.411
+},
+{
+"w": "los",
+"line": 35,
+"start": 286.411,
+"end": 286.671
+},
+{
+"w": "quince",
+"line": 35,
+"start": 286.671,
+"end": 286.971
+},
+{
+"w": "años.",
+"line": 35,
+"start": 286.971,
+"end": 287.331
+},
+{
+"w": "Podrías",
+"line": 35,
+"start": 287.871,
+"end": 288.231
+},
+{
+"w": "comprarlo",
+"line": 35,
+"start": 288.231,
+"end": 288.731
+},
+{
+"w": "hoy.",
+"line": 35,
+"start": 288.731,
+"end": 288.951
+},
+{
+"w": "En",
+"line": 35,
+"start": 289.691,
+"end": 289.831
+},
+{
+"w": "efectivo.",
+"line": 35,
+"start": 289.831,
+"end": 290.351
+},
+{
+"w": "Podrías",
+"line": 35,
+"start": 290.811,
+"end": 291.171
+},
+{
+"w": "comprar",
+"line": 35,
+"start": 291.171,
+"end": 291.451
+},
+{
+"w": "cinco.",
+"line": 35,
+"start": 291.451,
+"end": 291.831
+},
+{
+"w": "Joven,",
+"line": 36,
+"start": 292.551,
+"end": 292.801
+},
+{
+"w": "el",
+"line": 36,
+"start": 292.801,
+"end": 293.161
+},
+{
+"w": "baño",
+"line": 36,
+"start": 293.161,
+"end": 293.361
+},
+{
+"w": "es",
+"line": 36,
+"start": 293.361,
+"end": 293.461
+},
+{
+"w": "para",
+"line": 36,
+"start": 293.461,
+"end": 293.601
+},
+{
+"w": "clientes.",
+"line": 36,
+"start": 293.601,
+"end": 294.061
+},
+{
+"w": "Y",
+"line": 37,
+"start": 294.621,
+"end": 294.751
+},
+{
+"w": "ahí",
+"line": 37,
+"start": 294.751,
+"end": 294.891
+},
+{
+"w": "está",
+"line": 37,
+"start": 294.891,
+"end": 295.091
+},
+{
+"w": "la",
+"line": 37,
+"start": 295.091,
+"end": 295.171
+},
+{
+"w": "tentación.",
+"line": 37,
+"start": 295.171,
+"end": 295.631
+},
+{
+"w": "Sacar",
+"line": 37,
+"start": 296.011,
+"end": 296.211
+},
+{
+"w": "el",
+"line": 37,
+"start": 296.211,
+"end": 296.371
+},
+{
+"w": "celular,",
+"line": 37,
+"start": 296.371,
+"end": 296.731
+},
+{
+"w": "mostrarle",
+"line": 37,
+"start": 297.011,
+"end": 297.471
+},
+{
+"w": "la",
+"line": 37,
+"start": 297.471,
+"end": 297.571
+},
+{
+"w": "cuenta",
+"line": 37,
+"start": 297.571,
+"end": 297.851
+},
+{
+"w": "y",
+"line": 37,
+"start": 297.851,
+"end": 297.971
+},
+{
+"w": "ver",
+"line": 37,
+"start": 297.971,
+"end": 298.071
+},
+{
+"w": "su",
+"line": 37,
+"start": 298.071,
+"end": 298.191
+},
+{
+"w": "cara.",
+"line": 37,
+"start": 298.191,
+"end": 298.411
+},
+{
+"w": "Pero",
+"line": 37,
+"start": 298.831,
+"end": 299.011
+},
+{
+"w": "piensas",
+"line": 37,
+"start": 299.011,
+"end": 299.511
+},
+{
+"w": "en",
+"line": 37,
+"start": 299.511,
+"end": 299.891
+},
+{
+"w": "la",
+"line": 37,
+"start": 299.891,
+"end": 299.971
+},
+{
+"w": "regla",
+"line": 37,
+"start": 299.971,
+"end": 300.231
+},
+{
+"w": "uno.",
+"line": 37,
+"start": 300.231,
+"end": 300.491
+},
+{
+"w": "Y",
+"line": 37,
+"start": 300.491,
+"end": 301.171
+},
+{
+"w": "piensas",
+"line": 37,
+"start": 301.171,
+"end": 301.591
+},
+{
+"w": "en",
+"line": 37,
+"start": 301.591,
+"end": 301.711
+},
+{
+"w": "algo",
+"line": 37,
+"start": 301.711,
+"end": 301.911
+},
+{
+"w": "más:",
+"line": 37,
+"start": 301.911,
+"end": 302.191
+},
+{
+"w": "si",
+"line": 37,
+"start": 302.791,
+"end": 302.891
+},
+{
+"w": "compras",
+"line": 37,
+"start": 302.891,
+"end": 303.211
+},
+{
+"w": "ese",
+"line": 37,
+"start": 303.211,
+"end": 303.371
+},
+{
+"w": "carro,",
+"line": 37,
+"start": 303.371,
+"end": 303.711
+},
+{
+"w": "mañana",
+"line": 37,
+"start": 303.711,
+"end": 304.371
+},
+{
+"w": "todos",
+"line": 37,
+"start": 304.371,
+"end": 304.771
+},
+{
+"w": "te",
+"line": 37,
+"start": 304.771,
+"end": 305.011
+},
+{
+"w": "van",
+"line": 37,
+"start": 305.011,
+"end": 305.131
+},
+{
+"w": "a",
+"line": 37,
+"start": 305.131,
+"end": 305.211
+},
+{
+"w": "preguntar",
+"line": 37,
+"start": 305.211,
+"end": 305.791
+},
+{
+"w": "de",
+"line": 37,
+"start": 305.791,
+"end": 306.111
+},
+{
+"w": "dónde",
+"line": 37,
+"start": 306.111,
+"end": 306.291
+},
+{
+"w": "salió.",
+"line": 37,
+"start": 306.291,
+"end": 306.731
+},
+{
+"w": "Así",
+"line": 37,
+"start": 307.311,
+"end": 307.491
+},
+{
+"w": "que",
+"line": 37,
+"start": 307.491,
+"end": 307.711
+},
+{
+"w": "sales",
+"line": 37,
+"start": 307.711,
+"end": 308.291
+},
+{
+"w": "de",
+"line": 37,
+"start": 308.291,
+"end": 308.491
+},
+{
+"w": "ahí,",
+"line": 37,
+"start": 308.491,
+"end": 308.671
+},
+{
+"w": "caminas",
+"line": 37,
+"start": 309.111,
+"end": 309.371
+},
+{
+"w": "hasta",
+"line": 37,
+"start": 309.371,
+"end": 309.571
+},
+{
+"w": "la",
+"line": 37,
+"start": 309.571,
+"end": 309.711
+},
+{
+"w": "parada…",
+"line": 37,
+"start": 309.711,
+"end": 310.151
+},
+{
+"w": "y",
+"line": 37,
+"start": 310.151,
+"end": 310.751
+},
+{
+"w": "descubres",
+"line": 37,
+"start": 310.751,
+"end": 311.191
+},
+{
+"w": "algo",
+"line": 37,
+"start": 311.191,
+"end": 311.351
+},
+{
+"w": "raro.",
+"line": 37,
+"start": 311.351,
+"end": 311.751
+},
+{
+"w": "Saber",
+"line": 37,
+"start": 312.271,
+"end": 312.451
+},
+{
+"w": "que",
+"line": 37,
+"start": 312.451,
+"end": 312.631
+},
+{
+"w": "puedes",
+"line": 37,
+"start": 312.631,
+"end": 312.871
+},
+{
+"w": "comprarlo",
+"line": 37,
+"start": 312.871,
+"end": 313.451
+},
+{
+"w": "se",
+"line": 37,
+"start": 313.831,
+"end": 313.991
+},
+{
+"w": "siente",
+"line": 37,
+"start": 313.991,
+"end": 314.271
+},
+{
+"w": "casi",
+"line": 37,
+"start": 314.271,
+"end": 314.591
+},
+{
+"w": "igual",
+"line": 37,
+"start": 314.591,
+"end": 314.891
+},
+{
+"w": "de",
+"line": 37,
+"start": 314.891,
+"end": 315.071
+},
+{
+"w": "bien",
+"line": 37,
+"start": 315.071,
+"end": 315.271
+},
+{
+"w": "que",
+"line": 37,
+"start": 315.271,
+"end": 315.391
+},
+{
+"w": "comprarlo.",
+"line": 37,
+"start": 315.391,
+"end": 315.971
+},
+{
+"w": "Casi.",
+"line": 37,
+"start": 316.551,
+"end": 316.791
+},
+{
+"w": "Daniela",
+"line": 38,
+"start": 319.151,
+"end": 319.681
+},
+{
+"w": "y",
+"line": 38,
+"start": 319.681,
+"end": 319.761
+},
+{
+"w": "tú",
+"line": 38,
+"start": 319.761,
+"end": 319.941
+},
+{
+"w": "descubren",
+"line": 38,
+"start": 319.941,
+"end": 320.661
+},
+{
+"w": "que",
+"line": 38,
+"start": 320.661,
+"end": 320.801
+},
+{
+"w": "toman",
+"line": 38,
+"start": 320.801,
+"end": 321.221
+},
+{
+"w": "el",
+"line": 38,
+"start": 321.221,
+"end": 321.341
+},
+{
+"w": "mismo",
+"line": 38,
+"start": 321.341,
+"end": 321.661
+},
+{
+"w": "bus",
+"line": 38,
+"start": 321.661,
+"end": 322.021
+},
+{
+"w": "de",
+"line": 38,
+"start": 322.021,
+"end": 322.221
+},
+{
+"w": "vuelta",
+"line": 38,
+"start": 322.221,
+"end": 322.501
+},
+{
+"w": "a",
+"line": 38,
+"start": 322.501,
+"end": 322.681
+},
+{
+"w": "casa.",
+"line": 38,
+"start": 322.681,
+"end": 322.961
+},
+{
+"w": "Y",
+"line": 38,
+"start": 322.961,
+"end": 323.401
+},
+{
+"w": "de",
+"line": 38,
+"start": 323.401,
+"end": 323.541
+},
+{
+"w": "tanto",
+"line": 38,
+"start": 323.541,
+"end": 323.761
+},
+{
+"w": "bus,",
+"line": 38,
+"start": 323.761,
+"end": 324.221
+},
+{
+"w": "empiezan",
+"line": 38,
+"start": 324.221,
+"end": 324.841
+},
+{
+"w": "a",
+"line": 38,
+"start": 324.841,
+"end": 324.901
+},
+{
+"w": "almorzar",
+"line": 38,
+"start": 324.901,
+"end": 325.421
+},
+{
+"w": "juntos",
+"line": 38,
+"start": 325.421,
+"end": 325.901
+},
+{
+"w": "en",
+"line": 38,
+"start": 325.901,
+"end": 326.301
+},
+{
+"w": "el",
+"line": 38,
+"start": 326.301,
+"end": 326.401
+},
+{
+"w": "comedor",
+"line": 38,
+"start": 326.401,
+"end": 326.901
+},
+{
+"w": "de",
+"line": 38,
+"start": 326.901,
+"end": 327.001
+},
+{
+"w": "Doña",
+"line": 38,
+"start": 327.001,
+"end": 327.221
+},
+{
+"w": "Rosa.",
+"line": 38,
+"start": 327.221,
+"end": 327.641
+},
+{
+"w": "Almuerzo",
+"line": 38,
+"start": 327.641,
+"end": 328.481
+},
+{
+"w": "completo,",
+"line": 38,
+"start": 328.481,
+"end": 328.881
+},
+{
+"w": "dos",
+"line": 38,
+"start": 328.881,
+"end": 329.461
+},
+{
+"w": "dólares",
+"line": 38,
+"start": 329.461,
+"end": 329.881
+},
+{
+"w": "cincuenta,",
+"line": 38,
+"start": 329.881,
+"end": 330.681
+},
+{
+"w": "con",
+"line": 38,
+"start": 330.681,
+"end": 331.101
+},
+{
+"w": "jugo.",
+"line": 38,
+"start": 331.101,
+"end": 331.661
+},
+{
+"w": "Un",
+"line": 38,
+"start": 331.661,
+"end": 331.901
+},
+{
+"w": "día",
+"line": 38,
+"start": 331.901,
+"end": 332.061
+},
+{
+"w": "te",
+"line": 38,
+"start": 332.061,
+"end": 332.181
+},
+{
+"w": "pregunta:",
+"line": 38,
+"start": 332.181,
+"end": 332.501
+},
+{
+"w": "¿Tú",
+"line": 39,
+"start": 333.361,
+"end": 333.511
+},
+{
+"w": "qué",
+"line": 39,
+"start": 333.511,
+"end": 333.671
+},
+{
+"w": "harías",
+"line": 39,
+"start": 333.671,
+"end": 334.111
+},
+{
+"w": "si",
+"line": 39,
+"start": 334.111,
+"end": 334.271
+},
+{
+"w": "te",
+"line": 39,
+"start": 334.271,
+"end": 334.371
+},
+{
+"w": "ganaras",
+"line": 39,
+"start": 334.371,
+"end": 334.751
+},
+{
+"w": "la",
+"line": 39,
+"start": 334.751,
+"end": 334.891
+},
+{
+"w": "lotería?",
+"line": 39,
+"start": 334.891,
+"end": 335.391
+},
+{
+"w": "Te",
+"line": 40,
+"start": 336.041,
+"end": 336.124
+},
+{
+"w": "atoras",
+"line": 40,
+"start": 336.124,
+"end": 336.371
+},
+{
+"w": "con",
+"line": 40,
+"start": 336.371,
+"end": 336.471
+},
+{
+"w": "el",
+"line": 40,
+"start": 336.471,
+"end": 336.571
+},
+{
+"w": "jugo.",
+"line": 40,
+"start": 336.571,
+"end": 336.851
+},
+{
+"w": "No",
+"line": 41,
+"start": 337.401,
+"end": 337.591
+},
+{
+"w": "sé…",
+"line": 41,
+"start": 337.591,
+"end": 337.831
+},
+{
+"w": "¿pagar",
+"line": 41,
+"start": 338.331,
+"end": 338.731
+},
+{
+"w": "la",
+"line": 41,
+"start": 338.731,
+"end": 338.911
+},
+{
+"w": "casa",
+"line": 41,
+"start": 338.911,
+"end": 339.091
+},
+{
+"w": "de",
+"line": 41,
+"start": 339.091,
+"end": 339.231
+},
+{
+"w": "mi",
+"line": 41,
+"start": 339.231,
+"end": 339.311
+},
+{
+"w": "mamá?",
+"line": 41,
+"start": 339.311,
+"end": 339.591
+},
+{
+"w": "Qué",
+"line": 42,
+"start": 340.151,
+"end": 340.281
+},
+{
+"w": "aburrido.",
+"line": 42,
+"start": 340.281,
+"end": 340.881
+},
+{
+"w": "Yo",
+"line": 42,
+"start": 341.221,
+"end": 341.341
+},
+{
+"w": "me",
+"line": 42,
+"start": 341.341,
+"end": 341.501
+},
+{
+"w": "iría",
+"line": 42,
+"start": 341.501,
+"end": 341.781
+},
+{
+"w": "a",
+"line": 42,
+"start": 341.781,
+"end": 341.901
+},
+{
+"w": "ver",
+"line": 42,
+"start": 341.901,
+"end": 342.001
+},
+{
+"w": "el",
+"line": 42,
+"start": 342.001,
+"end": 342.141
+},
+{
+"w": "mar.",
+"line": 42,
+"start": 342.141,
+"end": 342.341
+},
+{
+"w": "Nunca",
+"line": 42,
+"start": 342.621,
+"end": 342.861
+},
+{
+"w": "he",
+"line": 42,
+"start": 342.861,
+"end": 343.101
+},
+{
+"w": "visto",
+"line": 42,
+"start": 343.101,
+"end": 343.341
+},
+{
+"w": "el",
+"line": 42,
+"start": 343.341,
+"end": 343.541
+},
+{
+"w": "mar.",
+"line": 42,
+"start": 343.541,
+"end": 343.681
+},
+{
+"w": "Y",
+"line": 43,
+"start": 344.331,
+"end": 344.461
+},
+{
+"w": "lo",
+"line": 43,
+"start": 344.461,
+"end": 344.561
+},
+{
+"w": "anotas.",
+"line": 43,
+"start": 344.561,
+"end": 345.121
+},
+{
+"w": "No",
+"line": 43,
+"start": 345.541,
+"end": 345.681
+},
+{
+"w": "en",
+"line": 43,
+"start": 345.681,
+"end": 345.781
+},
+{
+"w": "un",
+"line": 43,
+"start": 345.781,
+"end": 345.861
+},
+{
+"w": "papel…",
+"line": 43,
+"start": 345.861,
+"end": 346.301
+},
+{
+"w": "en",
+"line": 43,
+"start": 346.641,
+"end": 346.761
+},
+{
+"w": "la",
+"line": 43,
+"start": 346.761,
+"end": 346.861
+},
+{
+"w": "cabeza.",
+"line": 43,
+"start": 346.861,
+"end": 347.241
+},
+{
+"w": "Para",
+"line": 43,
+"start": 347.621,
+"end": 347.801
+},
+{
+"w": "siempre.",
+"line": 43,
+"start": 347.801,
+"end": 348.261
+},
+{
+"w": "Lo",
+"line": 43,
+"start": 348.701,
+"end": 348.801
+},
+{
+"w": "que",
+"line": 43,
+"start": 348.801,
+"end": 348.961
+},
+{
+"w": "más",
+"line": 43,
+"start": 348.961,
+"end": 349.201
+},
+{
+"w": "te",
+"line": 43,
+"start": 349.201,
+"end": 349.341
+},
+{
+"w": "gusta",
+"line": 43,
+"start": 349.341,
+"end": 349.641
+},
+{
+"w": "de",
+"line": 43,
+"start": 349.641,
+"end": 349.881
+},
+{
+"w": "ella",
+"line": 43,
+"start": 349.881,
+"end": 350.161
+},
+{
+"w": "es",
+"line": 43,
+"start": 350.421,
+"end": 350.621
+},
+{
+"w": "que",
+"line": 43,
+"start": 350.621,
+"end": 350.741
+},
+{
+"w": "le",
+"line": 43,
+"start": 350.741,
+"end": 350.861
+},
+{
+"w": "gustas",
+"line": 43,
+"start": 350.861,
+"end": 351.341
+},
+{
+"w": "tú.",
+"line": 43,
+"start": 351.341,
+"end": 351.561
+},
+{
+"w": "El",
+"line": 43,
+"start": 352.121,
+"end": 352.241
+},
+{
+"w": "del",
+"line": 43,
+"start": 352.241,
+"end": 352.381
+},
+{
+"w": "gorro",
+"line": 43,
+"start": 352.381,
+"end": 352.721
+},
+{
+"w": "verde,",
+"line": 43,
+"start": 352.721,
+"end": 353.081
+},
+{
+"w": "el",
+"line": 43,
+"start": 353.501,
+"end": 353.621
+},
+{
+"w": "que",
+"line": 43,
+"start": 353.621,
+"end": 353.741
+},
+{
+"w": "toma",
+"line": 43,
+"start": 353.741,
+"end": 354.001
+},
+{
+"w": "el",
+"line": 43,
+"start": 354.001,
+"end": 354.141
+},
+{
+"w": "bus,",
+"line": 43,
+"start": 354.141,
+"end": 354.421
+},
+{
+"w": "el",
+"line": 43,
+"start": 354.681,
+"end": 354.761
+},
+{
+"w": "que",
+"line": 43,
+"start": 354.761,
+"end": 354.901
+},
+{
+"w": "pide",
+"line": 43,
+"start": 354.901,
+"end": 355.241
+},
+{
+"w": "el",
+"line": 43,
+"start": 355.241,
+"end": 355.361
+},
+{
+"w": "almuerzo",
+"line": 43,
+"start": 355.361,
+"end": 355.901
+},
+{
+"w": "de",
+"line": 43,
+"start": 355.901,
+"end": 356.141
+},
+{
+"w": "dos",
+"line": 43,
+"start": 356.141,
+"end": 356.291
+},
+{
+"w": "cincuenta.",
+"line": 43,
+"start": 356.291,
+"end": 356.441
+},
+{
+"w": "No",
+"line": 43,
+"start": 357.281,
+"end": 357.461
+},
+{
+"w": "le",
+"line": 43,
+"start": 357.461,
+"end": 357.581
+},
+{
+"w": "gusta",
+"line": 43,
+"start": 357.581,
+"end": 357.921
+},
+{
+"w": "el",
+"line": 43,
+"start": 357.921,
+"end": 358.101
+},
+{
+"w": "dinero…",
+"line": 43,
+"start": 358.101,
+"end": 358.481
+},
+{
+"w": "porque",
+"line": 43,
+"start": 358.781,
+"end": 359.041
+},
+{
+"w": "no",
+"line": 43,
+"start": 359.041,
+"end": 359.261
+},
+{
+"w": "sabe",
+"line": 43,
+"start": 359.261,
+"end": 359.541
+},
+{
+"w": "que",
+"line": 43,
+"start": 359.541,
+"end": 359.721
+},
+{
+"w": "existe.",
+"line": 43,
+"start": 359.721,
+"end": 360.201
+},
+{
+"w": "Ese",
+"line": 43,
+"start": 360.641,
+"end": 360.861
+},
+{
+"w": "mismo",
+"line": 43,
+"start": 360.861,
+"end": 361.081
+},
+{
+"w": "día",
+"line": 43,
+"start": 361.081,
+"end": 361.461
+},
+{
+"w": "Doña",
+"line": 43,
+"start": 361.721,
+"end": 361.961
+},
+{
+"w": "Rosa",
+"line": 43,
+"start": 361.961,
+"end": 362.181
+},
+{
+"w": "les",
+"line": 43,
+"start": 362.181,
+"end": 362.361
+},
+{
+"w": "cuenta,",
+"line": 43,
+"start": 362.361,
+"end": 362.761
+},
+{
+"w": "casi",
+"line": 43,
+"start": 363.001,
+"end": 363.221
+},
+{
+"w": "en",
+"line": 43,
+"start": 363.221,
+"end": 363.381
+},
+{
+"w": "secreto,",
+"line": 43,
+"start": 363.381,
+"end": 363.881
+},
+{
+"w": "que",
+"line": 43,
+"start": 363.881,
+"end": 364.041
+},
+{
+"w": "va",
+"line": 43,
+"start": 364.041,
+"end": 364.181
+},
+{
+"w": "a",
+"line": 43,
+"start": 364.181,
+"end": 364.301
+},
+{
+"w": "cerrar.",
+"line": 43,
+"start": 364.301,
+"end": 364.641
+},
+{
+"w": "Le",
+"line": 43,
+"start": 364.901,
+"end": 364.961
+},
+{
+"w": "subieron",
+"line": 43,
+"start": 364.961,
+"end": 365.441
+},
+{
+"w": "el",
+"line": 43,
+"start": 365.441,
+"end": 365.601
+},
+{
+"w": "arriendo",
+"line": 43,
+"start": 365.601,
+"end": 366.101
+},
+{
+"w": "y",
+"line": 43,
+"start": 366.101,
+"end": 366.361
+},
+{
+"w": "no",
+"line": 43,
+"start": 366.361,
+"end": 366.481
+},
+{
+"w": "le",
+"line": 43,
+"start": 366.481,
+"end": 366.601
+},
+{
+"w": "alcanza.",
+"line": 43,
+"start": 366.601,
+"end": 367.161
+},
+{
+"w": "Treinta",
+"line": 44,
+"start": 367.711,
+"end": 368.161
+},
+{
+"w": "años",
+"line": 44,
+"start": 368.161,
+"end": 368.501
+},
+{
+"w": "cocinando",
+"line": 44,
+"start": 368.501,
+"end": 369.181
+},
+{
+"w": "aquí,",
+"line": 44,
+"start": 369.181,
+"end": 369.381
+},
+{
+"w": "mijos.",
+"line": 44,
+"start": 369.521,
+"end": 369.821
+},
+{
+"w": "Treinta.",
+"line": 44,
+"start": 370.181,
+"end": 370.481
+},
+{
+"w": "Esa",
+"line": 45,
+"start": 371.481,
+"end": 371.671
+},
+{
+"w": "noche",
+"line": 45,
+"start": 371.671,
+"end": 371.951
+},
+{
+"w": "llamas",
+"line": 45,
+"start": 371.951,
+"end": 372.691
+},
+{
+"w": "a",
+"line": 45,
+"start": 372.691,
+"end": 372.771
+},
+{
+"w": "Ortega.",
+"line": 45,
+"start": 372.771,
+"end": 373.231
+},
+{
+"w": "Un",
+"line": 45,
+"start": 373.231,
+"end": 373.611
+},
+{
+"w": "mes",
+"line": 45,
+"start": 373.611,
+"end": 373.791
+},
+{
+"w": "después,",
+"line": 45,
+"start": 373.791,
+"end": 374.091
+},
+{
+"w": "el",
+"line": 45,
+"start": 374.091,
+"end": 374.611
+},
+{
+"w": "dueño",
+"line": 45,
+"start": 374.611,
+"end": 374.851
+},
+{
+"w": "del",
+"line": 45,
+"start": 374.851,
+"end": 374.931
+},
+{
+"w": "local",
+"line": 45,
+"start": 374.931,
+"end": 375.191
+},
+{
+"w": "le",
+"line": 45,
+"start": 375.191,
+"end": 375.451
+},
+{
+"w": "avisa",
+"line": 45,
+"start": 375.451,
+"end": 375.731
+},
+{
+"w": "a",
+"line": 45,
+"start": 375.731,
+"end": 375.871
+},
+{
+"w": "Doña",
+"line": 45,
+"start": 375.871,
+"end": 376.051
+},
+{
+"w": "Rosa",
+"line": 45,
+"start": 376.051,
+"end": 376.371
+},
+{
+"w": "que",
+"line": 45,
+"start": 376.371,
+"end": 376.731
+},
+{
+"w": "le",
+"line": 45,
+"start": 376.731,
+"end": 376.851
+},
+{
+"w": "van",
+"line": 45,
+"start": 376.851,
+"end": 376.991
+},
+{
+"w": "a",
+"line": 45,
+"start": 376.991,
+"end": 377.071
+},
+{
+"w": "bajar",
+"line": 45,
+"start": 377.071,
+"end": 377.371
+},
+{
+"w": "el",
+"line": 45,
+"start": 377.371,
+"end": 377.471
+},
+{
+"w": "arriendo",
+"line": 45,
+"start": 377.471,
+"end": 377.871
+},
+{
+"w": "a",
+"line": 45,
+"start": 377.871,
+"end": 377.971
+},
+{
+"w": "la",
+"line": 45,
+"start": 377.971,
+"end": 378.011
+},
+{
+"w": "mitad.",
+"line": 45,
+"start": 378.011,
+"end": 378.251
+},
+{
+"w": "Por",
+"line": 45,
+"start": 378.251,
+"end": 378.771
+},
+{
+"w": "cinco",
+"line": 45,
+"start": 378.771,
+"end": 379.051
+},
+{
+"w": "años.",
+"line": 45,
+"start": 379.051,
+"end": 379.451
+},
+{
+"w": "Por",
+"line": 45,
+"start": 379.451,
+"end": 380.031
+},
+{
+"w": "un",
+"line": 45,
+"start": 380.031,
+"end": 380.271
+},
+{
+"w": "\"nuevo",
+"line": 45,
+"start": 380.271,
+"end": 380.671
+},
+{
+"w": "inversionista\"",
+"line": 45,
+"start": 380.671,
+"end": 381.371
+},
+{
+"w": "que",
+"line": 45,
+"start": 381.371,
+"end": 381.531
+},
+{
+"w": "nadie",
+"line": 45,
+"start": 381.531,
+"end": 381.691
+},
+{
+"w": "conoce.",
+"line": 45,
+"start": 381.691,
+"end": 382.311
+},
+{
+"w": "Doña",
+"line": 45,
+"start": 382.311,
+"end": 382.711
+},
+{
+"w": "Rosa",
+"line": 45,
+"start": 382.711,
+"end": 382.951
+},
+{
+"w": "celebra",
+"line": 45,
+"start": 382.951,
+"end": 383.371
+},
+{
+"w": "regalando",
+"line": 45,
+"start": 383.371,
+"end": 383.891
+},
+{
+"w": "jugo",
+"line": 45,
+"start": 383.891,
+"end": 384.251
+},
+{
+"w": "a",
+"line": 45,
+"start": 384.251,
+"end": 384.351
+},
+{
+"w": "todo",
+"line": 45,
+"start": 384.351,
+"end": 384.511
+},
+{
+"w": "el",
+"line": 45,
+"start": 384.511,
+"end": 384.651
+},
+{
+"w": "barrio.",
+"line": 45,
+"start": 384.651,
+"end": 385.071
+},
+{
+"w": "A",
+"line": 45,
+"start": 385.071,
+"end": 385.531
+},
+{
+"w": "ti",
+"line": 45,
+"start": 385.531,
+"end": 385.671
+},
+{
+"w": "te",
+"line": 45,
+"start": 385.671,
+"end": 385.811
+},
+{
+"w": "da",
+"line": 45,
+"start": 385.811,
+"end": 385.971
+},
+{
+"w": "dos.",
+"line": 45,
+"start": 385.971,
+"end": 386.171
+},
+{
+"w": "Todo",
+"line": 46,
+"start": 388.471,
+"end": 388.661
+},
+{
+"w": "iba",
+"line": 46,
+"start": 388.661,
+"end": 388.921
+},
+{
+"w": "perfecto…",
+"line": 46,
+"start": 388.921,
+"end": 389.961
+},
+{
+"w": "hasta",
+"line": 46,
+"start": 389.961,
+"end": 390.301
+},
+{
+"w": "el",
+"line": 46,
+"start": 390.301,
+"end": 390.461
+},
+{
+"w": "día",
+"line": 46,
+"start": 390.461,
+"end": 390.661
+},
+{
+"w": "en",
+"line": 46,
+"start": 390.661,
+"end": 391.201
+},
+{
+"w": "que",
+"line": 46,
+"start": 391.201,
+"end": 391.301
+},
+{
+"w": "vas",
+"line": 46,
+"start": 391.301,
+"end": 391.461
+},
+{
+"w": "al",
+"line": 46,
+"start": 391.461,
+"end": 391.601
+},
+{
+"w": "banco",
+"line": 46,
+"start": 391.601,
+"end": 391.941
+},
+{
+"w": "a",
+"line": 46,
+"start": 391.941,
+"end": 392.127
+},
+{
+"w": "firmar",
+"line": 46,
+"start": 392.127,
+"end": 393.241
+},
+{
+"w": "unos",
+"line": 46,
+"start": 393.241,
+"end": 393.341
+},
+{
+"w": "papeles",
+"line": 46,
+"start": 393.341,
+"end": 393.821
+},
+{
+"w": "y",
+"line": 46,
+"start": 393.821,
+"end": 394.041
+},
+{
+"w": "te",
+"line": 46,
+"start": 394.041,
+"end": 394.141
+},
+{
+"w": "hacen",
+"line": 46,
+"start": 394.141,
+"end": 394.301
+},
+{
+"w": "pasar",
+"line": 46,
+"start": 394.301,
+"end": 394.561
+},
+{
+"w": "a",
+"line": 46,
+"start": 394.561,
+"end": 394.681
+},
+{
+"w": "la",
+"line": 46,
+"start": 394.681,
+"end": 394.781
+},
+{
+"w": "sala",
+"line": 46,
+"start": 394.781,
+"end": 394.901
+},
+{
+"w": "privada.",
+"line": 46,
+"start": 394.901,
+"end": 395.421
+},
+{
+"w": "La",
+"line": 46,
+"start": 395.761,
+"end": 395.941
+},
+{
+"w": "de",
+"line": 46,
+"start": 395.941,
+"end": 396.021
+},
+{
+"w": "los",
+"line": 46,
+"start": 396.021,
+"end": 396.121
+},
+{
+"w": "sillones",
+"line": 46,
+"start": 396.121,
+"end": 396.401
+},
+{
+"w": "de",
+"line": 46,
+"start": 396.401,
+"end": 396.561
+},
+{
+"w": "cuero",
+"line": 46,
+"start": 396.561,
+"end": 396.821
+},
+{
+"w": "y",
+"line": 46,
+"start": 396.821,
+"end": 397.021
+},
+{
+"w": "el",
+"line": 46,
+"start": 397.021,
+"end": 397.121
+},
+{
+"w": "café",
+"line": 46,
+"start": 397.121,
+"end": 397.321
+},
+{
+"w": "gratis.",
+"line": 46,
+"start": 397.321,
+"end": 398.101
+},
+{
+"w": "Y",
+"line": 46,
+"start": 398.301,
+"end": 398.341
+},
+{
+"w": "justo",
+"line": 46,
+"start": 398.321,
+"end": 398.561
+},
+{
+"w": "cuando",
+"line": 46,
+"start": 398.561,
+"end": 398.801
+},
+{
+"w": "sales…",
+"line": 46,
+"start": 398.801,
+"end": 399.201
+},
+{
+"w": "te",
+"line": 46,
+"start": 399.661,
+"end": 400.141
+},
+{
+"w": "cruzas",
+"line": 46,
+"start": 400.141,
+"end": 400.421
+},
+{
+"w": "con",
+"line": 46,
+"start": 400.421,
+"end": 400.621
+},
+{
+"w": "alguien",
+"line": 46,
+"start": 400.621,
+"end": 400.781
+},
+{
+"w": "de",
+"line": 46,
+"start": 400.781,
+"end": 400.941
+},
+{
+"w": "tu",
+"line": 46,
+"start": 400.941,
+"end": 401.021
+},
+{
+"w": "trabajo.",
+"line": 46,
+"start": 401.021,
+"end": 401.381
+},
+{
+"w": "Ramírez.",
+"line": 46,
+"start": 402.221,
+"end": 402.741
+},
+{
+"w": "¿Y",
+"line": 47,
+"start": 403.271,
+"end": 403.421
+},
+{
+"w": "tú",
+"line": 47,
+"start": 403.421,
+"end": 403.601
+},
+{
+"w": "qué",
+"line": 47,
+"start": 403.601,
+"end": 403.821
+},
+{
+"w": "hacías",
+"line": 47,
+"start": 403.821,
+"end": 404.281
+},
+{
+"w": "ahí",
+"line": 47,
+"start": 404.281,
+"end": 404.581
+},
+{
+"w": "adentro?",
+"line": 47,
+"start": 404.581,
+"end": 405.161
+},
+{
+"w": "Tu",
+"line": 48,
+"start": 405.701,
+"end": 405.811
+},
+{
+"w": "cerebro,",
+"line": 48,
+"start": 405.811,
+"end": 406.631
+},
+{
+"w": "que",
+"line": 48,
+"start": 406.631,
+"end": 406.831
+},
+{
+"w": "nunca",
+"line": 48,
+"start": 406.831,
+"end": 406.971
+},
+{
+"w": "piensa",
+"line": 48,
+"start": 406.971,
+"end": 407.371
+},
+{
+"w": "rápido,",
+"line": 48,
+"start": 407.371,
+"end": 407.691
+},
+{
+"w": "ese",
+"line": 48,
+"start": 407.691,
+"end": 408.371
+},
+{
+"w": "día",
+"line": 48,
+"start": 408.371,
+"end": 408.571
+},
+{
+"w": "piensa",
+"line": 48,
+"start": 408.571,
+"end": 408.871
+},
+{
+"w": "rapidísimo.",
+"line": 48,
+"start": 408.871,
+"end": 409.351
+},
+{
+"w": "Fui",
+"line": 49,
+"start": 409.931,
+"end": 410.081
+},
+{
+"w": "a…",
+"line": 49,
+"start": 410.081,
+"end": 410.321
+},
+{
+"w": "pedir",
+"line": 49,
+"start": 410.321,
+"end": 411.161
+},
+{
+"w": "un",
+"line": 49,
+"start": 411.161,
+"end": 411.301
+},
+{
+"w": "préstamo.",
+"line": 49,
+"start": 411.301,
+"end": 411.681
+},
+{
+"w": "Me",
+"line": 49,
+"start": 412.121,
+"end": 412.281
+},
+{
+"w": "lo",
+"line": 49,
+"start": 412.281,
+"end": 412.361
+},
+{
+"w": "negaron.",
+"line": 49,
+"start": 412.361,
+"end": 412.701
+},
+{
+"w": "Por",
+"line": 49,
+"start": 413.261,
+"end": 413.381
+},
+{
+"w": "eso",
+"line": 49,
+"start": 413.381,
+"end": 413.501
+},
+{
+"w": "me",
+"line": 49,
+"start": 413.501,
+"end": 413.641
+},
+{
+"w": "dieron",
+"line": 49,
+"start": 413.641,
+"end": 413.781
+},
+{
+"w": "café,",
+"line": 49,
+"start": 413.781,
+"end": 414.061
+},
+{
+"w": "por",
+"line": 49,
+"start": 414.061,
+"end": 414.501
+},
+{
+"w": "pena.",
+"line": 49,
+"start": 414.501,
+"end": 414.701
+},
+{
+"w": "Ja.",
+"line": 50,
+"start": 415.281,
+"end": 415.911
+},
+{
+"w": "Normal.",
+"line": 50,
+"start": 415.911,
+"end": 416.551
+},
+{
+"w": "Con",
+"line": 50,
+"start": 416.991,
+"end": 417.291
+},
+{
+"w": "lo",
+"line": 50,
+"start": 417.291,
+"end": 417.431
+},
+{
+"w": "que",
+"line": 50,
+"start": 417.431,
+"end": 417.571
+},
+{
+"w": "te",
+"line": 50,
+"start": 417.571,
+"end": 417.731
+},
+{
+"w": "pago…",
+"line": 50,
+"start": 417.731,
+"end": 418.291
+},
+{
+"w": "Te",
+"line": 51,
+"start": 418.931,
+"end": 419.041
+},
+{
+"w": "salvas.",
+"line": 51,
+"start": 419.041,
+"end": 419.561
+},
+{
+"w": "Pero",
+"line": 51,
+"start": 419.921,
+"end": 420.141
+},
+{
+"w": "el",
+"line": 51,
+"start": 420.141,
+"end": 420.301
+},
+{
+"w": "lunes",
+"line": 51,
+"start": 420.301,
+"end": 420.641
+},
+{
+"w": "en",
+"line": 51,
+"start": 420.641,
+"end": 420.881
+},
+{
+"w": "la",
+"line": 51,
+"start": 420.881,
+"end": 420.961
+},
+{
+"w": "oficina",
+"line": 51,
+"start": 420.961,
+"end": 421.521
+},
+{
+"w": "ya",
+"line": 51,
+"start": 421.521,
+"end": 421.921
+},
+{
+"w": "hay",
+"line": 51,
+"start": 421.921,
+"end": 422.121
+},
+{
+"w": "un",
+"line": 51,
+"start": 422.121,
+"end": 422.221
+},
+{
+"w": "rumor:",
+"line": 51,
+"start": 422.221,
+"end": 422.521
+},
+{
+"w": "que",
+"line": 51,
+"start": 423.241,
+"end": 423.341
+},
+{
+"w": "estás",
+"line": 51,
+"start": 423.341,
+"end": 423.541
+},
+{
+"w": "tan",
+"line": 51,
+"start": 423.541,
+"end": 423.801
+},
+{
+"w": "endeudado",
+"line": 51,
+"start": 423.801,
+"end": 424.361
+},
+{
+"w": "que",
+"line": 51,
+"start": 424.361,
+"end": 424.501
+},
+{
+"w": "el",
+"line": 51,
+"start": 424.501,
+"end": 424.601
+},
+{
+"w": "banco",
+"line": 51,
+"start": 424.601,
+"end": 424.921
+},
+{
+"w": "te",
+"line": 51,
+"start": 424.921,
+"end": 425.361
+},
+{
+"w": "tiene",
+"line": 51,
+"start": 425.361,
+"end": 425.601
+},
+{
+"w": "en",
+"line": 51,
+"start": 425.601,
+"end": 425.721
+},
+{
+"w": "una",
+"line": 51,
+"start": 425.721,
+"end": 425.841
+},
+{
+"w": "sala",
+"line": 51,
+"start": 425.841,
+"end": 426.041
+},
+{
+"w": "especial.",
+"line": 51,
+"start": 426.041,
+"end": 426.501
+},
+{
+"w": "Y",
+"line": 51,
+"start": 427.061,
+"end": 427.141
+},
+{
+"w": "ese",
+"line": 51,
+"start": 427.141,
+"end": 427.301
+},
+{
+"w": "rumor,",
+"line": 51,
+"start": 427.301,
+"end": 427.701
+},
+{
+"w": "sin",
+"line": 51,
+"start": 427.941,
+"end": 428.321
+},
+{
+"w": "querer,",
+"line": 51,
+"start": 428.321,
+"end": 428.661
+},
+{
+"w": "es",
+"line": 51,
+"start": 429.161,
+"end": 429.281
+},
+{
+"w": "el",
+"line": 51,
+"start": 429.281,
+"end": 429.381
+},
+{
+"w": "mejor",
+"line": 51,
+"start": 429.381,
+"end": 429.621
+},
+{
+"w": "disfraz",
+"line": 51,
+"start": 429.621,
+"end": 430.041
+},
+{
+"w": "que",
+"line": 51,
+"start": 430.041,
+"end": 430.221
+},
+{
+"w": "has",
+"line": 51,
+"start": 430.221,
+"end": 430.361
+},
+{
+"w": "tenido.",
+"line": 51,
+"start": 430.361,
+"end": 430.561
+},
+{
+"w": "Un",
+"line": 52,
+"start": 432.881,
+"end": 433.011
+},
+{
+"w": "viernes",
+"line": 52,
+"start": 433.011,
+"end": 433.451
+},
+{
+"w": "Ramírez",
+"line": 52,
+"start": 433.451,
+"end": 433.951
+},
+{
+"w": "reúne",
+"line": 52,
+"start": 433.951,
+"end": 434.311
+},
+{
+"w": "a",
+"line": 52,
+"start": 434.311,
+"end": 434.371
+},
+{
+"w": "todos.",
+"line": 52,
+"start": 434.371,
+"end": 434.631
+},
+{
+"w": "Por",
+"line": 52,
+"start": 434.951,
+"end": 435.091
+},
+{
+"w": "primera",
+"line": 52,
+"start": 435.091,
+"end": 435.371
+},
+{
+"w": "vez",
+"line": 52,
+"start": 435.371,
+"end": 435.591
+},
+{
+"w": "no",
+"line": 52,
+"start": 435.591,
+"end": 435.751
+},
+{
+"w": "grita.",
+"line": 52,
+"start": 435.751,
+"end": 436.031
+},
+{
+"w": "La",
+"line": 53,
+"start": 436.591,
+"end": 436.741
+},
+{
+"w": "empresa",
+"line": 53,
+"start": 436.741,
+"end": 437.181
+},
+{
+"w": "tiene",
+"line": 53,
+"start": 437.181,
+"end": 437.761
+},
+{
+"w": "problemas.",
+"line": 53,
+"start": 437.761,
+"end": 438.641
+},
+{
+"w": "Si",
+"line": 53,
+"start": 439.041,
+"end": 439.241
+},
+{
+"w": "nadie",
+"line": 53,
+"start": 439.241,
+"end": 439.721
+},
+{
+"w": "la",
+"line": 53,
+"start": 439.721,
+"end": 439.941
+},
+{
+"w": "compra…",
+"line": 53,
+"start": 439.941,
+"end": 440.421
+},
+{
+"w": "el",
+"line": 53,
+"start": 440.961,
+"end": 441.101
+},
+{
+"w": "próximo",
+"line": 53,
+"start": 441.101,
+"end": 441.581
+},
+{
+"w": "mes",
+"line": 53,
+"start": 441.581,
+"end": 442.161
+},
+{
+"w": "cerramos.",
+"line": 53,
+"start": 442.161,
+"end": 442.981
+},
+{
+"w": "Todos.",
+"line": 53,
+"start": 443.541,
+"end": 443.881
+},
+{
+"w": "Ochenta",
+"line": 54,
+"start": 444.791,
+"end": 445.201
+},
+{
+"w": "personas.",
+"line": 54,
+"start": 445.201,
+"end": 445.681
+},
+{
+"w": "Ochenta",
+"line": 54,
+"start": 446.101,
+"end": 446.761
+},
+{
+"w": "familias.",
+"line": 54,
+"start": 446.761,
+"end": 447.881
+},
+{
+"w": "Daniela.",
+"line": 54,
+"start": 447.941,
+"end": 448.781
+},
+{
+"w": "Tú.",
+"line": 54,
+"start": 449.141,
+"end": 449.421
+},
+{
+"w": "Y",
+"line": 54,
+"start": 449.421,
+"end": 450.201
+},
+{
+"w": "sí…",
+"line": 54,
+"start": 450.201,
+"end": 450.401
+},
+{
+"w": "también",
+"line": 54,
+"start": 450.401,
+"end": 451.141
+},
+{
+"w": "Ramírez.",
+"line": 54,
+"start": 451.141,
+"end": 451.661
+},
+{
+"w": "Esa",
+"line": 54,
+"start": 452.261,
+"end": 452.481
+},
+{
+"w": "noche",
+"line": 54,
+"start": 452.481,
+"end": 452.641
+},
+{
+"w": "vuelves",
+"line": 54,
+"start": 452.641,
+"end": 453.001
+},
+{
+"w": "a",
+"line": 54,
+"start": 453.001,
+"end": 453.081
+},
+{
+"w": "mirar",
+"line": 54,
+"start": 453.081,
+"end": 453.321
+},
+{
+"w": "el",
+"line": 54,
+"start": 453.321,
+"end": 453.421
+},
+{
+"w": "techo,",
+"line": 54,
+"start": 453.421,
+"end": 453.781
+},
+{
+"w": "como",
+"line": 54,
+"start": 453.781,
+"end": 454.301
+},
+{
+"w": "el",
+"line": 54,
+"start": 454.301,
+"end": 454.421
+},
+{
+"w": "día",
+"line": 54,
+"start": 454.421,
+"end": 454.541
+},
+{
+"w": "que",
+"line": 54,
+"start": 454.541,
+"end": 454.681
+},
+{
+"w": "ganaste.",
+"line": 54,
+"start": 454.681,
+"end": 455.121
+},
+{
+"w": "Y",
+"line": 54,
+"start": 455.121,
+"end": 455.801
+},
+{
+"w": "haces",
+"line": 54,
+"start": 455.801,
+"end": 455.961
+},
+{
+"w": "la",
+"line": 54,
+"start": 455.961,
+"end": 456.061
+},
+{
+"w": "llamada",
+"line": 54,
+"start": 456.061,
+"end": 456.421
+},
+{
+"w": "más",
+"line": 54,
+"start": 456.421,
+"end": 456.541
+},
+{
+"w": "grande",
+"line": 54,
+"start": 456.541,
+"end": 456.841
+},
+{
+"w": "de",
+"line": 54,
+"start": 456.841,
+"end": 457.001
+},
+{
+"w": "tu",
+"line": 54,
+"start": 457.001,
+"end": 457.101
+},
+{
+"w": "vida.",
+"line": 54,
+"start": 457.101,
+"end": 457.321
+},
+{
+"w": "¿Quieres",
+"line": 55,
+"start": 457.901,
+"end": 458.291
+},
+{
+"w": "comprar…",
+"line": 55,
+"start": 458.291,
+"end": 458.811
+},
+{
+"w": "el",
+"line": 55,
+"start": 458.811,
+"end": 459.851
+},
+{
+"w": "call",
+"line": 55,
+"start": 459.851,
+"end": 460.071
+},
+{
+"w": "center",
+"line": 55,
+"start": 460.071,
+"end": 460.611
+},
+{
+"w": "donde",
+"line": 55,
+"start": 460.611,
+"end": 460.971
+},
+{
+"w": "trabajas?",
+"line": 55,
+"start": 460.971,
+"end": 461.911
+},
+{
+"w": "Con",
+"line": 56,
+"start": 462.751,
+"end": 462.901
+},
+{
+"w": "una",
+"line": 56,
+"start": 462.901,
+"end": 463.021
+},
+{
+"w": "condición.",
+"line": 56,
+"start": 463.021,
+"end": 463.561
+},
+{
+"w": "Nadie",
+"line": 56,
+"start": 463.561,
+"end": 464.461
+},
+{
+"w": "se",
+"line": 56,
+"start": 464.461,
+"end": 464.641
+},
+{
+"w": "queda",
+"line": 56,
+"start": 464.641,
+"end": 464.841
+},
+{
+"w": "sin",
+"line": 56,
+"start": 464.841,
+"end": 464.981
+},
+{
+"w": "trabajo.",
+"line": 56,
+"start": 464.981,
+"end": 465.381
+},
+{
+"w": "Y",
+"line": 56,
+"start": 465.381,
+"end": 466.041
+},
+{
+"w": "nadie",
+"line": 56,
+"start": 466.041,
+"end": 466.221
+},
+{
+"w": "sabe",
+"line": 56,
+"start": 466.221,
+"end": 466.561
+},
+{
+"w": "que",
+"line": 56,
+"start": 466.561,
+"end": 467.181
+},
+{
+"w": "fui",
+"line": 56,
+"start": 467.181,
+"end": 467.341
+},
+{
+"w": "yo.",
+"line": 56,
+"start": 467.341,
+"end": 467.541
+},
+{
+"w": "Tres",
+"line": 57,
+"start": 468.121,
+"end": 468.331
+},
+{
+"w": "semanas",
+"line": 57,
+"start": 468.331,
+"end": 468.611
+},
+{
+"w": "después",
+"line": 57,
+"start": 468.611,
+"end": 469.011
+},
+{
+"w": "llega",
+"line": 57,
+"start": 469.011,
+"end": 469.431
+},
+{
+"w": "el",
+"line": 57,
+"start": 469.431,
+"end": 469.571
+},
+{
+"w": "anuncio:",
+"line": 57,
+"start": 469.571,
+"end": 469.951
+},
+{
+"w": "un",
+"line": 57,
+"start": 470.491,
+"end": 470.611
+},
+{
+"w": "grupo",
+"line": 57,
+"start": 470.611,
+"end": 470.791
+},
+{
+"w": "inversionista",
+"line": 57,
+"start": 470.791,
+"end": 471.451
+},
+{
+"w": "compró",
+"line": 57,
+"start": 471.451,
+"end": 471.731
+},
+{
+"w": "la",
+"line": 57,
+"start": 471.731,
+"end": 471.831
+},
+{
+"w": "empresa.",
+"line": 57,
+"start": 471.831,
+"end": 472.151
+},
+{
+"w": "Nadie",
+"line": 57,
+"start": 472.671,
+"end": 472.891
+},
+{
+"w": "será",
+"line": 57,
+"start": 472.891,
+"end": 473.091
+},
+{
+"w": "despedido.",
+"line": 57,
+"start": 473.091,
+"end": 473.631
+},
+{
+"w": "Y",
+"line": 57,
+"start": 473.631,
+"end": 474.411
+},
+{
+"w": "los",
+"line": 57,
+"start": 474.411,
+"end": 474.551
+},
+{
+"w": "nuevos",
+"line": 57,
+"start": 474.551,
+"end": 474.731
+},
+{
+"w": "dueños",
+"line": 57,
+"start": 474.731,
+"end": 475.211
+},
+{
+"w": "piden",
+"line": 57,
+"start": 475.211,
+"end": 475.831
+},
+{
+"w": "dos",
+"line": 57,
+"start": 475.831,
+"end": 476.031
+},
+{
+"w": "cosas:",
+"line": 57,
+"start": 476.031,
+"end": 476.371
+},
+{
+"w": "aumento",
+"line": 57,
+"start": 477.131,
+"end": 477.491
+},
+{
+"w": "de",
+"line": 57,
+"start": 477.491,
+"end": 477.731
+},
+{
+"w": "sueldo",
+"line": 57,
+"start": 477.731,
+"end": 478.111
+},
+{
+"w": "para",
+"line": 57,
+"start": 478.111,
+"end": 478.291
+},
+{
+"w": "los",
+"line": 57,
+"start": 478.291,
+"end": 478.431
+},
+{
+"w": "operadores…",
+"line": 57,
+"start": 478.431,
+"end": 478.931
+},
+{
+"w": "y",
+"line": 57,
+"start": 479.691,
+"end": 479.971
+},
+{
+"w": "que",
+"line": 57,
+"start": 479.971,
+"end": 480.091
+},
+{
+"w": "los",
+"line": 57,
+"start": 480.091,
+"end": 480.231
+},
+{
+"w": "jefes",
+"line": 57,
+"start": 480.231,
+"end": 480.611
+},
+{
+"w": "dejen",
+"line": 57,
+"start": 480.611,
+"end": 480.811
+},
+{
+"w": "de",
+"line": 57,
+"start": 480.811,
+"end": 480.911
+},
+{
+"w": "gritar.",
+"line": 57,
+"start": 480.911,
+"end": 481.191
+},
+{
+"w": "Bueno…",
+"line": 58,
+"start": 481.741,
+"end": 482.311
+},
+{
+"w": "señores…",
+"line": 58,
+"start": 482.711,
+"end": 483.491
+},
+{
+"w": "¿alguien",
+"line": 58,
+"start": 483.831,
+"end": 484.251
+},
+{
+"w": "quiere…",
+"line": 58,
+"start": 484.251,
+"end": 484.731
+},
+{
+"w": "un",
+"line": 58,
+"start": 484.731,
+"end": 485.231
+},
+{
+"w": "cafecito?",
+"line": 58,
+"start": 485.231,
+"end": 485.851
+},
+{
+"w": "Y",
+"line": 59,
+"start": 486.781,
+"end": 486.911
+},
+{
+"w": "tú,",
+"line": 59,
+"start": 486.911,
+"end": 487.131
+},
+{
+"w": "desde",
+"line": 59,
+"start": 487.391,
+"end": 487.551
+},
+{
+"w": "tu",
+"line": 59,
+"start": 487.551,
+"end": 487.731
+},
+{
+"w": "cubículo,",
+"line": 59,
+"start": 487.731,
+"end": 488.171
+},
+{
+"w": "contestas",
+"line": 59,
+"start": 488.411,
+"end": 488.831
+},
+{
+"w": "la",
+"line": 59,
+"start": 488.831,
+"end": 488.911
+},
+{
+"w": "siguiente",
+"line": 59,
+"start": 488.911,
+"end": 489.191
+},
+{
+"w": "llamada",
+"line": 59,
+"start": 489.191,
+"end": 489.731
+},
+{
+"w": "con",
+"line": 59,
+"start": 489.731,
+"end": 489.871
+},
+{
+"w": "la",
+"line": 59,
+"start": 489.871,
+"end": 489.991
+},
+{
+"w": "mejor",
+"line": 59,
+"start": 489.991,
+"end": 490.251
+},
+{
+"w": "voz",
+"line": 59,
+"start": 490.251,
+"end": 490.491
+},
+{
+"w": "de",
+"line": 59,
+"start": 490.491,
+"end": 490.611
+},
+{
+"w": "tu",
+"line": 59,
+"start": 490.611,
+"end": 490.711
+},
+{
+"w": "vida.",
+"line": 59,
+"start": 490.711,
+"end": 490.951
+},
+{
+"w": "Un",
+"line": 60,
+"start": 493.211,
+"end": 493.361
+},
+{
+"w": "día",
+"line": 60,
+"start": 493.361,
+"end": 493.521
+},
+{
+"w": "Daniela",
+"line": 60,
+"start": 493.521,
+"end": 493.921
+},
+{
+"w": "viene",
+"line": 60,
+"start": 493.921,
+"end": 494.001
+},
+{
+"w": "a",
+"line": 60,
+"start": 494.001,
+"end": 494.121
+},
+{
+"w": "tu",
+"line": 60,
+"start": 494.121,
+"end": 494.201
+},
+{
+"w": "cuarto",
+"line": 60,
+"start": 494.201,
+"end": 494.501
+},
+{
+"w": "y",
+"line": 60,
+"start": 494.501,
+"end": 495.361
+},
+{
+"w": "ve",
+"line": 60,
+"start": 495.361,
+"end": 495.461
+},
+{
+"w": "un",
+"line": 60,
+"start": 495.461,
+"end": 495.601
+},
+{
+"w": "sobre",
+"line": 60,
+"start": 495.601,
+"end": 495.781
+},
+{
+"w": "del",
+"line": 60,
+"start": 495.781,
+"end": 495.961
+},
+{
+"w": "banco",
+"line": 60,
+"start": 495.961,
+"end": 496.261
+},
+{
+"w": "encima",
+"line": 60,
+"start": 496.261,
+"end": 496.561
+},
+{
+"w": "de",
+"line": 60,
+"start": 496.561,
+"end": 496.681
+},
+{
+"w": "la",
+"line": 60,
+"start": 496.681,
+"end": 496.781
+},
+{
+"w": "mesa.",
+"line": 60,
+"start": 496.781,
+"end": 497.021
+},
+{
+"w": "Tú",
+"line": 60,
+"start": 497.661,
+"end": 497.701
+},
+{
+"w": "lo",
+"line": 60,
+"start": 497.661,
+"end": 497.781
+},
+{
+"w": "dejaste",
+"line": 60,
+"start": 497.781,
+"end": 498.061
+},
+{
+"w": "ahí.",
+"line": 60,
+"start": 498.061,
+"end": 498.261
+},
+{
+"w": "Por",
+"line": 60,
+"start": 498.721,
+"end": 498.881
+},
+{
+"w": "descuido.",
+"line": 60,
+"start": 498.881,
+"end": 499.341
+},
+{
+"w": "O",
+"line": 60,
+"start": 499.341,
+"end": 500.281
+},
+{
+"w": "tal",
+"line": 60,
+"start": 500.281,
+"end": 500.401
+},
+{
+"w": "vez",
+"line": 60,
+"start": 500.401,
+"end": 500.561
+},
+{
+"w": "no",
+"line": 60,
+"start": 500.561,
+"end": 500.661
+},
+{
+"w": "tanto.",
+"line": 60,
+"start": 500.661,
+"end": 500.881
+},
+{
+"w": "Aquí",
+"line": 61,
+"start": 501.551,
+"end": 501.821
+},
+{
+"w": "dice…",
+"line": 61,
+"start": 501.821,
+"end": 502.261
+},
+{
+"w": "que",
+"line": 61,
+"start": 502.261,
+"end": 502.941
+},
+{
+"w": "eres",
+"line": 61,
+"start": 502.941,
+"end": 503.201
+},
+{
+"w": "el",
+"line": 61,
+"start": 503.201,
+"end": 503.381
+},
+{
+"w": "dueño…",
+"line": 61,
+"start": 503.381,
+"end": 504.141
+},
+{
+"w": "de",
+"line": 61,
+"start": 504.141,
+"end": 504.421
+},
+{
+"w": "donde",
+"line": 61,
+"start": 504.421,
+"end": 504.641
+},
+{
+"w": "trabajamos.",
+"line": 61,
+"start": 504.641,
+"end": 505.421
+},
+{
+"w": "Ajá.",
+"line": 62,
+"start": 506.081,
+"end": 506.371
+},
+{
+"w": "Y",
+"line": 63,
+"start": 507.031,
+"end": 507.181
+},
+{
+"w": "vives…",
+"line": 63,
+"start": 507.181,
+"end": 507.561
+},
+{
+"w": "en",
+"line": 63,
+"start": 507.561,
+"end": 507.961
+},
+{
+"w": "un",
+"line": 63,
+"start": 507.961,
+"end": 508.101
+},
+{
+"w": "cuarto…",
+"line": 63,
+"start": 508.101,
+"end": 508.401
+},
+{
+"w": "sin",
+"line": 63,
+"start": 508.401,
+"end": 509.261
+},
+{
+"w": "cama.",
+"line": 63,
+"start": 509.261,
+"end": 509.581
+},
+{
+"w": "Tengo",
+"line": 64,
+"start": 510.311,
+"end": 510.481
+},
+{
+"w": "colchón.",
+"line": 64,
+"start": 510.481,
+"end": 510.901
+},
+{
+"w": "Le",
+"line": 65,
+"start": 511.491,
+"end": 511.641
+},
+{
+"w": "cuentas",
+"line": 65,
+"start": 511.641,
+"end": 512.141
+},
+{
+"w": "todo.",
+"line": 65,
+"start": 512.141,
+"end": 512.361
+},
+{
+"w": "El",
+"line": 65,
+"start": 512.841,
+"end": 512.941
+},
+{
+"w": "boleto,",
+"line": 65,
+"start": 512.941,
+"end": 513.401
+},
+{
+"w": "las",
+"line": 65,
+"start": 513.481,
+"end": 513.561
+},
+{
+"w": "reglas,",
+"line": 65,
+"start": 513.561,
+"end": 514.061
+},
+{
+"w": "la",
+"line": 65,
+"start": 514.261,
+"end": 514.321
+},
+{
+"w": "casa",
+"line": 65,
+"start": 514.321,
+"end": 514.541
+},
+{
+"w": "de",
+"line": 65,
+"start": 514.541,
+"end": 514.681
+},
+{
+"w": "tu",
+"line": 65,
+"start": 514.681,
+"end": 514.801
+},
+{
+"w": "mamá,",
+"line": 65,
+"start": 514.801,
+"end": 515.281
+},
+{
+"w": "el",
+"line": 65,
+"start": 515.401,
+"end": 515.441
+},
+{
+"w": "comedor",
+"line": 65,
+"start": 515.421,
+"end": 515.981
+},
+{
+"w": "de",
+"line": 65,
+"start": 515.981,
+"end": 516.101
+},
+{
+"w": "Doña",
+"line": 65,
+"start": 516.101,
+"end": 516.321
+},
+{
+"w": "Rosa.",
+"line": 65,
+"start": 516.321,
+"end": 516.641
+},
+{
+"w": "Ella",
+"line": 65,
+"start": 516.981,
+"end": 517.081
+},
+{
+"w": "no",
+"line": 65,
+"start": 517.081,
+"end": 517.241
+},
+{
+"w": "dice",
+"line": 65,
+"start": 517.241,
+"end": 517.421
+},
+{
+"w": "nada",
+"line": 65,
+"start": 517.421,
+"end": 517.681
+},
+{
+"w": "por",
+"line": 65,
+"start": 517.681,
+"end": 517.961
+},
+{
+"w": "un",
+"line": 65,
+"start": 517.961,
+"end": 518.081
+},
+{
+"w": "rato",
+"line": 65,
+"start": 518.081,
+"end": 518.341
+},
+{
+"w": "largo.",
+"line": 65,
+"start": 518.341,
+"end": 518.641
+},
+{
+"w": "Y",
+"line": 65,
+"start": 518.641,
+"end": 519.061
+},
+{
+"w": "después",
+"line": 65,
+"start": 519.061,
+"end": 519.301
+},
+{
+"w": "pregunta",
+"line": 65,
+"start": 519.301,
+"end": 519.961
+},
+{
+"w": "lo",
+"line": 65,
+"start": 519.961,
+"end": 520.321
+},
+{
+"w": "único",
+"line": 65,
+"start": 520.321,
+"end": 520.661
+},
+{
+"w": "que",
+"line": 65,
+"start": 520.661,
+"end": 520.881
+},
+{
+"w": "importa:",
+"line": 65,
+"start": 520.881,
+"end": 521.101
+},
+{
+"w": "¿Y",
+"line": 66,
+"start": 521.741,
+"end": 521.871
+},
+{
+"w": "por",
+"line": 66,
+"start": 521.871,
+"end": 522.051
+},
+{
+"w": "qué",
+"line": 66,
+"start": 522.051,
+"end": 522.191
+},
+{
+"w": "sigues",
+"line": 66,
+"start": 522.191,
+"end": 522.551
+},
+{
+"w": "tomando",
+"line": 66,
+"start": 522.551,
+"end": 522.911
+},
+{
+"w": "el",
+"line": 66,
+"start": 522.911,
+"end": 523.011
+},
+{
+"w": "bus?",
+"line": 66,
+"start": 523.011,
+"end": 523.191
+},
+{
+"w": "Porque",
+"line": 67,
+"start": 523.901,
+"end": 524.071
+},
+{
+"w": "en",
+"line": 67,
+"start": 524.071,
+"end": 524.191
+},
+{
+"w": "ese",
+"line": 67,
+"start": 524.191,
+"end": 524.311
+},
+{
+"w": "bus",
+"line": 67,
+"start": 524.311,
+"end": 524.471
+},
+{
+"w": "vas",
+"line": 67,
+"start": 524.471,
+"end": 524.651
+},
+{
+"w": "tú.",
+"line": 67,
+"start": 524.651,
+"end": 524.791
+},
+{
+"w": "Te",
+"line": 68,
+"start": 525.371,
+"end": 525.461
+},
+{
+"w": "pega",
+"line": 68,
+"start": 525.461,
+"end": 525.621
+},
+{
+"w": "en",
+"line": 68,
+"start": 525.621,
+"end": 525.721
+},
+{
+"w": "el",
+"line": 68,
+"start": 525.721,
+"end": 525.801
+},
+{
+"w": "brazo.",
+"line": 68,
+"start": 525.801,
+"end": 526.161
+},
+{
+"w": "Pero",
+"line": 68,
+"start": 526.161,
+"end": 526.701
+},
+{
+"w": "se",
+"line": 68,
+"start": 526.701,
+"end": 526.841
+},
+{
+"w": "queda.",
+"line": 68,
+"start": 526.841,
+"end": 527.061
+},
+{
+"w": "Se",
+"line": 69,
+"start": 529.451,
+"end": 529.601
+},
+{
+"w": "cumple",
+"line": 69,
+"start": 529.601,
+"end": 529.881
+},
+{
+"w": "un",
+"line": 69,
+"start": 529.881,
+"end": 529.981
+},
+{
+"w": "año.",
+"line": 69,
+"start": 529.981,
+"end": 530.181
+},
+{
+"w": "La",
+"line": 69,
+"start": 530.761,
+"end": 530.861
+},
+{
+"w": "regla",
+"line": 69,
+"start": 530.861,
+"end": 531.121
+},
+{
+"w": "uno",
+"line": 69,
+"start": 531.121,
+"end": 531.341
+},
+{
+"w": "ya",
+"line": 69,
+"start": 531.341,
+"end": 531.681
+},
+{
+"w": "no",
+"line": 69,
+"start": 531.681,
+"end": 531.781
+},
+{
+"w": "existe.",
+"line": 69,
+"start": 531.781,
+"end": 532.161
+},
+{
+"w": "Podrías",
+"line": 69,
+"start": 532.661,
+"end": 533.101
+},
+{
+"w": "comprarte",
+"line": 69,
+"start": 533.101,
+"end": 533.481
+},
+{
+"w": "la",
+"line": 69,
+"start": 533.481,
+"end": 533.601
+},
+{
+"w": "casa,",
+"line": 69,
+"start": 533.601,
+"end": 533.861
+},
+{
+"w": "el",
+"line": 69,
+"start": 534.121,
+"end": 534.161
+},
+{
+"w": "carro,",
+"line": 69,
+"start": 534.161,
+"end": 534.441
+},
+{
+"w": "el",
+"line": 69,
+"start": 534.661,
+"end": 534.701
+},
+{
+"w": "reloj.",
+"line": 69,
+"start": 534.701,
+"end": 535.261
+},
+{
+"w": "Podrías",
+"line": 69,
+"start": 535.501,
+"end": 535.841
+},
+{
+"w": "subir",
+"line": 69,
+"start": 535.841,
+"end": 536.101
+},
+{
+"w": "la",
+"line": 69,
+"start": 536.101,
+"end": 536.341
+},
+{
+"w": "foto",
+"line": 69,
+"start": 536.341,
+"end": 536.621
+},
+{
+"w": "que",
+"line": 69,
+"start": 536.621,
+"end": 536.841
+},
+{
+"w": "Kevin",
+"line": 69,
+"start": 536.841,
+"end": 537.101
+},
+{
+"w": "lleva",
+"line": 69,
+"start": 537.101,
+"end": 537.381
+},
+{
+"w": "toda",
+"line": 69,
+"start": 537.381,
+"end": 537.621
+},
+{
+"w": "la",
+"line": 69,
+"start": 537.621,
+"end": 537.781
+},
+{
+"w": "vida",
+"line": 69,
+"start": 537.781,
+"end": 538.001
+},
+{
+"w": "intentando",
+"line": 69,
+"start": 538.001,
+"end": 538.481
+},
+{
+"w": "tomarse.",
+"line": 69,
+"start": 538.481,
+"end": 538.961
+},
+{
+"w": "Pero",
+"line": 69,
+"start": 539.321,
+"end": 539.461
+},
+{
+"w": "en",
+"line": 69,
+"start": 539.461,
+"end": 539.581
+},
+{
+"w": "lugar",
+"line": 69,
+"start": 539.581,
+"end": 539.821
+},
+{
+"w": "de",
+"line": 69,
+"start": 539.821,
+"end": 540.041
+},
+{
+"w": "eso,",
+"line": 69,
+"start": 540.041,
+"end": 540.321
+},
+{
+"w": "haces",
+"line": 69,
+"start": 540.321,
+"end": 540.821
+},
+{
+"w": "una",
+"line": 69,
+"start": 540.821,
+"end": 541.041
+},
+{
+"w": "sola",
+"line": 69,
+"start": 541.041,
+"end": 541.341
+},
+{
+"w": "cosa",
+"line": 69,
+"start": 541.341,
+"end": 541.641
+},
+{
+"w": "grande.",
+"line": 69,
+"start": 541.641,
+"end": 542.061
+},
+{
+"w": "Llevas",
+"line": 69,
+"start": 542.661,
+"end": 542.961
+},
+{
+"w": "a",
+"line": 69,
+"start": 542.961,
+"end": 543.121
+},
+{
+"w": "Daniela",
+"line": 69,
+"start": 543.121,
+"end": 543.661
+},
+{
+"w": "a",
+"line": 69,
+"start": 543.661,
+"end": 543.801
+},
+{
+"w": "ver",
+"line": 69,
+"start": 543.801,
+"end": 543.921
+},
+{
+"w": "el",
+"line": 69,
+"start": 543.921,
+"end": 544.041
+},
+{
+"w": "mar.",
+"line": 69,
+"start": 544.041,
+"end": 544.181
+},
+{
+"w": "Ya",
+"line": 70,
+"start": 544.751,
+"end": 544.941
+},
+{
+"w": "te",
+"line": 70,
+"start": 544.941,
+"end": 545.081
+},
+{
+"w": "puedes",
+"line": 70,
+"start": 545.081,
+"end": 545.301
+},
+{
+"w": "comprar",
+"line": 70,
+"start": 545.301,
+"end": 545.601
+},
+{
+"w": "lo",
+"line": 70,
+"start": 545.601,
+"end": 545.781
+},
+{
+"w": "que",
+"line": 70,
+"start": 545.781,
+"end": 545.901
+},
+{
+"w": "quieras,",
+"line": 70,
+"start": 545.901,
+"end": 546.361
+},
+{
+"w": "¿no?",
+"line": 70,
+"start": 546.421,
+"end": 546.521
+},
+{
+"w": "Sí.",
+"line": 71,
+"start": 547.171,
+"end": 547.341
+},
+{
+"w": "¿Y",
+"line": 72,
+"start": 547.981,
+"end": 548.131
+},
+{
+"w": "qué",
+"line": 72,
+"start": 548.131,
+"end": 548.271
+},
+{
+"w": "te",
+"line": 72,
+"start": 548.271,
+"end": 548.391
+},
+{
+"w": "vas",
+"line": 72,
+"start": 548.391,
+"end": 548.551
+},
+{
+"w": "a",
+"line": 72,
+"start": 548.551,
+"end": 548.651
+},
+{
+"w": "comprar?",
+"line": 72,
+"start": 548.651,
+"end": 548.931
+},
+{
+"w": "Lo",
+"line": 73,
+"start": 549.621,
+"end": 549.791
+},
+{
+"w": "piensas.",
+"line": 73,
+"start": 549.791,
+"end": 550.411
+},
+{
+"w": "Piensas",
+"line": 73,
+"start": 550.791,
+"end": 551.591
+},
+{
+"w": "en",
+"line": 73,
+"start": 551.591,
+"end": 551.791
+},
+{
+"w": "tu",
+"line": 73,
+"start": 551.791,
+"end": 551.911
+},
+{
+"w": "mamá",
+"line": 73,
+"start": 551.911,
+"end": 552.391
+},
+{
+"w": "sirviendo",
+"line": 73,
+"start": 552.391,
+"end": 552.851
+},
+{
+"w": "arroz",
+"line": 73,
+"start": 552.851,
+"end": 553.111
+},
+{
+"w": "normal.",
+"line": 73,
+"start": 553.111,
+"end": 553.431
+},
+{
+"w": "En",
+"line": 73,
+"start": 553.971,
+"end": 554.051
+},
+{
+"w": "Doña",
+"line": 73,
+"start": 554.051,
+"end": 554.271
+},
+{
+"w": "Rosa",
+"line": 73,
+"start": 554.271,
+"end": 554.611
+},
+{
+"w": "regalando",
+"line": 73,
+"start": 554.611,
+"end": 555.411
+},
+{
+"w": "jugo.",
+"line": 73,
+"start": 555.411,
+"end": 556.131
+},
+{
+"w": "En",
+"line": 73,
+"start": 556.231,
+"end": 556.331
+},
+{
+"w": "Ramírez",
+"line": 73,
+"start": 556.331,
+"end": 556.671
+},
+{
+"w": "preguntando",
+"line": 73,
+"start": 556.671,
+"end": 557.211
+},
+{
+"w": "si",
+"line": 73,
+"start": 557.211,
+"end": 557.351
+},
+{
+"w": "alguien",
+"line": 73,
+"start": 557.351,
+"end": 557.611
+},
+{
+"w": "quiere",
+"line": 73,
+"start": 557.611,
+"end": 557.851
+},
+{
+"w": "café.",
+"line": 73,
+"start": 557.851,
+"end": 558.091
+},
+{
+"w": "Una",
+"line": 74,
+"start": 558.711,
+"end": 558.881
+},
+{
+"w": "cama.",
+"line": 74,
+"start": 558.881,
+"end": 559.081
+},
+{
+"w": "Porque",
+"line": 75,
+"start": 559.701,
+"end": 559.931
+},
+{
+"w": "al",
+"line": 75,
+"start": 559.931,
+"end": 560.031
+},
+{
+"w": "final",
+"line": 75,
+"start": 560.031,
+"end": 560.271
+},
+{
+"w": "descubriste",
+"line": 75,
+"start": 560.271,
+"end": 560.931
+},
+{
+"w": "algo",
+"line": 75,
+"start": 560.931,
+"end": 561.191
+},
+{
+"w": "que",
+"line": 75,
+"start": 561.191,
+"end": 561.371
+},
+{
+"w": "casi",
+"line": 75,
+"start": 561.371,
+"end": 561.571
+},
+{
+"w": "nadie",
+"line": 75,
+"start": 561.571,
+"end": 561.831
+},
+{
+"w": "descubre:",
+"line": 75,
+"start": 561.831,
+"end": 562.411
+},
+{
+"w": "el",
+"line": 75,
+"start": 562.831,
+"end": 562.931
+},
+{
+"w": "dinero",
+"line": 75,
+"start": 562.931,
+"end": 563.211
+},
+{
+"w": "no",
+"line": 75,
+"start": 563.211,
+"end": 563.431
+},
+{
+"w": "te",
+"line": 75,
+"start": 563.431,
+"end": 563.551
+},
+{
+"w": "cambió",
+"line": 75,
+"start": 563.551,
+"end": 563.971
+},
+{
+"w": "la",
+"line": 75,
+"start": 563.971,
+"end": 564.091
+},
+{
+"w": "vida.",
+"line": 75,
+"start": 564.091,
+"end": 564.371
+},
+{
+"w": "Te",
+"line": 75,
+"start": 564.731,
+"end": 565.011
+},
+{
+"w": "cambió",
+"line": 75,
+"start": 565.011,
+"end": 565.391
+},
+{
+"w": "el",
+"line": 75,
+"start": 565.391,
+"end": 565.451
+},
+{
+"w": "miedo.",
+"line": 75,
+"start": 565.451,
+"end": 565.791
+},
+{
+"w": "Y",
+"line": 75,
+"start": 565.791,
+"end": 566.571
+},
+{
+"w": "sin",
+"line": 75,
+"start": 566.571,
+"end": 566.711
+},
+{
+"w": "miedo,",
+"line": 75,
+"start": 566.711,
+"end": 567.151
+},
+{
+"w": "la",
+"line": 75,
+"start": 567.151,
+"end": 567.671
+},
+{
+"w": "misma",
+"line": 75,
+"start": 567.671,
+"end": 568.071
+},
+{
+"w": "vida",
+"line": 75,
+"start": 568.071,
+"end": 568.371
+},
+{
+"w": "de",
+"line": 75,
+"start": 568.371,
+"end": 568.551
+},
+{
+"w": "siempre…",
+"line": 75,
+"start": 568.551,
+"end": 568.971
+},
+{
+"w": "se",
+"line": 75,
+"start": 569.151,
+"end": 569.471
+},
+{
+"w": "ve",
+"line": 75,
+"start": 569.471,
+"end": 569.651
+},
+{
+"w": "completamente",
+"line": 75,
+"start": 569.651,
+"end": 570.731
+},
+{
+"w": "distinta.",
+"line": 75,
+"start": 570.731,
+"end": 571.491
+},
+{
+"w": "Y",
+"line": 76,
+"start": 573.741,
+"end": 573.871
+},
+{
+"w": "tú…",
+"line": 76,
+"start": 573.871,
+"end": 574.091
+},
+{
+"w": "si",
+"line": 76,
+"start": 574.671,
+"end": 574.851
+},
+{
+"w": "te",
+"line": 76,
+"start": 574.851,
+"end": 574.971
+},
+{
+"w": "hicieras",
+"line": 76,
+"start": 574.971,
+"end": 575.391
+},
+{
+"w": "millonario",
+"line": 76,
+"start": 575.391,
+"end": 575.791
+},
+{
+"w": "mañana,",
+"line": 76,
+"start": 575.791,
+"end": 576.131
+},
+{
+"w": "¿lo",
+"line": 76,
+"start": 576.711,
+"end": 576.791
+},
+{
+"w": "ocultarías",
+"line": 76,
+"start": 576.791,
+"end": 577.431
+},
+{
+"w": "o",
+"line": 76,
+"start": 577.431,
+"end": 578.051
+},
+{
+"w": "se",
+"line": 76,
+"start": 578.051,
+"end": 578.171
+},
+{
+"w": "lo",
+"line": 76,
+"start": 578.171,
+"end": 578.271
+},
+{
+"w": "contarías",
+"line": 76,
+"start": 578.271,
+"end": 578.671
+},
+{
+"w": "a",
+"line": 76,
+"start": 578.671,
+"end": 578.771
+},
+{
+"w": "todos?",
+"line": 76,
+"start": 578.771,
+"end": 579.011
+},
+{
+"w": "Déjalo",
+"line": 76,
+"start": 579.751,
+"end": 580.071
+},
+{
+"w": "en",
+"line": 76,
+"start": 580.071,
+"end": 580.131
+},
+{
+"w": "los",
+"line": 76,
+"start": 580.131,
+"end": 580.211
+},
+{
+"w": "comentarios.",
+"line": 76,
+"start": 580.211,
+"end": 580.711
+},
+{
+"w": "Y",
+"line": 76,
+"start": 580.711,
+"end": 581.431
+},
+{
+"w": "si",
+"line": 76,
+"start": 581.431,
+"end": 581.511
+},
+{
+"w": "te",
+"line": 76,
+"start": 581.511,
+"end": 581.611
+},
+{
+"w": "gustó,",
+"line": 76,
+"start": 581.611,
+"end": 582.051
+},
+{
+"w": "suscríbete…",
+"line": 76,
+"start": 582.051,
+"end": 582.991
+},
+{
+"w": "que",
+"line": 76,
+"start": 583.891,
+"end": 584.031
+},
+{
+"w": "es",
+"line": 76,
+"start": 584.031,
+"end": 584.171
+},
+{
+"w": "gratis.",
+"line": 76,
+"start": 584.171,
+"end": 584.671
+},
+{
+"w": "Eso",
+"line": 76,
+"start": 585.151,
+"end": 585.331
+},
+{
+"w": "sí",
+"line": 76,
+"start": 585.331,
+"end": 585.471
+},
+{
+"w": "lo",
+"line": 76,
+"start": 585.471,
+"end": 585.591
+},
+{
+"w": "puedo",
+"line": 76,
+"start": 585.591,
+"end": 585.771
+},
+{
+"w": "pagar.",
+"line": 76,
+"start": 585.771,
+"end": 586.051
+}
+]
+}
