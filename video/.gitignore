@@ -3,3 +3,4 @@ out/
 public/voice.wav
 public/music.wav
 alignment_report.txt
+audio_in/

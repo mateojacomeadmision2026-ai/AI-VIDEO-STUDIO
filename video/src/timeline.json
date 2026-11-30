@@ -1,1365 +1,1365 @@
 {
- "source": "provisional",
- "duration": 96.454,
+ "source": "aligned:voice.wav",
+ "duration": 119.828,
  "words": [
   {
    "w": "Imagina",
    "scene": 0,
-   "start": 0.4,
-   "end": 1.025
+   "start": 0.92,
+   "end": 1.68
   },
   {
    "w": "quedar",
    "scene": 0,
-   "start": 1.085,
-   "end": 1.397
+   "start": 1.68,
+   "end": 1.86
   },
   {
    "w": "atrapado",
    "scene": 0,
-   "start": 1.458,
-   "end": 2.083
+   "start": 2.02,
+   "end": 2.6
   },
   {
    "w": "a",
    "scene": 0,
-   "start": 2.143,
-   "end": 2.299
+   "start": 2.6,
+   "end": 3.32
   },
   {
    "w": "setecientos",
    "scene": 0,
-   "start": 2.359,
-   "end": 2.984
+   "start": 3.32,
+   "end": 3.76
   },
   {
    "w": "metros",
    "scene": 0,
-   "start": 3.044,
-   "end": 3.356
+   "start": 3.76,
+   "end": 4.2
   },
   {
    "w": "bajo",
    "scene": 0,
-   "start": 3.416,
-   "end": 3.729
+   "start": 4.2,
+   "end": 4.6
   },
   {
    "w": "tierra…",
    "scene": 0,
-   "start": 3.789,
-   "end": 4.101
+   "start": 4.6,
+   "end": 4.92
   },
   {
    "w": "y",
    "scene": 0,
-   "start": 4.661,
-   "end": 4.817
+   "start": 4.92,
+   "end": 5.98
   },
   {
    "w": "que",
    "scene": 0,
-   "start": 4.877,
-   "end": 5.034
+   "start": 5.98,
+   "end": 6.12
   },
   {
    "w": "nadie",
    "scene": 0,
-   "start": 5.094,
-   "end": 5.406
+   "start": 6.12,
+   "end": 6.32
   },
   {
    "w": "sepa",
    "scene": 0,
-   "start": 5.466,
-   "end": 5.779
+   "start": 6.32,
+   "end": 6.7
   },
   {
    "w": "si",
    "scene": 0,
-   "start": 5.839,
-   "end": 5.995
+   "start": 6.7,
+   "end": 6.98
   },
   {
    "w": "sigues",
    "scene": 0,
-   "start": 6.055,
-   "end": 6.367
+   "start": 6.98,
+   "end": 7.3
   },
   {
    "w": "vivo.",
    "scene": 0,
-   "start": 6.427,
-   "end": 6.74
+   "start": 7.3,
+   "end": 7.62
   },
   {
    "w": "El",
    "scene": 1,
-   "start": 7.45,
-   "end": 7.606
+   "start": 8.72,
+   "end": 9.44
   },
   {
    "w": "cinco",
    "scene": 1,
-   "start": 7.666,
-   "end": 7.979
+   "start": 9.44,
+   "end": 9.64
   },
   {
    "w": "de",
    "scene": 1,
-   "start": 8.039,
-   "end": 8.195
+   "start": 9.64,
+   "end": 9.84
   },
   {
    "w": "agosto",
    "scene": 1,
-   "start": 8.255,
-   "end": 8.724
+   "start": 9.84,
+   "end": 10.12
   },
   {
    "w": "de",
    "scene": 1,
-   "start": 8.784,
-   "end": 8.94
+   "start": 10.12,
+   "end": 10.32
   },
   {
    "w": "dos",
    "scene": 1,
-   "start": 9.0,
-   "end": 9.156
+   "start": 10.32,
+   "end": 10.527
   },
   {
    "w": "mil",
    "scene": 1,
-   "start": 9.216,
-   "end": 9.372
+   "start": 10.527,
+   "end": 10.733
   },
   {
    "w": "diez,",
    "scene": 1,
-   "start": 9.432,
-   "end": 9.589
+   "start": 10.733,
+   "end": 10.94
   },
   {
    "w": "la",
    "scene": 1,
-   "start": 9.869,
-   "end": 10.025
+   "start": 11.48,
+   "end": 11.78
   },
   {
    "w": "mina",
    "scene": 1,
-   "start": 10.085,
-   "end": 10.398
+   "start": 11.78,
+   "end": 11.94
   },
   {
    "w": "San",
    "scene": 1,
-   "start": 10.458,
-   "end": 10.614
+   "start": 11.94,
+   "end": 12.16
   },
   {
    "w": "José,",
    "scene": 1,
-   "start": 10.674,
-   "end": 10.986
+   "start": 12.16,
+   "end": 12.5
   },
   {
    "w": "en",
    "scene": 1,
-   "start": 11.266,
-   "end": 11.423
+   "start": 12.5,
+   "end": 13.26
   },
   {
    "w": "el",
    "scene": 1,
-   "start": 11.483,
-   "end": 11.639
+   "start": 13.26,
+   "end": 13.44
   },
   {
    "w": "desierto",
    "scene": 1,
-   "start": 11.699,
-   "end": 12.168
+   "start": 13.44,
+   "end": 13.7
   },
   {
    "w": "de",
    "scene": 1,
-   "start": 12.228,
-   "end": 12.384
+   "start": 13.7,
+   "end": 13.86
   },
   {
    "w": "Atacama,",
    "scene": 1,
-   "start": 12.444,
-   "end": 13.069
+   "start": 13.86,
+   "end": 14.34
   },
   {
    "w": "en",
    "scene": 1,
-   "start": 13.349,
-   "end": 13.505
+   "start": 14.72,
+   "end": 14.78
   },
   {
    "w": "Chile,",
    "scene": 1,
-   "start": 13.565,
-   "end": 13.878
+   "start": 14.78,
+   "end": 15.08
   },
   {
    "w": "se",
    "scene": 1,
-   "start": 14.158,
-   "end": 14.314
+   "start": 15.74,
+   "end": 15.92
   },
   {
    "w": "derrumbó.",
    "scene": 1,
-   "start": 14.374,
-   "end": 14.843
+   "start": 15.92,
+   "end": 16.44
   },
   {
    "w": "Treinta",
    "scene": 2,
-   "start": 15.553,
-   "end": 15.865
+   "start": 17.22,
+   "end": 17.367
   },
   {
    "w": "y",
    "scene": 2,
-   "start": 15.925,
-   "end": 16.081
+   "start": 17.367,
+   "end": 17.513
   },
   {
    "w": "tres",
    "scene": 2,
-   "start": 16.141,
-   "end": 16.298
+   "start": 17.513,
+   "end": 17.66
   },
   {
    "w": "hombres",
    "scene": 2,
-   "start": 16.358,
-   "end": 16.67
+   "start": 17.66,
+   "end": 18.14
   },
   {
    "w": "quedaron",
    "scene": 2,
-   "start": 16.73,
-   "end": 17.199
+   "start": 18.14,
+   "end": 18.66
   },
   {
    "w": "encerrados,",
    "scene": 2,
-   "start": 17.259,
-   "end": 17.884
+   "start": 18.66,
+   "end": 19.32
   },
   {
    "w": "a",
    "scene": 2,
-   "start": 18.164,
-   "end": 18.32
+   "start": 19.32,
+   "end": 20.24
   },
   {
    "w": "unos",
    "scene": 2,
-   "start": 18.38,
-   "end": 18.693
+   "start": 20.24,
+   "end": 20.38
   },
   {
    "w": "cinco",
    "scene": 2,
-   "start": 18.753,
-   "end": 19.065
+   "start": 20.38,
+   "end": 20.7
   },
   {
    "w": "kilómetros",
    "scene": 2,
-   "start": 19.125,
-   "end": 19.75
+   "start": 20.7,
+   "end": 21.26
   },
   {
    "w": "de",
    "scene": 2,
-   "start": 19.81,
-   "end": 19.966
+   "start": 21.26,
+   "end": 21.48
   },
   {
    "w": "la",
    "scene": 2,
-   "start": 20.026,
-   "end": 20.182
+   "start": 21.48,
+   "end": 21.54
   },
   {
    "w": "entrada.",
    "scene": 2,
-   "start": 20.242,
-   "end": 20.711
+   "start": 21.54,
+   "end": 21.96
   },
   {
    "w": "Se",
    "scene": 3,
-   "start": 21.421,
-   "end": 21.577
+   "start": 23.32,
+   "end": 24.04
   },
   {
    "w": "refugiaron",
    "scene": 3,
-   "start": 21.637,
-   "end": 22.262
+   "start": 24.04,
+   "end": 24.56
   },
   {
    "w": "en",
    "scene": 3,
-   "start": 22.322,
-   "end": 22.479
+   "start": 24.56,
+   "end": 24.88
   },
   {
    "w": "una",
    "scene": 3,
-   "start": 22.539,
-   "end": 22.851
+   "start": 24.88,
+   "end": 25.04
   },
   {
    "w": "sala",
    "scene": 3,
-   "start": 22.911,
-   "end": 23.224
+   "start": 25.04,
+   "end": 25.28
   },
   {
    "w": "de",
    "scene": 3,
-   "start": 23.284,
-   "end": 23.44
+   "start": 25.28,
+   "end": 25.28
   },
   {
    "w": "apenas",
    "scene": 3,
-   "start": 23.5,
-   "end": 23.969
+   "start": 25.28,
+   "end": 25.74
   },
   {
    "w": "cincuenta",
    "scene": 3,
-   "start": 24.029,
-   "end": 24.497
+   "start": 25.74,
+   "end": 26.34
   },
   {
    "w": "metros",
    "scene": 3,
-   "start": 24.557,
-   "end": 24.87
+   "start": 26.34,
+   "end": 26.7
   },
   {
    "w": "cuadrados.",
    "scene": 3,
-   "start": 24.93,
-   "end": 25.399
+   "start": 26.7,
+   "end": 27.38
   },
   {
    "w": "Su",
    "scene": 4,
-   "start": 26.109,
-   "end": 26.265
+   "start": 27.38,
+   "end": 28.4
   },
   {
    "w": "jefe",
    "scene": 4,
-   "start": 26.325,
-   "end": 26.637
+   "start": 28.4,
+   "end": 28.68
   },
   {
    "w": "de",
    "scene": 4,
-   "start": 26.697,
-   "end": 26.854
+   "start": 28.68,
+   "end": 28.82
   },
   {
    "w": "turno,",
    "scene": 4,
-   "start": 26.914,
-   "end": 27.226
+   "start": 28.82,
+   "end": 29.26
   },
   {
    "w": "Luis",
    "scene": 4,
-   "start": 27.506,
-   "end": 27.662
+   "start": 29.56,
+   "end": 29.84
   },
   {
    "w": "Urzúa,",
    "scene": 4,
-   "start": 27.722,
-   "end": 28.035
+   "start": 29.84,
+   "end": 30.44
   },
   {
    "w": "organizó",
    "scene": 4,
-   "start": 28.315,
-   "end": 28.94
+   "start": 31.2,
+   "end": 31.56
   },
   {
    "w": "todo:",
    "scene": 4,
-   "start": 29.0,
-   "end": 29.312
+   "start": 31.56,
+   "end": 31.88
   },
   {
    "w": "las",
    "scene": 4,
-   "start": 29.592,
-   "end": 29.749
+   "start": 32.54,
+   "end": 32.72
   },
   {
    "w": "decisiones",
    "scene": 4,
-   "start": 29.809,
-   "end": 30.434
+   "start": 32.72,
+   "end": 33.38
   },
   {
    "w": "se",
    "scene": 4,
-   "start": 30.494,
-   "end": 30.65
+   "start": 33.38,
+   "end": 33.52
   },
   {
    "w": "tomaban",
    "scene": 4,
-   "start": 30.71,
-   "end": 31.179
+   "start": 33.52,
+   "end": 33.82
   },
   {
    "w": "votando,",
    "scene": 4,
-   "start": 31.239,
-   "end": 31.707
+   "start": 33.82,
+   "end": 34.32
   },
   {
    "w": "un",
    "scene": 4,
-   "start": 31.987,
-   "end": 32.144
+   "start": 34.52,
+   "end": 34.66
   },
   {
    "w": "hombre,",
    "scene": 4,
-   "start": 32.204,
-   "end": 32.516
+   "start": 34.66,
+   "end": 34.94
   },
   {
    "w": "un",
    "scene": 4,
-   "start": 32.796,
-   "end": 32.952
+   "start": 35.42,
+   "end": 35.5
   },
   {
    "w": "voto.",
    "scene": 4,
-   "start": 33.012,
-   "end": 33.325
+   "start": 35.5,
+   "end": 35.98
   },
   {
    "w": "Durante",
    "scene": 5,
-   "start": 34.035,
-   "end": 34.504
+   "start": 37.0,
+   "end": 37.52
   },
   {
    "w": "diecisiete",
    "scene": 5,
-   "start": 34.564,
-   "end": 35.189
+   "start": 37.52,
+   "end": 38.02
   },
   {
    "w": "días,",
    "scene": 5,
-   "start": 35.249,
-   "end": 35.405
+   "start": 38.02,
+   "end": 38.62
   },
   {
    "w": "arriba",
    "scene": 5,
-   "start": 35.685,
-   "end": 36.154
+   "start": 39.16,
+   "end": 39.5
   },
   {
    "w": "nadie",
    "scene": 5,
-   "start": 36.214,
-   "end": 36.526
+   "start": 39.5,
+   "end": 39.84
   },
   {
    "w": "supo",
    "scene": 5,
-   "start": 36.586,
-   "end": 36.899
+   "start": 39.84,
+   "end": 40.3
   },
   {
    "w": "si",
    "scene": 5,
-   "start": 36.959,
-   "end": 37.115
+   "start": 40.3,
+   "end": 40.52
   },
   {
    "w": "seguían",
    "scene": 5,
-   "start": 37.175,
-   "end": 37.487
+   "start": 40.52,
+   "end": 40.92
   },
   {
    "w": "con",
    "scene": 5,
-   "start": 37.547,
-   "end": 37.704
+   "start": 40.92,
+   "end": 41.16
   },
   {
    "w": "vida.",
    "scene": 5,
-   "start": 37.764,
-   "end": 38.076
+   "start": 41.16,
+   "end": 41.42
   },
   {
    "w": "Pero",
    "scene": 6,
-   "start": 38.786,
-   "end": 39.099
+   "start": 41.42,
+   "end": 42.64
   },
   {
    "w": "entonces,",
    "scene": 6,
-   "start": 39.159,
-   "end": 39.627
+   "start": 42.64,
+   "end": 43.02
   },
   {
    "w": "una",
    "scene": 6,
-   "start": 39.907,
-   "end": 40.22
+   "start": 43.34,
+   "end": 43.48
   },
   {
    "w": "sonda",
    "scene": 6,
-   "start": 40.28,
-   "end": 40.592
+   "start": 43.48,
+   "end": 43.8
   },
   {
    "w": "perforó",
    "scene": 6,
-   "start": 40.652,
-   "end": 41.121
+   "start": 43.8,
+   "end": 44.34
   },
   {
    "w": "la",
    "scene": 6,
-   "start": 41.181,
-   "end": 41.337
+   "start": 44.34,
+   "end": 44.48
   },
   {
    "w": "roca",
    "scene": 6,
-   "start": 41.397,
-   "end": 41.71
+   "start": 44.48,
+   "end": 44.98
   },
   {
    "w": "y",
    "scene": 6,
-   "start": 41.77,
-   "end": 41.926
+   "start": 44.98,
+   "end": 45.28
   },
   {
    "w": "llegó",
    "scene": 6,
-   "start": 41.986,
-   "end": 42.299
+   "start": 45.28,
+   "end": 45.58
   },
   {
    "w": "hasta",
    "scene": 6,
-   "start": 42.359,
-   "end": 42.671
+   "start": 45.58,
+   "end": 45.92
   },
   {
    "w": "ellos.",
    "scene": 6,
-   "start": 42.731,
-   "end": 43.044
+   "start": 45.92,
+   "end": 46.22
   },
   {
    "w": "Al",
    "scene": 7,
-   "start": 43.754,
-   "end": 43.91
+   "start": 47.14,
+   "end": 47.34
   },
   {
    "w": "sacarla,",
    "scene": 7,
-   "start": 43.97,
-   "end": 44.439
+   "start": 47.34,
+   "end": 47.8
   },
   {
    "w": "traía",
    "scene": 7,
-   "start": 44.719,
-   "end": 44.875
+   "start": 48.2,
+   "end": 48.44
   },
   {
    "w": "una",
    "scene": 7,
-   "start": 44.935,
-   "end": 45.248
+   "start": 48.44,
+   "end": 48.6
   },
   {
    "w": "nota:",
    "scene": 7,
-   "start": 45.308,
-   "end": 45.62
+   "start": 48.6,
+   "end": 48.88
   },
   {
    "w": "los",
    "scene": 7,
-   "start": 45.9,
-   "end": 46.056
+   "start": 49.9,
+   "end": 50.12
   },
   {
    "w": "treinta",
    "scene": 7,
-   "start": 46.116,
-   "end": 46.429
+   "start": 50.12,
+   "end": 50.28
   },
   {
    "w": "y",
    "scene": 7,
-   "start": 46.489,
-   "end": 46.645
+   "start": 50.28,
+   "end": 50.44
   },
   {
    "w": "tres",
    "scene": 7,
-   "start": 46.705,
-   "end": 46.861
+   "start": 50.44,
+   "end": 50.6
   },
   {
    "w": "estaban",
    "scene": 7,
-   "start": 46.921,
-   "end": 47.39
+   "start": 50.6,
+   "end": 51.16
   },
   {
    "w": "bien.",
    "scene": 7,
-   "start": 47.45,
-   "end": 47.606
+   "start": 51.16,
+   "end": 51.46
   },
   {
    "w": "Ahora",
    "scene": 8,
-   "start": 48.316,
-   "end": 48.785
+   "start": 52.46,
+   "end": 52.8
   },
   {
    "w": "faltaba",
    "scene": 8,
-   "start": 48.845,
-   "end": 49.314
+   "start": 52.8,
+   "end": 53.18
   },
   {
    "w": "lo",
    "scene": 8,
-   "start": 49.374,
-   "end": 49.53
+   "start": 53.18,
+   "end": 53.32
   },
   {
    "w": "más",
    "scene": 8,
-   "start": 49.59,
-   "end": 49.746
+   "start": 53.32,
+   "end": 53.5
   },
   {
    "w": "difícil:",
    "scene": 8,
-   "start": 49.806,
-   "end": 50.275
+   "start": 53.5,
+   "end": 53.8
   },
   {
    "w": "sacarlos.",
    "scene": 8,
-   "start": 50.555,
-   "end": 51.024
+   "start": 54.62,
+   "end": 55.2
   },
   {
    "w": "La",
    "scene": 9,
-   "start": 51.734,
-   "end": 51.89
+   "start": 56.5,
+   "end": 57.24
   },
   {
    "w": "Marina",
    "scene": 9,
-   "start": 51.95,
-   "end": 52.419
+   "start": 57.24,
+   "end": 57.52
   },
   {
    "w": "chilena",
    "scene": 9,
-   "start": 52.479,
-   "end": 52.948
+   "start": 57.52,
+   "end": 57.94
   },
   {
    "w": "construyó",
    "scene": 9,
-   "start": 53.008,
-   "end": 53.476
+   "start": 57.94,
+   "end": 58.48
   },
   {
    "w": "una",
    "scene": 9,
-   "start": 53.536,
-   "end": 53.849
+   "start": 58.48,
+   "end": 58.66
   },
   {
    "w": "cápsula,",
    "scene": 9,
-   "start": 53.909,
-   "end": 54.378
+   "start": 58.66,
+   "end": 59.14
   },
   {
    "w": "con",
    "scene": 9,
-   "start": 54.658,
-   "end": 54.814
+   "start": 59.14,
+   "end": 60.9
   },
   {
    "w": "ayuda",
    "scene": 9,
-   "start": 54.874,
-   "end": 55.343
+   "start": 60.9,
+   "end": 61.24
   },
   {
    "w": "de",
    "scene": 9,
-   "start": 55.403,
-   "end": 55.559
+   "start": 61.24,
+   "end": 61.44
   },
   {
    "w": "la",
    "scene": 9,
-   "start": 55.619,
-   "end": 55.775
+   "start": 61.44,
+   "end": 61.46
   },
   {
    "w": "NASA.",
    "scene": 9,
-   "start": 55.835,
-   "end": 56.148
+   "start": 61.46,
+   "end": 61.74
   },
   {
    "w": "Se",
    "scene": 9,
-   "start": 56.708,
-   "end": 56.864
+   "start": 62.9,
+   "end": 63.18
   },
   {
    "w": "llamaba",
    "scene": 9,
-   "start": 56.924,
-   "end": 57.393
+   "start": 63.18,
+   "end": 63.42
   },
   {
    "w": "Fénix.",
    "scene": 9,
-   "start": 57.453,
-   "end": 57.765
+   "start": 63.42,
+   "end": 63.98
   },
   {
    "w": "Era",
    "scene": 10,
-   "start": 58.475,
-   "end": 58.788
+   "start": 65.7,
+   "end": 66.44
   },
   {
    "w": "tan",
    "scene": 10,
-   "start": 58.848,
-   "end": 59.004
+   "start": 66.44,
+   "end": 66.58
   },
   {
    "w": "estrecha",
    "scene": 10,
-   "start": 59.064,
-   "end": 59.533
+   "start": 66.58,
+   "end": 67.12
   },
   {
    "w": "que",
    "scene": 10,
-   "start": 59.593,
-   "end": 59.749
+   "start": 67.12,
+   "end": 67.7
   },
   {
    "w": "cada",
    "scene": 10,
-   "start": 59.809,
-   "end": 60.121
+   "start": 67.7,
+   "end": 67.92
   },
   {
    "w": "hombre",
    "scene": 10,
-   "start": 60.181,
-   "end": 60.494
+   "start": 67.92,
+   "end": 68.18
   },
   {
    "w": "subía",
    "scene": 10,
-   "start": 60.554,
-   "end": 60.866
+   "start": 68.18,
+   "end": 68.66
   },
   {
    "w": "solo,",
    "scene": 10,
-   "start": 60.926,
-   "end": 61.239
+   "start": 68.66,
+   "end": 69.04
   },
   {
    "w": "en",
    "scene": 10,
-   "start": 61.519,
-   "end": 61.675
+   "start": 69.04,
+   "end": 70.52
   },
   {
    "w": "un",
    "scene": 10,
-   "start": 61.735,
-   "end": 61.891
+   "start": 70.52,
+   "end": 70.8
   },
   {
    "w": "viaje",
    "scene": 10,
-   "start": 61.951,
-   "end": 62.264
+   "start": 70.8,
+   "end": 71.04
   },
   {
    "w": "de",
    "scene": 10,
-   "start": 62.324,
-   "end": 62.48
+   "start": 71.04,
+   "end": 71.62
   },
   {
    "w": "entre",
    "scene": 10,
-   "start": 62.54,
-   "end": 62.853
+   "start": 71.62,
+   "end": 71.84
   },
   {
    "w": "nueve",
    "scene": 10,
-   "start": 62.913,
-   "end": 63.225
+   "start": 71.84,
+   "end": 72.06
   },
   {
    "w": "y",
    "scene": 10,
-   "start": 63.285,
-   "end": 63.441
+   "start": 72.06,
+   "end": 72.36
   },
   {
    "w": "dieciocho",
    "scene": 10,
-   "start": 63.501,
-   "end": 63.97
+   "start": 72.36,
+   "end": 72.68
   },
   {
    "w": "minutos.",
    "scene": 10,
-   "start": 64.03,
-   "end": 64.499
+   "start": 72.68,
+   "end": 73.16
   },
   {
    "w": "El",
    "scene": 11,
-   "start": 65.209,
-   "end": 65.365
+   "start": 90.6,
+   "end": 91.2
   },
   {
    "w": "rescate",
    "scene": 11,
-   "start": 65.425,
-   "end": 65.894
+   "start": 91.2,
+   "end": 91.62
   },
   {
    "w": "empezó",
    "scene": 11,
-   "start": 65.954,
-   "end": 66.423
+   "start": 91.62,
+   "end": 92.22
   },
   {
    "w": "la",
    "scene": 11,
-   "start": 66.483,
-   "end": 66.639
+   "start": 92.22,
+   "end": 92.36
   },
   {
    "w": "noche",
    "scene": 11,
-   "start": 66.699,
-   "end": 67.011
+   "start": 92.36,
+   "end": 92.6
   },
   {
    "w": "del",
    "scene": 11,
-   "start": 67.071,
-   "end": 67.228
+   "start": 92.6,
+   "end": 92.88
   },
   {
    "w": "doce",
    "scene": 11,
-   "start": 67.288,
-   "end": 67.6
+   "start": 92.88,
+   "end": 93.06
   },
   {
    "w": "de",
    "scene": 11,
-   "start": 67.66,
-   "end": 67.816
+   "start": 93.06,
+   "end": 93.22
   },
   {
    "w": "octubre.",
    "scene": 11,
-   "start": 67.876,
-   "end": 68.345
+   "start": 93.22,
+   "end": 93.64
   },
   {
    "w": "Poco",
    "scene": 11,
-   "start": 68.905,
-   "end": 69.218
+   "start": 93.78,
+   "end": 93.92
   },
   {
    "w": "después",
    "scene": 11,
-   "start": 69.278,
-   "end": 69.59
+   "start": 93.92,
+   "end": 94.32
   },
   {
    "w": "de",
    "scene": 11,
-   "start": 69.65,
-   "end": 69.806
+   "start": 94.32,
+   "end": 94.46
   },
   {
    "w": "la",
    "scene": 11,
-   "start": 69.866,
-   "end": 70.023
+   "start": 94.46,
+   "end": 94.58
   },
   {
    "w": "medianoche,",
    "scene": 11,
-   "start": 70.083,
-   "end": 70.708
+   "start": 94.58,
+   "end": 95.14
   },
   {
    "w": "salió",
    "scene": 11,
-   "start": 70.988,
-   "end": 71.3
+   "start": 96.12,
+   "end": 96.3
   },
   {
    "w": "el",
    "scene": 11,
-   "start": 71.36,
-   "end": 71.516
+   "start": 96.3,
+   "end": 96.38
   },
   {
    "w": "primero.",
    "scene": 11,
-   "start": 71.576,
-   "end": 72.045
+   "start": 96.38,
+   "end": 96.68
   },
   {
    "w": "Millones",
    "scene": 12,
-   "start": 72.755,
-   "end": 73.224
+   "start": 97.08,
+   "end": 97.38
   },
   {
    "w": "de",
    "scene": 12,
-   "start": 73.284,
-   "end": 73.44
+   "start": 97.38,
+   "end": 97.52
   },
   {
    "w": "personas",
    "scene": 12,
-   "start": 73.5,
-   "end": 73.969
+   "start": 97.52,
+   "end": 97.92
   },
   {
    "w": "lo",
    "scene": 12,
-   "start": 74.029,
-   "end": 74.185
+   "start": 97.92,
+   "end": 98.26
   },
   {
    "w": "vieron",
    "scene": 12,
-   "start": 74.245,
-   "end": 74.558
+   "start": 98.26,
+   "end": 98.46
   },
   {
    "w": "en",
    "scene": 12,
-   "start": 74.618,
-   "end": 74.774
+   "start": 98.46,
+   "end": 98.64
   },
   {
    "w": "directo.",
    "scene": 12,
-   "start": 74.834,
-   "end": 75.303
+   "start": 98.64,
+   "end": 99.16
   },
   {
    "w": "Casi",
    "scene": 13,
-   "start": 76.013,
-   "end": 76.325
+   "start": 99.7,
+   "end": 100.3
   },
   {
    "w": "un",
    "scene": 13,
-   "start": 76.385,
-   "end": 76.541
+   "start": 100.3,
+   "end": 100.48
   },
   {
    "w": "día",
    "scene": 13,
-   "start": 76.601,
-   "end": 76.758
+   "start": 100.48,
+   "end": 100.62
   },
   {
    "w": "después,",
    "scene": 13,
-   "start": 76.818,
-   "end": 77.13
+   "start": 100.62,
+   "end": 101.02
   },
   {
    "w": "el",
    "scene": 13,
-   "start": 77.41,
-   "end": 77.566
+   "start": 101.64,
+   "end": 101.78
   },
   {
    "w": "último",
    "scene": 13,
-   "start": 77.626,
-   "end": 78.095
+   "start": 101.78,
+   "end": 102.02
   },
   {
    "w": "en",
    "scene": 13,
-   "start": 78.155,
-   "end": 78.311
+   "start": 102.02,
+   "end": 102.36
   },
   {
    "w": "salir",
    "scene": 13,
-   "start": 78.371,
-   "end": 78.684
+   "start": 102.36,
+   "end": 102.64
   },
   {
    "w": "fue",
    "scene": 13,
-   "start": 78.744,
-   "end": 78.9
+   "start": 102.64,
+   "end": 103.28
   },
   {
    "w": "su",
    "scene": 13,
-   "start": 78.96,
-   "end": 79.116
+   "start": 103.28,
+   "end": 103.44
   },
   {
    "w": "jefe,",
    "scene": 13,
-   "start": 79.176,
-   "end": 79.489
+   "start": 103.44,
+   "end": 103.76
   },
   {
    "w": "Luis",
    "scene": 13,
-   "start": 79.769,
-   "end": 79.925
+   "start": 104.5,
+   "end": 104.76
   },
   {
    "w": "Urzúa.",
    "scene": 13,
-   "start": 79.985,
-   "end": 80.298
+   "start": 104.76,
+   "end": 105.32
   },
   {
    "w": "Sesenta",
    "scene": 14,
-   "start": 81.008,
-   "end": 81.476
+   "start": 106.08,
+   "end": 106.267
   },
   {
    "w": "y",
    "scene": 14,
-   "start": 81.536,
-   "end": 81.693
+   "start": 106.267,
+   "end": 106.453
   },
   {
    "w": "nueve",
    "scene": 14,
-   "start": 81.753,
-   "end": 82.065
+   "start": 106.453,
+   "end": 106.64
   },
   {
    "w": "días",
    "scene": 14,
-   "start": 82.125,
-   "end": 82.281
+   "start": 106.64,
+   "end": 107.08
   },
   {
    "w": "bajo",
    "scene": 14,
-   "start": 82.341,
-   "end": 82.654
+   "start": 107.08,
+   "end": 107.36
   },
   {
    "w": "tierra.",
    "scene": 14,
-   "start": 82.714,
-   "end": 83.026
+   "start": 107.36,
+   "end": 107.7
   },
   {
    "w": "Treinta",
    "scene": 14,
-   "start": 83.586,
-   "end": 83.899
+   "start": 108.0,
+   "end": 108.147
   },
   {
    "w": "y",
    "scene": 14,
-   "start": 83.959,
-   "end": 84.115
+   "start": 108.147,
+   "end": 108.293
   },
   {
    "w": "tres",
    "scene": 14,
-   "start": 84.175,
-   "end": 84.331
+   "start": 108.293,
+   "end": 108.44
   },
   {
    "w": "hombres.",
    "scene": 14,
-   "start": 84.391,
-   "end": 84.704
+   "start": 108.44,
+   "end": 108.82
   },
   {
    "w": "Todos",
    "scene": 14,
-   "start": 85.264,
-   "end": 85.576
+   "start": 108.82,
+   "end": 109.18
   },
   {
    "w": "vivos.",
    "scene": 14,
-   "start": 85.636,
-   "end": 85.949
+   "start": 109.18,
+   "end": 109.68
   },
   {
    "w": "Y",
    "scene": 15,
-   "start": 86.659,
-   "end": 86.815
+   "start": 110.34,
+   "end": 110.6
   },
   {
    "w": "entre",
    "scene": 15,
-   "start": 86.875,
-   "end": 87.188
+   "start": 110.6,
+   "end": 110.82
   },
   {
    "w": "ellos,",
    "scene": 15,
-   "start": 87.248,
-   "end": 87.56
+   "start": 110.82,
+   "end": 111.12
   },
   {
    "w": "uno",
    "scene": 15,
-   "start": 87.84,
-   "end": 88.153
+   "start": 111.28,
+   "end": 111.46
   },
   {
    "w": "que",
    "scene": 15,
-   "start": 88.213,
-   "end": 88.369
+   "start": 111.46,
+   "end": 111.68
   },
   {
    "w": "ya",
    "scene": 15,
-   "start": 88.429,
-   "end": 88.585
+   "start": 111.68,
+   "end": 111.82
   },
   {
    "w": "era",
    "scene": 15,
-   "start": 88.645,
-   "end": 88.958
+   "start": 111.82,
+   "end": 111.96
   },
   {
    "w": "padre:",
    "scene": 15,
-   "start": 89.018,
-   "end": 89.33
+   "start": 111.96,
+   "end": 112.26
   },
   {
    "w": "su",
    "scene": 15,
-   "start": 89.61,
-   "end": 89.766
+   "start": 112.56,
+   "end": 112.64
   },
   {
    "w": "hija",
    "scene": 15,
-   "start": 89.826,
-   "end": 90.139
+   "start": 112.64,
+   "end": 112.86
   },
   {
    "w": "nació",
    "scene": 15,
-   "start": 90.199,
-   "end": 90.511
+   "start": 112.86,
+   "end": 113.22
   },
   {
    "w": "mientras",
    "scene": 15,
-   "start": 90.571,
-   "end": 90.884
+   "start": 113.22,
+   "end": 114.28
   },
   {
    "w": "él",
    "scene": 15,
-   "start": 90.944,
-   "end": 91.1
+   "start": 114.28,
+   "end": 114.6
   },
   {
    "w": "estaba",
    "scene": 15,
-   "start": 91.16,
-   "end": 91.629
+   "start": 114.6,
+   "end": 114.96
   },
   {
    "w": "atrapado.",
    "scene": 15,
-   "start": 91.689,
-   "end": 92.314
+   "start": 114.96,
+   "end": 115.58
   },
   {
    "w": "La",
    "scene": 16,
-   "start": 93.024,
-   "end": 93.18
+   "start": 116.22,
+   "end": 116.56
   },
   {
    "w": "llamaron",
    "scene": 16,
-   "start": 93.24,
-   "end": 93.709
+   "start": 116.56,
+   "end": 117.0
   },
   {
    "w": "Esperanza.",
    "scene": 16,
-   "start": 93.769,
-   "end": 94.394
+   "start": 117.0,
+   "end": 117.78
   }
  ],
  "scenes": [
   {
    "id": "deep",
    "start": 0.0,
-   "end": 7.3
+   "end": 8.57
   },
   {
    "id": "collapse",
-   "start": 7.3,
-   "end": 15.403
+   "start": 8.57,
+   "end": 17.07
   },
   {
    "id": "tunnel",
-   "start": 15.403,
-   "end": 21.271
+   "start": 17.07,
+   "end": 23.17
   },
   {
    "id": "room",
-   "start": 21.271,
-   "end": 25.959
+   "start": 23.17,
+   "end": 27.23
   },
   {
    "id": "vote",
-   "start": 25.959,
-   "end": 33.885
+   "start": 27.23,
+   "end": 36.85
   },
   {
    "id": "wait",
-   "start": 33.885,
-   "end": 38.636
+   "start": 36.85,
+   "end": 41.27
   },
   {
    "id": "drill",
-   "start": 38.636,
-   "end": 43.604
+   "start": 41.27,
+   "end": 46.99
   },
   {
    "id": "note",
-   "start": 43.604,
-   "end": 48.166
+   "start": 46.99,
+   "end": 52.31
   },
   {
    "id": "shaft",
-   "start": 48.166,
-   "end": 51.584
+   "start": 52.31,
+   "end": 56.35
   },
   {
    "id": "capsule",
-   "start": 51.584,
-   "end": 58.325
+   "start": 56.35,
+   "end": 65.55
   },
   {
    "id": "ascent",
-   "start": 58.325,
-   "end": 65.059
+   "start": 65.55,
+   "end": 90.45
   },
   {
    "id": "night",
-   "start": 65.059,
-   "end": 72.605
+   "start": 90.45,
+   "end": 96.93
   },
   {
    "id": "crowd",
-   "start": 72.605,
-   "end": 75.863
+   "start": 96.93,
+   "end": 99.55
   },
   {
    "id": "last",
-   "start": 75.863,
-   "end": 80.858
+   "start": 99.55,
+   "end": 105.93
   },
   {
    "id": "flag",
-   "start": 80.858,
-   "end": 86.509
+   "start": 105.93,
+   "end": 110.19
   },
   {
    "id": "father",
-   "start": 86.509,
-   "end": 92.874
+   "start": 110.19,
+   "end": 116.07
   },
   {
    "id": "hope",
-   "start": 92.874,
-   "end": 96.454
+   "start": 116.07,
+   "end": 119.828
   }
  ]
 }

@@ -102,6 +102,7 @@ rep = [f"audio duration: {duration:.3f}s", f"matched words: {matched}/{n} ({100*
        "WHISPER HEARD:", " ".join(raw_text), "", "UNMATCHED SCRIPT WORDS (timing interpolated):"]
 rep += [f"  #{k} {script[k]['w']}  ~{times[k][0]:.2f}s" for k in range(n) if match[k] is None] or ["  (none)"]
 rep += ["", "SCENES:"] + [f"  {s['id']:9s} {s['start']:7.2f} -> {s['end']:7.2f}  ({s['end']-s['start']:.2f}s)" for s in data["scenes"]]
+json.dump([{"w": a[3], "n": a[0], "start": round(a[1], 2), "end": round(a[2], 2)} for a in asr], open(os.path.join(ROOT, "out", "asr_words.json"), "w"), ensure_ascii=False)
 open(os.path.join(ROOT, "alignment_report.txt"), "w", encoding="utf-8").write("\n".join(rep) + "\n")
 print("\n".join(rep))
 if matched / n < 0.6:
