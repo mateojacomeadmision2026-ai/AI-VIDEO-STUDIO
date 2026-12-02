@@ -34,7 +34,8 @@ def norm(s):
 from faster_whisper import WhisperModel
 model = WhisperModel(os.environ.get("WHISPER_MODEL", "/tmp/claude-0/whisper-small-ct2"), device="cpu", compute_type="int8")
 random.seed(3)
-lines = random.sample([l for l in tl["lines"] if l["end"] - l["start"] > 3], 10)
+pool = [l for l in tl["lines"] if l["end"] - l["start"] > 3]
+lines = random.sample(pool, min(10, len(pool)))
 deltas = []
 for li, l in [(tl["lines"].index(l), l) for l in lines]:
     s0 = l["start"] - 0.3
@@ -49,7 +50,7 @@ for li, l in [(tl["lines"].index(l), l) for l in lines]:
             if heard[k][0] == word and len(word) > 2:
                 deltas.append(abs(heard[k][1] - ts)); j = k + 1; break
 d = np.array(deltas)
-print(f"sync sample: {len(d)} words from 10 random lines in the final mp4, mean |Δ| {d.mean()*1000:.0f} ms, p95 {np.percentile(d, 95)*1000:.0f} ms, max {d.max()*1000:.0f} ms")
+print(f"sync sample: {len(d)} words from {len(lines)} random lines in the final mp4, mean |Δ| {d.mean()*1000:.0f} ms, p95 {np.percentile(d, 95)*1000:.0f} ms, max {d.max()*1000:.0f} ms")
 print("  (info only: Whisper tends to stamp a word inside the silence before it, so this sample overstates offsets)")
 check(np.median(d) < 0.1, "Whisper sample median offset under 100 ms")
 
