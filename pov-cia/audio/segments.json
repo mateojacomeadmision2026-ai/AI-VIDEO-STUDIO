@@ -1,0 +1,232 @@
+{
+ "voices": {
+  "Narrador": "QqIO8lxICtMN6K5CkeOf",
+  "Tú": "QqIO8lxICtMN6K5CkeOf",
+  "Director": "OLmSqlYzB06EIKJRy5b0",
+  "Morales": "tbfu7H6JPPlpF9clW89V",
+  "Mamá": "1nWGq6vxOQkeOpLhKrru"
+ },
+ "segments": [
+  {
+   "chapter": 1,
+   "speaker": "Narrador",
+   "lines": [
+    "Te llaman para una entrevista de trabajo. No hay letrero, no hay ventanas, y el hombre que te entrevista no dice su nombre."
+   ],
+   "id": "c01_01",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "Te llaman para una entrevista de trabajo. No hay letrero, no hay ventanas, y el hombre que te entrevista no dice su nombre."
+  },
+  {
+   "chapter": 1,
+   "speaker": "Director",
+   "lines": [
+    "¿Sabe guardar un secreto?"
+   ],
+   "id": "c01_02",
+   "voice": "OLmSqlYzB06EIKJRy5b0",
+   "text": "¿Sabe guardar un secreto?"
+  },
+  {
+   "chapter": 1,
+   "speaker": "Tú",
+   "lines": [
+    "¿Cuál secreto?"
+   ],
+   "id": "c01_03",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "¿Cuál secreto?"
+  },
+  {
+   "chapter": 1,
+   "speaker": "Director",
+   "lines": [
+    "Perfecto."
+   ],
+   "id": "c01_04",
+   "voice": "OLmSqlYzB06EIKJRy5b0",
+   "text": "Perfecto."
+  },
+  {
+   "chapter": 1,
+   "speaker": "Narrador",
+   "lines": [
+    "Te contratan ese mismo día. Tu contrato dice que trabajas en \"Seguros Águila\". Y que no puedes decirle a nadie que trabajas en Seguros Águila."
+   ],
+   "id": "c01_05",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "Te contratan ese mismo día. Tu contrato dice que trabajas en \"Seguros Águila\". Y que no puedes decirle a nadie que trabajas en Seguros Águila."
+  },
+  {
+   "chapter": 2,
+   "speaker": "Narrador",
+   "lines": [
+    "La agente Morales te enseña tres cosas: mirar sin que te vean, hablar sin decir nada y nunca usar tu nombre real."
+   ],
+   "id": "c02_01",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "La agente Morales te enseña tres cosas: mirar sin que te vean, hablar sin decir nada y nunca usar tu nombre real."
+  },
+  {
+   "chapter": 2,
+   "speaker": "Morales",
+   "lines": [
+    "Desde hoy te llamas Halcón."
+   ],
+   "id": "c02_02",
+   "voice": "tbfu7H6JPPlpF9clW89V",
+   "text": "Desde hoy te llamas Halcón."
+  },
+  {
+   "chapter": 2,
+   "speaker": "Tú",
+   "lines": [
+    "¿Puedo ser Tiburón?"
+   ],
+   "id": "c02_03",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "¿Puedo ser Tiburón?"
+  },
+  {
+   "chapter": 2,
+   "speaker": "Morales",
+   "lines": [
+    "Halcón."
+   ],
+   "id": "c02_04",
+   "voice": "tbfu7H6JPPlpF9clW89V",
+   "text": "Halcón."
+  },
+  {
+   "chapter": 2,
+   "speaker": "Narrador",
+   "lines": [
+    "La primera semana aprendes a disfrazarte. La segunda, a salir de una habitación cerrada. La tercera, a no reírte cuando Morales se cae del muro."
+   ],
+   "id": "c02_05",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "La primera semana aprendes a disfrazarte. La segunda, a salir de una habitación cerrada. La tercera, a no reírte cuando Morales se cae del muro."
+  },
+  {
+   "chapter": 2,
+   "speaker": "Morales",
+   "lines": [
+    "Eso no pasó."
+   ],
+   "id": "c02_06",
+   "voice": "tbfu7H6JPPlpF9clW89V",
+   "text": "Eso no pasó."
+  },
+  {
+   "chapter": 3,
+   "speaker": "Narrador",
+   "lines": [
+    "Tu primera misión: sentarte en un café con el periódico al revés y esperar a un hombre de sombrero rojo. Esperas seis horas. Te tomas once cafés.",
+    "El hombre nunca llega. Era una prueba de paciencia. La pasaste porque no te fuiste."
+   ],
+   "id": "c03_01",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "Tu primera misión: sentarte en un café con el periódico al revés y esperar a un hombre de sombrero rojo. Esperas seis horas. Te tomas once cafés.\n\nEl hombre nunca llega. Era una prueba de paciencia. La pasaste porque no te fuiste."
+  },
+  {
+   "chapter": 4,
+   "speaker": "Mamá",
+   "lines": [
+    "¿Y en qué trabajas ahora, mijo?"
+   ],
+   "id": "c04_01",
+   "voice": "1nWGq6vxOQkeOpLhKrru",
+   "text": "¿Y en qué trabajas ahora, mijo?"
+  },
+  {
+   "chapter": 4,
+   "speaker": "Tú",
+   "lines": [
+    "En una empresa de seguros."
+   ],
+   "id": "c04_02",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "En una empresa de seguros."
+  },
+  {
+   "chapter": 4,
+   "speaker": "Mamá",
+   "lines": [
+    "¿Y por qué tienes tres pasaportes en la mochila?"
+   ],
+   "id": "c04_03",
+   "voice": "1nWGq6vxOQkeOpLhKrru",
+   "text": "¿Y por qué tienes tres pasaportes en la mochila?"
+  },
+  {
+   "chapter": 4,
+   "speaker": "Narrador",
+   "lines": [
+    "Esa noche aprendes la lección más difícil del espionaje: las mamás siempre saben."
+   ],
+   "id": "c04_04",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "Esa noche aprendes la lección más difícil del espionaje: las mamás siempre saben."
+  },
+  {
+   "chapter": 5,
+   "speaker": "Narrador",
+   "lines": [
+    "Un año después, el Director te llama a su oficina."
+   ],
+   "id": "c05_01",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "Un año después, el Director te llama a su oficina."
+  },
+  {
+   "chapter": 5,
+   "speaker": "Director",
+   "lines": [
+    "Halcón, tengo una nueva misión. Es la más peligrosa de todas."
+   ],
+   "id": "c05_02",
+   "voice": "OLmSqlYzB06EIKJRy5b0",
+   "text": "Halcón, tengo una nueva misión. Es la más peligrosa de todas."
+  },
+  {
+   "chapter": 5,
+   "speaker": "Narrador",
+   "lines": [
+    "Abres la carpeta. Dice: cena de Navidad con toda la familia. Nadie puede saber nada."
+   ],
+   "id": "c05_03",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "Abres la carpeta. Dice: cena de Navidad con toda la familia. Nadie puede saber nada."
+  },
+  {
+   "chapter": 5,
+   "speaker": "Tú",
+   "lines": [
+    "¿No puedo ir a otro país?"
+   ],
+   "id": "c05_04",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "¿No puedo ir a otro país?"
+  },
+  {
+   "chapter": 5,
+   "speaker": "Director",
+   "lines": [
+    "Buena suerte, Halcón."
+   ],
+   "id": "c05_05",
+   "voice": "OLmSqlYzB06EIKJRy5b0",
+   "text": "Buena suerte, Halcón."
+  },
+  {
+   "chapter": 6,
+   "speaker": "Narrador",
+   "lines": [
+    "¿Tú podrías guardar un secreto así? Déjalo en los comentarios. Y suscríbete… pero no se lo digas a nadie."
+   ],
+   "id": "c06_01",
+   "voice": "QqIO8lxICtMN6K5CkeOf",
+   "text": "¿Tú podrías guardar un secreto así? Déjalo en los comentarios. Y suscríbete… pero no se lo digas a nadie."
+  }
+ ]
+}
