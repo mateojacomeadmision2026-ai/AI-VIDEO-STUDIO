@@ -7,7 +7,7 @@ const [outDir, ...args] = process.argv.slice(2);
 const browser = process.env.REMOTION_BROWSER ?? '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 fs.mkdirSync(outDir, {recursive: true});
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});
-const composition = await selectComposition({serveUrl, id: 'Millonario', browserExecutable: browser});
+const composition = await selectComposition({serveUrl, id: 'CIA', browserExecutable: browser});
 for (const a of args) {
 	const t = Number(a);
 	const output = path.join(outDir, `t${a.replace('.', '_')}.png`);

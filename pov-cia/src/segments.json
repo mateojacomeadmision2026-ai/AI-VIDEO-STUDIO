@@ -1,0 +1,181 @@
+{
+ "duration": 109.43,
+ "segments": [
+  {
+   "id": "c01_01",
+   "chapter": 1,
+   "speaker": "Narrador",
+   "text": "Te llaman para una entrevista de trabajo. No hay letrero, no hay ventanas, y el hombre que te entrevista no dice su nombre.",
+   "start": 0.8,
+   "end": 7.83
+  },
+  {
+   "id": "c01_02",
+   "chapter": 1,
+   "speaker": "Director",
+   "text": "¿Sabe guardar un secreto?",
+   "start": 8.33,
+   "end": 9.96
+  },
+  {
+   "id": "c01_03",
+   "chapter": 1,
+   "speaker": "Tú",
+   "text": "¿Cuál secreto?",
+   "start": 10.46,
+   "end": 11.38
+  },
+  {
+   "id": "c01_04",
+   "chapter": 1,
+   "speaker": "Director",
+   "text": "Perfecto.",
+   "start": 11.88,
+   "end": 12.68
+  },
+  {
+   "id": "c01_05",
+   "chapter": 1,
+   "speaker": "Narrador",
+   "text": "Te contratan ese mismo día. Tu contrato dice que trabajas en \"Seguros Águila\". Y que no puedes decirle a nadie que trabajas en Seguros Águila.",
+   "start": 13.18,
+   "end": 20.37
+  },
+  {
+   "id": "c02_01",
+   "chapter": 2,
+   "speaker": "Narrador",
+   "text": "La agente Morales te enseña tres cosas: mirar sin que te vean, hablar sin decir nada y nunca usar tu nombre real.",
+   "start": 22.57,
+   "end": 29.13
+  },
+  {
+   "id": "c02_02",
+   "chapter": 2,
+   "speaker": "Morales",
+   "text": "Desde hoy te llamas Halcón.",
+   "start": 29.63,
+   "end": 31.07
+  },
+  {
+   "id": "c02_03",
+   "chapter": 2,
+   "speaker": "Tú",
+   "text": "¿Puedo ser Tiburón?",
+   "start": 31.57,
+   "end": 32.68
+  },
+  {
+   "id": "c02_04",
+   "chapter": 2,
+   "speaker": "Morales",
+   "text": "Halcón.",
+   "start": 33.18,
+   "end": 33.78
+  },
+  {
+   "id": "c02_05",
+   "chapter": 2,
+   "speaker": "Narrador",
+   "text": "La primera semana aprendes a disfrazarte. La segunda, a salir de una habitación cerrada. La tercera, a no reírte cuando Morales se cae del muro.",
+   "start": 34.28,
+   "end": 44.94
+  },
+  {
+   "id": "c02_06",
+   "chapter": 2,
+   "speaker": "Morales",
+   "text": "Eso no pasó.",
+   "start": 45.44,
+   "end": 46.43
+  },
+  {
+   "id": "c03_01",
+   "chapter": 3,
+   "speaker": "Narrador",
+   "text": "Tu primera misión: sentarte en un café con el periódico al revés y esperar a un hombre de sombrero rojo. Esperas seis horas. Te tomas once cafés.\n\nEl hombre nunca llega. Era una prueba de paciencia. La pasaste porque no te fuiste.",
+   "start": 48.63,
+   "end": 63.61
+  },
+  {
+   "id": "c04_01",
+   "chapter": 4,
+   "speaker": "Mamá",
+   "text": "¿Y en qué trabajas ahora, mijo?",
+   "start": 65.81,
+   "end": 67.49
+  },
+  {
+   "id": "c04_02",
+   "chapter": 4,
+   "speaker": "Tú",
+   "text": "En una empresa de seguros.",
+   "start": 67.99,
+   "end": 69.13
+  },
+  {
+   "id": "c04_03",
+   "chapter": 4,
+   "speaker": "Mamá",
+   "text": "¿Y por qué tienes tres pasaportes en la mochila?",
+   "start": 69.63,
+   "end": 72.32
+  },
+  {
+   "id": "c04_04",
+   "chapter": 4,
+   "speaker": "Narrador",
+   "text": "Esa noche aprendes la lección más difícil del espionaje: las mamás siempre saben.",
+   "start": 72.82,
+   "end": 78.1
+  },
+  {
+   "id": "c05_01",
+   "chapter": 5,
+   "speaker": "Narrador",
+   "text": "Un año después, el Director te llama a su oficina.",
+   "start": 80.3,
+   "end": 83.25
+  },
+  {
+   "id": "c05_02",
+   "chapter": 5,
+   "speaker": "Director",
+   "text": "Halcón, tengo una nueva misión. Es la más peligrosa de todas.",
+   "start": 83.75,
+   "end": 89.16
+  },
+  {
+   "id": "c05_03",
+   "chapter": 5,
+   "speaker": "Narrador",
+   "text": "Abres la carpeta. Dice: cena de Navidad con toda la familia. Nadie puede saber nada.",
+   "start": 89.66,
+   "end": 94.38
+  },
+  {
+   "id": "c05_04",
+   "chapter": 5,
+   "speaker": "Tú",
+   "text": "¿No puedo ir a otro país?",
+   "start": 94.88,
+   "end": 96.16
+  },
+  {
+   "id": "c05_05",
+   "chapter": 5,
+   "speaker": "Director",
+   "text": "Buena suerte, Halcón.",
+   "start": 96.66,
+   "end": 98.2
+  },
+  {
+   "id": "c06_01",
+   "chapter": 6,
+   "speaker": "Narrador",
+   "text": "¿Tú podrías guardar un secreto así? Déjalo en los comentarios. Y suscríbete… pero no se lo digas a nadie.",
+   "start": 100.4,
+   "end": 107.43
+  }
+ ]
+}

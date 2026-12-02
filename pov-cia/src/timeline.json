@@ -1,0 +1,1701 @@
+{
+"duration": 109.43,
+"lines": [
+{
+"id": "c01_01",
+"chapter": 1,
+"speaker": "Narrador",
+"text": "Te llaman para una entrevista de trabajo. No hay letrero, no hay ventanas, y el hombre que te entrevista no dice su nombre.",
+"start": 0.8,
+"end": 7.83
+},
+{
+"id": "c01_02",
+"chapter": 1,
+"speaker": "Director",
+"text": "¿Sabe guardar un secreto?",
+"start": 8.33,
+"end": 9.96
+},
+{
+"id": "c01_03",
+"chapter": 1,
+"speaker": "Tú",
+"text": "¿Cuál secreto?",
+"start": 10.46,
+"end": 11.38
+},
+{
+"id": "c01_04",
+"chapter": 1,
+"speaker": "Director",
+"text": "Perfecto.",
+"start": 11.88,
+"end": 12.68
+},
+{
+"id": "c01_05",
+"chapter": 1,
+"speaker": "Narrador",
+"text": "Te contratan ese mismo día. Tu contrato dice que trabajas en \"Seguros Águila\". Y que no puedes decirle a nadie que trabajas en Seguros Águila.",
+"start": 13.18,
+"end": 20.37
+},
+{
+"id": "c02_01",
+"chapter": 2,
+"speaker": "Narrador",
+"text": "La agente Morales te enseña tres cosas: mirar sin que te vean, hablar sin decir nada y nunca usar tu nombre real.",
+"start": 22.57,
+"end": 29.13
+},
+{
+"id": "c02_02",
+"chapter": 2,
+"speaker": "Morales",
+"text": "Desde hoy te llamas Halcón.",
+"start": 29.63,
+"end": 31.07
+},
+{
+"id": "c02_03",
+"chapter": 2,
+"speaker": "Tú",
+"text": "¿Puedo ser Tiburón?",
+"start": 31.57,
+"end": 32.68
+},
+{
+"id": "c02_04",
+"chapter": 2,
+"speaker": "Morales",
+"text": "Halcón.",
+"start": 33.18,
+"end": 33.78
+},
+{
+"id": "c02_05",
+"chapter": 2,
+"speaker": "Narrador",
+"text": "La primera semana aprendes a disfrazarte. La segunda, a salir de una habitación cerrada. La tercera, a no reírte cuando Morales se cae del muro.",
+"start": 34.28,
+"end": 44.94
+},
+{
+"id": "c02_06",
+"chapter": 2,
+"speaker": "Morales",
+"text": "Eso no pasó.",
+"start": 45.44,
+"end": 46.43
+},
+{
+"id": "c03_01",
+"chapter": 3,
+"speaker": "Narrador",
+"text": "Tu primera misión: sentarte en un café con el periódico al revés y esperar a un hombre de sombrero rojo. Esperas seis horas. Te tomas once cafés.\n\nEl hombre nunca llega. Era una prueba de paciencia. La pasaste porque no te fuiste.",
+"start": 48.63,
+"end": 63.61
+},
+{
+"id": "c04_01",
+"chapter": 4,
+"speaker": "Mamá",
+"text": "¿Y en qué trabajas ahora, mijo?",
+"start": 65.81,
+"end": 67.49
+},
+{
+"id": "c04_02",
+"chapter": 4,
+"speaker": "Tú",
+"text": "En una empresa de seguros.",
+"start": 67.99,
+"end": 69.13
+},
+{
+"id": "c04_03",
+"chapter": 4,
+"speaker": "Mamá",
+"text": "¿Y por qué tienes tres pasaportes en la mochila?",
+"start": 69.63,
+"end": 72.32
+},
+{
+"id": "c04_04",
+"chapter": 4,
+"speaker": "Narrador",
+"text": "Esa noche aprendes la lección más difícil del espionaje: las mamás siempre saben.",
+"start": 72.82,
+"end": 78.1
+},
+{
+"id": "c05_01",
+"chapter": 5,
+"speaker": "Narrador",
+"text": "Un año después, el Director te llama a su oficina.",
+"start": 80.3,
+"end": 83.25
+},
+{
+"id": "c05_02",
+"chapter": 5,
+"speaker": "Director",
+"text": "Halcón, tengo una nueva misión. Es la más peligrosa de todas.",
+"start": 83.75,
+"end": 89.16
+},
+{
+"id": "c05_03",
+"chapter": 5,
+"speaker": "Narrador",
+"text": "Abres la carpeta. Dice: cena de Navidad con toda la familia. Nadie puede saber nada.",
+"start": 89.66,
+"end": 94.38
+},
+{
+"id": "c05_04",
+"chapter": 5,
+"speaker": "Tú",
+"text": "¿No puedo ir a otro país?",
+"start": 94.88,
+"end": 96.16
+},
+{
+"id": "c05_05",
+"chapter": 5,
+"speaker": "Director",
+"text": "Buena suerte, Halcón.",
+"start": 96.66,
+"end": 98.2
+},
+{
+"id": "c06_01",
+"chapter": 6,
+"speaker": "Narrador",
+"text": "¿Tú podrías guardar un secreto así? Déjalo en los comentarios. Y suscríbete… pero no se lo digas a nadie.",
+"start": 100.4,
+"end": 107.43
+}
+],
+"words": [
+{
+"w": "Te",
+"line": 0,
+"start": 0.8,
+"end": 0.91
+},
+{
+"w": "llaman",
+"line": 0,
+"start": 0.91,
+"end": 1.25
+},
+{
+"w": "para",
+"line": 0,
+"start": 1.25,
+"end": 1.53
+},
+{
+"w": "una",
+"line": 0,
+"start": 1.53,
+"end": 1.79
+},
+{
+"w": "entrevista",
+"line": 0,
+"start": 1.79,
+"end": 2.43
+},
+{
+"w": "de",
+"line": 0,
+"start": 2.43,
+"end": 2.55
+},
+{
+"w": "trabajo.",
+"line": 0,
+"start": 2.55,
+"end": 3.07
+},
+{
+"w": "No",
+"line": 0,
+"start": 3.41,
+"end": 3.59
+},
+{
+"w": "hay",
+"line": 0,
+"start": 3.59,
+"end": 3.75
+},
+{
+"w": "letrero,",
+"line": 0,
+"start": 3.75,
+"end": 4.27
+},
+{
+"w": "no",
+"line": 0,
+"start": 4.43,
+"end": 4.47
+},
+{
+"w": "hay",
+"line": 0,
+"start": 4.47,
+"end": 4.61
+},
+{
+"w": "ventanas,",
+"line": 0,
+"start": 4.61,
+"end": 5.15
+},
+{
+"w": "y",
+"line": 0,
+"start": 5.15,
+"end": 5.41
+},
+{
+"w": "el",
+"line": 0,
+"start": 5.41,
+"end": 5.59
+},
+{
+"w": "hombre",
+"line": 0,
+"start": 5.59,
+"end": 5.89
+},
+{
+"w": "que",
+"line": 0,
+"start": 5.89,
+"end": 6.05
+},
+{
+"w": "te",
+"line": 0,
+"start": 6.05,
+"end": 6.21
+},
+{
+"w": "entrevista",
+"line": 0,
+"start": 6.21,
+"end": 6.83
+},
+{
+"w": "no",
+"line": 0,
+"start": 6.83,
+"end": 6.95
+},
+{
+"w": "dice",
+"line": 0,
+"start": 6.95,
+"end": 7.19
+},
+{
+"w": "su",
+"line": 0,
+"start": 7.19,
+"end": 7.41
+},
+{
+"w": "nombre.",
+"line": 0,
+"start": 7.41,
+"end": 7.75
+},
+{
+"w": "¿Sabe",
+"line": 1,
+"start": 8.33,
+"end": 8.64
+},
+{
+"w": "guardar",
+"line": 1,
+"start": 8.64,
+"end": 9.1
+},
+{
+"w": "un",
+"line": 1,
+"start": 9.1,
+"end": 9.2
+},
+{
+"w": "secreto?",
+"line": 1,
+"start": 9.2,
+"end": 9.76
+},
+{
+"w": "¿Cuál",
+"line": 2,
+"start": 10.46,
+"end": 10.71
+},
+{
+"w": "secreto?",
+"line": 2,
+"start": 10.71,
+"end": 11.27
+},
+{
+"w": "Perfecto.",
+"line": 3,
+"start": 11.88,
+"end": 12.53
+},
+{
+"w": "Te",
+"line": 4,
+"start": 13.18,
+"end": 13.27
+},
+{
+"w": "contratan",
+"line": 4,
+"start": 13.27,
+"end": 13.71
+},
+{
+"w": "ese",
+"line": 4,
+"start": 13.71,
+"end": 13.81
+},
+{
+"w": "mismo",
+"line": 4,
+"start": 13.81,
+"end": 14.01
+},
+{
+"w": "día.",
+"line": 4,
+"start": 14.01,
+"end": 14.27
+},
+{
+"w": "Tu",
+"line": 4,
+"start": 14.71,
+"end": 14.79
+},
+{
+"w": "contrato",
+"line": 4,
+"start": 14.79,
+"end": 15.19
+},
+{
+"w": "dice",
+"line": 4,
+"start": 15.19,
+"end": 15.37
+},
+{
+"w": "que",
+"line": 4,
+"start": 15.37,
+"end": 15.53
+},
+{
+"w": "trabajas",
+"line": 4,
+"start": 15.53,
+"end": 16.05
+},
+{
+"w": "en",
+"line": 4,
+"start": 16.05,
+"end": 16.19
+},
+{
+"w": "\"Seguros",
+"line": 4,
+"start": 16.19,
+"end": 16.57
+},
+{
+"w": "Águila\".",
+"line": 4,
+"start": 16.57,
+"end": 16.97
+},
+{
+"w": "Y",
+"line": 4,
+"start": 16.97,
+"end": 17.55
+},
+{
+"w": "que",
+"line": 4,
+"start": 17.55,
+"end": 17.67
+},
+{
+"w": "no",
+"line": 4,
+"start": 17.67,
+"end": 17.79
+},
+{
+"w": "puedes",
+"line": 4,
+"start": 17.79,
+"end": 18.07
+},
+{
+"w": "decirle",
+"line": 4,
+"start": 18.07,
+"end": 18.49
+},
+{
+"w": "a",
+"line": 4,
+"start": 18.49,
+"end": 18.55
+},
+{
+"w": "nadie",
+"line": 4,
+"start": 18.55,
+"end": 18.75
+},
+{
+"w": "que",
+"line": 4,
+"start": 18.75,
+"end": 18.95
+},
+{
+"w": "trabajas",
+"line": 4,
+"start": 18.95,
+"end": 19.45
+},
+{
+"w": "en",
+"line": 4,
+"start": 19.45,
+"end": 19.57
+},
+{
+"w": "Seguros",
+"line": 4,
+"start": 19.57,
+"end": 19.93
+},
+{
+"w": "Águila.",
+"line": 4,
+"start": 19.93,
+"end": 20.31
+},
+{
+"w": "La",
+"line": 5,
+"start": 22.57,
+"end": 22.74
+},
+{
+"w": "agente",
+"line": 5,
+"start": 22.74,
+"end": 23.1
+},
+{
+"w": "Morales",
+"line": 5,
+"start": 23.1,
+"end": 23.56
+},
+{
+"w": "te",
+"line": 5,
+"start": 23.56,
+"end": 23.72
+},
+{
+"w": "enseña",
+"line": 5,
+"start": 23.72,
+"end": 24.12
+},
+{
+"w": "tres",
+"line": 5,
+"start": 24.12,
+"end": 24.3
+},
+{
+"w": "cosas:",
+"line": 5,
+"start": 24.3,
+"end": 24.68
+},
+{
+"w": "mirar",
+"line": 5,
+"start": 25.0,
+"end": 25.3
+},
+{
+"w": "sin",
+"line": 5,
+"start": 25.3,
+"end": 25.38
+},
+{
+"w": "que",
+"line": 5,
+"start": 25.38,
+"end": 25.56
+},
+{
+"w": "te",
+"line": 5,
+"start": 25.56,
+"end": 25.7
+},
+{
+"w": "vean,",
+"line": 5,
+"start": 25.7,
+"end": 26.06
+},
+{
+"w": "hablar",
+"line": 5,
+"start": 26.2,
+"end": 26.44
+},
+{
+"w": "sin",
+"line": 5,
+"start": 26.44,
+"end": 26.64
+},
+{
+"w": "decir",
+"line": 5,
+"start": 26.64,
+"end": 26.94
+},
+{
+"w": "nada",
+"line": 5,
+"start": 26.94,
+"end": 27.32
+},
+{
+"w": "y",
+"line": 5,
+"start": 27.32,
+"end": 27.66
+},
+{
+"w": "nunca",
+"line": 5,
+"start": 27.66,
+"end": 27.9
+},
+{
+"w": "usar",
+"line": 5,
+"start": 27.9,
+"end": 28.26
+},
+{
+"w": "tu",
+"line": 5,
+"start": 28.26,
+"end": 28.42
+},
+{
+"w": "nombre",
+"line": 5,
+"start": 28.42,
+"end": 28.68
+},
+{
+"w": "real.",
+"line": 5,
+"start": 28.68,
+"end": 28.98
+},
+{
+"w": "Desde",
+"line": 6,
+"start": 29.63,
+"end": 29.8
+},
+{
+"w": "hoy",
+"line": 6,
+"start": 29.8,
+"end": 30.06
+},
+{
+"w": "te",
+"line": 6,
+"start": 30.06,
+"end": 30.2
+},
+{
+"w": "llamas",
+"line": 6,
+"start": 30.2,
+"end": 30.56
+},
+{
+"w": "Halcón.",
+"line": 6,
+"start": 30.56,
+"end": 30.94
+},
+{
+"w": "¿Puedo",
+"line": 7,
+"start": 31.6,
+"end": 31.92
+},
+{
+"w": "ser",
+"line": 7,
+"start": 31.92,
+"end": 32.1
+},
+{
+"w": "Tiburón?",
+"line": 7,
+"start": 32.1,
+"end": 32.6
+},
+{
+"w": "Halcón.",
+"line": 8,
+"start": 33.22,
+"end": 33.67
+},
+{
+"w": "La",
+"line": 9,
+"start": 34.28,
+"end": 34.43
+},
+{
+"w": "primera",
+"line": 9,
+"start": 34.43,
+"end": 34.67
+},
+{
+"w": "semana",
+"line": 9,
+"start": 34.67,
+"end": 35.17
+},
+{
+"w": "aprendes",
+"line": 9,
+"start": 35.17,
+"end": 36.39
+},
+{
+"w": "a",
+"line": 9,
+"start": 36.39,
+"end": 36.45
+},
+{
+"w": "disfrazarte.",
+"line": 9,
+"start": 36.45,
+"end": 37.15
+},
+{
+"w": "La",
+"line": 9,
+"start": 37.59,
+"end": 37.71
+},
+{
+"w": "segunda,",
+"line": 9,
+"start": 37.71,
+"end": 38.15
+},
+{
+"w": "a",
+"line": 9,
+"start": 38.15,
+"end": 39.05
+},
+{
+"w": "salir",
+"line": 9,
+"start": 39.05,
+"end": 39.25
+},
+{
+"w": "de",
+"line": 9,
+"start": 39.25,
+"end": 39.41
+},
+{
+"w": "una",
+"line": 9,
+"start": 39.41,
+"end": 39.57
+},
+{
+"w": "habitación",
+"line": 9,
+"start": 39.57,
+"end": 40.11
+},
+{
+"w": "cerrada.",
+"line": 9,
+"start": 40.11,
+"end": 40.79
+},
+{
+"w": "La",
+"line": 9,
+"start": 41.19,
+"end": 41.27
+},
+{
+"w": "tercera,",
+"line": 9,
+"start": 41.27,
+"end": 41.73
+},
+{
+"w": "a",
+"line": 9,
+"start": 41.73,
+"end": 42.51
+},
+{
+"w": "no",
+"line": 9,
+"start": 42.51,
+"end": 42.59
+},
+{
+"w": "reírte",
+"line": 9,
+"start": 42.59,
+"end": 43.13
+},
+{
+"w": "cuando",
+"line": 9,
+"start": 43.13,
+"end": 43.65
+},
+{
+"w": "Morales",
+"line": 9,
+"start": 43.65,
+"end": 44.17
+},
+{
+"w": "se",
+"line": 9,
+"start": 44.17,
+"end": 44.33
+},
+{
+"w": "cae",
+"line": 9,
+"start": 44.33,
+"end": 44.55
+},
+{
+"w": "del",
+"line": 9,
+"start": 44.55,
+"end": 44.65
+},
+{
+"w": "muro.",
+"line": 9,
+"start": 44.65,
+"end": 44.95
+},
+{
+"w": "Eso",
+"line": 10,
+"start": 45.48,
+"end": 45.73
+},
+{
+"w": "no",
+"line": 10,
+"start": 45.73,
+"end": 45.89
+},
+{
+"w": "pasó.",
+"line": 10,
+"start": 45.89,
+"end": 46.17
+},
+{
+"w": "Tu",
+"line": 11,
+"start": 48.63,
+"end": 48.74
+},
+{
+"w": "primera",
+"line": 11,
+"start": 48.74,
+"end": 49.08
+},
+{
+"w": "misión:",
+"line": 11,
+"start": 49.08,
+"end": 49.66
+},
+{
+"w": "sentarte",
+"line": 11,
+"start": 50.0,
+"end": 50.62
+},
+{
+"w": "en",
+"line": 11,
+"start": 50.62,
+"end": 50.78
+},
+{
+"w": "un",
+"line": 11,
+"start": 50.78,
+"end": 50.88
+},
+{
+"w": "café",
+"line": 11,
+"start": 50.88,
+"end": 51.26
+},
+{
+"w": "con",
+"line": 11,
+"start": 51.26,
+"end": 51.66
+},
+{
+"w": "el",
+"line": 11,
+"start": 51.66,
+"end": 51.82
+},
+{
+"w": "periódico",
+"line": 11,
+"start": 51.82,
+"end": 52.34
+},
+{
+"w": "al",
+"line": 11,
+"start": 52.34,
+"end": 52.44
+},
+{
+"w": "revés",
+"line": 11,
+"start": 52.44,
+"end": 52.92
+},
+{
+"w": "y",
+"line": 11,
+"start": 52.98,
+"end": 53.06
+},
+{
+"w": "esperar",
+"line": 11,
+"start": 53.06,
+"end": 53.4
+},
+{
+"w": "a",
+"line": 11,
+"start": 53.4,
+"end": 53.62
+},
+{
+"w": "un",
+"line": 11,
+"start": 53.62,
+"end": 53.78
+},
+{
+"w": "hombre",
+"line": 11,
+"start": 53.78,
+"end": 54.16
+},
+{
+"w": "de",
+"line": 11,
+"start": 54.16,
+"end": 54.52
+},
+{
+"w": "sombrero",
+"line": 11,
+"start": 54.52,
+"end": 55.08
+},
+{
+"w": "rojo.",
+"line": 11,
+"start": 55.08,
+"end": 55.64
+},
+{
+"w": "Esperas",
+"line": 11,
+"start": 55.78,
+"end": 56.16
+},
+{
+"w": "seis",
+"line": 11,
+"start": 56.16,
+"end": 56.46
+},
+{
+"w": "horas.",
+"line": 11,
+"start": 56.46,
+"end": 56.8
+},
+{
+"w": "Te",
+"line": 11,
+"start": 57.1,
+"end": 57.16
+},
+{
+"w": "tomas",
+"line": 11,
+"start": 57.16,
+"end": 57.54
+},
+{
+"w": "once",
+"line": 11,
+"start": 57.54,
+"end": 57.8
+},
+{
+"w": "cafés.",
+"line": 11,
+"start": 57.8,
+"end": 58.48
+},
+{
+"w": "El",
+"line": 11,
+"start": 58.72,
+"end": 58.82
+},
+{
+"w": "hombre",
+"line": 11,
+"start": 58.82,
+"end": 59.08
+},
+{
+"w": "nunca",
+"line": 11,
+"start": 59.08,
+"end": 59.32
+},
+{
+"w": "llega.",
+"line": 11,
+"start": 59.32,
+"end": 59.82
+},
+{
+"w": "Era",
+"line": 11,
+"start": 60.08,
+"end": 60.22
+},
+{
+"w": "una",
+"line": 11,
+"start": 60.22,
+"end": 60.4
+},
+{
+"w": "prueba",
+"line": 11,
+"start": 60.4,
+"end": 60.7
+},
+{
+"w": "de",
+"line": 11,
+"start": 60.7,
+"end": 60.9
+},
+{
+"w": "paciencia.",
+"line": 11,
+"start": 60.9,
+"end": 61.6
+},
+{
+"w": "La",
+"line": 11,
+"start": 61.86,
+"end": 61.94
+},
+{
+"w": "pasaste",
+"line": 11,
+"start": 61.94,
+"end": 62.36
+},
+{
+"w": "porque",
+"line": 11,
+"start": 62.36,
+"end": 62.68
+},
+{
+"w": "no",
+"line": 11,
+"start": 62.68,
+"end": 62.88
+},
+{
+"w": "te",
+"line": 11,
+"start": 62.88,
+"end": 63.04
+},
+{
+"w": "fuiste.",
+"line": 11,
+"start": 63.04,
+"end": 63.48
+},
+{
+"w": "¿Y",
+"line": 12,
+"start": 65.81,
+"end": 65.96
+},
+{
+"w": "en",
+"line": 12,
+"start": 65.96,
+"end": 66.06
+},
+{
+"w": "qué",
+"line": 12,
+"start": 66.06,
+"end": 66.18
+},
+{
+"w": "trabajas",
+"line": 12,
+"start": 66.18,
+"end": 66.72
+},
+{
+"w": "ahora,",
+"line": 12,
+"start": 66.72,
+"end": 66.98
+},
+{
+"w": "mijo?",
+"line": 12,
+"start": 67.1,
+"end": 67.42
+},
+{
+"w": "En",
+"line": 13,
+"start": 67.99,
+"end": 68.12
+},
+{
+"w": "una",
+"line": 13,
+"start": 68.12,
+"end": 68.26
+},
+{
+"w": "empresa",
+"line": 13,
+"start": 68.26,
+"end": 68.56
+},
+{
+"w": "de",
+"line": 13,
+"start": 68.56,
+"end": 68.74
+},
+{
+"w": "seguros.",
+"line": 13,
+"start": 68.74,
+"end": 68.94
+},
+{
+"w": "¿Y",
+"line": 14,
+"start": 69.66,
+"end": 69.78
+},
+{
+"w": "por",
+"line": 14,
+"start": 69.78,
+"end": 69.98
+},
+{
+"w": "qué",
+"line": 14,
+"start": 69.98,
+"end": 70.12
+},
+{
+"w": "tienes",
+"line": 14,
+"start": 70.12,
+"end": 70.44
+},
+{
+"w": "tres",
+"line": 14,
+"start": 70.44,
+"end": 70.7
+},
+{
+"w": "pasaportes",
+"line": 14,
+"start": 70.7,
+"end": 71.48
+},
+{
+"w": "en",
+"line": 14,
+"start": 71.48,
+"end": 71.6
+},
+{
+"w": "la",
+"line": 14,
+"start": 71.6,
+"end": 71.7
+},
+{
+"w": "mochila?",
+"line": 14,
+"start": 71.7,
+"end": 72.18
+},
+{
+"w": "Esa",
+"line": 15,
+"start": 72.82,
+"end": 73.07
+},
+{
+"w": "noche",
+"line": 15,
+"start": 73.07,
+"end": 73.31
+},
+{
+"w": "aprendes",
+"line": 15,
+"start": 73.31,
+"end": 74.19
+},
+{
+"w": "la",
+"line": 15,
+"start": 74.19,
+"end": 74.27
+},
+{
+"w": "lección",
+"line": 15,
+"start": 74.27,
+"end": 74.69
+},
+{
+"w": "más",
+"line": 15,
+"start": 74.69,
+"end": 74.95
+},
+{
+"w": "difícil",
+"line": 15,
+"start": 74.95,
+"end": 75.43
+},
+{
+"w": "del",
+"line": 15,
+"start": 75.43,
+"end": 75.67
+},
+{
+"w": "espionaje:",
+"line": 15,
+"start": 75.67,
+"end": 76.35
+},
+{
+"w": "las",
+"line": 15,
+"start": 76.59,
+"end": 76.73
+},
+{
+"w": "mamás",
+"line": 15,
+"start": 76.73,
+"end": 77.25
+},
+{
+"w": "siempre",
+"line": 15,
+"start": 77.31,
+"end": 77.49
+},
+{
+"w": "saben.",
+"line": 15,
+"start": 77.49,
+"end": 78.01
+},
+{
+"w": "Un",
+"line": 16,
+"start": 80.3,
+"end": 80.47
+},
+{
+"w": "año",
+"line": 16,
+"start": 80.47,
+"end": 80.61
+},
+{
+"w": "después,",
+"line": 16,
+"start": 80.61,
+"end": 80.97
+},
+{
+"w": "el",
+"line": 16,
+"start": 81.66,
+"end": 81.77
+},
+{
+"w": "Director",
+"line": 16,
+"start": 81.77,
+"end": 82.11
+},
+{
+"w": "te",
+"line": 16,
+"start": 82.11,
+"end": 82.29
+},
+{
+"w": "llama",
+"line": 16,
+"start": 82.29,
+"end": 82.55
+},
+{
+"w": "a",
+"line": 16,
+"start": 82.55,
+"end": 82.77
+},
+{
+"w": "su",
+"line": 16,
+"start": 82.77,
+"end": 82.87
+},
+{
+"w": "oficina.",
+"line": 16,
+"start": 82.87,
+"end": 83.27
+},
+{
+"w": "Halcón,",
+"line": 17,
+"start": 83.75,
+"end": 84.2
+},
+{
+"w": "tengo",
+"line": 17,
+"start": 84.61,
+"end": 84.88
+},
+{
+"w": "una",
+"line": 17,
+"start": 84.88,
+"end": 85.26
+},
+{
+"w": "nueva",
+"line": 17,
+"start": 85.26,
+"end": 85.58
+},
+{
+"w": "misión.",
+"line": 17,
+"start": 85.58,
+"end": 86.28
+},
+{
+"w": "Es",
+"line": 17,
+"start": 87.25,
+"end": 87.4
+},
+{
+"w": "la",
+"line": 17,
+"start": 87.4,
+"end": 87.6
+},
+{
+"w": "más",
+"line": 17,
+"start": 87.6,
+"end": 87.8
+},
+{
+"w": "peligrosa",
+"line": 17,
+"start": 87.8,
+"end": 88.48
+},
+{
+"w": "de",
+"line": 17,
+"start": 88.48,
+"end": 88.58
+},
+{
+"w": "todas.",
+"line": 17,
+"start": 88.58,
+"end": 88.84
+},
+{
+"w": "Abres",
+"line": 18,
+"start": 89.66,
+"end": 89.89
+},
+{
+"w": "la",
+"line": 18,
+"start": 89.89,
+"end": 89.99
+},
+{
+"w": "carpeta.",
+"line": 18,
+"start": 89.99,
+"end": 90.53
+},
+{
+"w": "Dice:",
+"line": 18,
+"start": 90.9,
+"end": 91.09
+},
+{
+"w": "cena",
+"line": 18,
+"start": 91.09,
+"end": 91.83
+},
+{
+"w": "de",
+"line": 18,
+"start": 91.83,
+"end": 91.93
+},
+{
+"w": "Navidad",
+"line": 18,
+"start": 91.93,
+"end": 92.27
+},
+{
+"w": "con",
+"line": 18,
+"start": 92.27,
+"end": 92.43
+},
+{
+"w": "toda",
+"line": 18,
+"start": 92.43,
+"end": 92.59
+},
+{
+"w": "la",
+"line": 18,
+"start": 92.59,
+"end": 92.69
+},
+{
+"w": "familia.",
+"line": 18,
+"start": 92.69,
+"end": 93.03
+},
+{
+"w": "Nadie",
+"line": 18,
+"start": 93.03,
+"end": 93.59
+},
+{
+"w": "puede",
+"line": 18,
+"start": 93.59,
+"end": 93.81
+},
+{
+"w": "saber",
+"line": 18,
+"start": 93.81,
+"end": 94.05
+},
+{
+"w": "nada.",
+"line": 18,
+"start": 94.05,
+"end": 94.31
+},
+{
+"w": "¿No",
+"line": 19,
+"start": 94.88,
+"end": 95.01
+},
+{
+"w": "puedo",
+"line": 19,
+"start": 95.01,
+"end": 95.25
+},
+{
+"w": "ir",
+"line": 19,
+"start": 95.25,
+"end": 95.43
+},
+{
+"w": "a",
+"line": 19,
+"start": 95.43,
+"end": 95.53
+},
+{
+"w": "otro",
+"line": 19,
+"start": 95.53,
+"end": 95.71
+},
+{
+"w": "país?",
+"line": 19,
+"start": 95.71,
+"end": 96.05
+},
+{
+"w": "Buena",
+"line": 20,
+"start": 96.66,
+"end": 96.99
+},
+{
+"w": "suerte,",
+"line": 20,
+"start": 96.99,
+"end": 97.43
+},
+{
+"w": "Halcón.",
+"line": 20,
+"start": 97.43,
+"end": 97.87
+},
+{
+"w": "¿Tú",
+"line": 21,
+"start": 100.4,
+"end": 100.51
+},
+{
+"w": "podrías",
+"line": 21,
+"start": 100.51,
+"end": 101.07
+},
+{
+"w": "guardar",
+"line": 21,
+"start": 101.07,
+"end": 101.61
+},
+{
+"w": "un",
+"line": 21,
+"start": 101.61,
+"end": 101.73
+},
+{
+"w": "secreto",
+"line": 21,
+"start": 101.73,
+"end": 102.29
+},
+{
+"w": "así?",
+"line": 21,
+"start": 102.29,
+"end": 102.55
+},
+{
+"w": "Déjalo",
+"line": 21,
+"start": 103.23,
+"end": 103.59
+},
+{
+"w": "en",
+"line": 21,
+"start": 103.59,
+"end": 103.67
+},
+{
+"w": "los",
+"line": 21,
+"start": 103.67,
+"end": 103.75
+},
+{
+"w": "comentarios.",
+"line": 21,
+"start": 103.75,
+"end": 104.33
+},
+{
+"w": "Y",
+"line": 21,
+"start": 104.33,
+"end": 104.75
+},
+{
+"w": "suscríbete…",
+"line": 21,
+"start": 104.75,
+"end": 105.49
+},
+{
+"w": "pero",
+"line": 21,
+"start": 105.49,
+"end": 106.13
+},
+{
+"w": "no",
+"line": 21,
+"start": 106.13,
+"end": 106.31
+},
+{
+"w": "se",
+"line": 21,
+"start": 106.31,
+"end": 106.43
+},
+{
+"w": "lo",
+"line": 21,
+"start": 106.43,
+"end": 106.53
+},
+{
+"w": "digas",
+"line": 21,
+"start": 106.53,
+"end": 106.87
+},
+{
+"w": "a",
+"line": 21,
+"start": 106.87,
+"end": 107.01
+},
+{
+"w": "nadie.",
+"line": 21,
+"start": 107.01,
+"end": 107.27
+}
+]
+}
