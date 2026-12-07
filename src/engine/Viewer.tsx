@@ -3,7 +3,6 @@ import CameraControls from "camera-controls";
 import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { catalog } from "@/core/catalog";
 import { useApp } from "@/state/appStore";
 import { useAtlas, type ViewPreset } from "@/state/atlasStore";
 import { sceneManager } from "./sceneManager";
@@ -58,6 +57,8 @@ function Rig() {
   const cmd = useAtlas((s) => s.camera);
   useEffect(() => {
     if (!cmd) return;
+    // la cámara se mueve sin que el puntero lo haga: la etiqueta de hover quedaría obsoleta
+    useAtlas.getState().hover(null);
     const target = new THREE.Vector3();
     controls.getTarget(target);
     if (cmd.kind === "reset") {
@@ -167,6 +168,7 @@ function Interaction() {
         if (id) st.pickHandler(id);
         return;
       }
+      if (st.highlighted.size || st.wrongId) st.setHighlight([]);
       st.select(id);
     };
     const onMove = (e: PointerEvent) => {
@@ -217,9 +219,7 @@ function FpsCap({ on }: { on: boolean }) {
 export function Viewer() {
   const quality = useApp((s) => s.settings.quality);
   const fpsCap = useApp((s) => s.settings.fpsCap);
-  const theme = useApp((s) => s.settings.theme);
   const dpr: [number, number] = quality === "low" ? [0.75, 1] : quality === "medium" ? [1, 1.5] : [1, 2];
-  void theme;
 
   return (
     <Canvas
@@ -247,10 +247,4 @@ export function Viewer() {
       <FpsCap on={fpsCap} />
     </Canvas>
   );
-}
-
-/** Nombre de la estructura bajo el cursor (o null). */
-export function hoveredName(): string | null {
-  const id = useAtlas.getState().hoveredId;
-  return catalog.get(id)?.nameEs ?? null;
 }

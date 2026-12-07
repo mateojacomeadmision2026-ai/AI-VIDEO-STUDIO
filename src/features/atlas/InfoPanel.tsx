@@ -190,7 +190,7 @@ function StructureInfo({ id }: { id: string }) {
   );
 }
 
-function CardBody({ card, hideNames }: { card: Card; hideNames: boolean }) {
+export function CardBody({ card, hideNames, onRelated }: { card: Card; hideNames: boolean; onRelated?: (ids: string[]) => void }) {
   const rec = card as unknown as Record<string, unknown>;
   const related = relatedStructures(card);
   return (
@@ -231,6 +231,7 @@ function CardBody({ card, hideNames }: { card: Card; hideNames: boolean }) {
                 key={r.key}
                 className="chip"
                 onClick={() => {
+                  if (onRelated) return onRelated(r.ids);
                   const a = useAtlas.getState();
                   const st = catalog.get(r.ids[0])!;
                   if (!a.visibleSystems.has(st.system)) a.setSystemVisible(st.system, true);

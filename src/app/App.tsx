@@ -5,6 +5,7 @@ import { useAtlas } from "@/state/atlasStore";
 import { AtlasPage } from "@/features/atlas/AtlasPage";
 import { HomePage } from "@/features/home/HomePage";
 import { Toast } from "@/ui/Toast";
+import { ErrorBoundary } from "@/ui/ErrorBoundary";
 
 const LibraryPage = lazy(() => import("@/features/library/LibraryPage"));
 const StudyPage = lazy(() => import("@/features/study/StudyPage"));
@@ -173,6 +174,7 @@ export function App() {
           <AtlasPage active={page === "atlas"} />
         </div>
         {page !== "atlas" && (
+          <ErrorBoundary resetKey={page}>
           <Suspense fallback={null}>
             {page === "home" && <HomePage />}
             {page === "library" && <LibraryPage />}
@@ -181,6 +183,7 @@ export function App() {
             {page === "progress" && <ProgressPage />}
             {page === "settings" && <SettingsPage />}
           </Suspense>
+          </ErrorBoundary>
         )}
       </main>
       <Toast />

@@ -16,6 +16,7 @@ THREE.Mesh.prototype.raycast = acceleratedRaycast;
 
 const HIGHLIGHT = new THREE.Color("#3d9bff");
 const HOVER = new THREE.Color("#9fd2ff");
+const WRONG = new THREE.Color("#ff4d4d");
 const BLACK = new THREE.Color(0, 0, 0);
 
 interface Entry {
@@ -143,17 +144,19 @@ export class SceneManager {
     for (const [sys, g] of this.systemGroups) g.visible = st.visibleSystems.has(sys);
 
     const sel = st.selectedId;
-    const ghost = st.ghostOthers && !!sel;
+    const hl = st.highlighted;
+    const ghost = st.ghostOthers && (!!sel || hl.size > 0);
     for (const [id, e] of this.entries) {
       const s = catalog.get(id)!;
       let visible = !st.hidden.has(id);
       if (st.isolated) visible = visible && st.isolated.has(id);
       if (st.regionFilter && s.region !== st.regionFilter) visible = false;
-      if (id === sel && !st.hidden.has(id)) visible = true;
+      const marked = id === sel || hl.has(id) || id === st.wrongId;
+      if (marked && !st.hidden.has(id)) visible = true;
       e.mesh.visible = visible;
 
       let opacity = st.systemOpacity[e.system] ?? 1;
-      if (ghost && id !== sel) opacity = Math.min(opacity, 0.12);
+      if (ghost && !marked) opacity = Math.min(opacity, 0.12);
       const transparent = opacity < 0.999;
       const m = e.material;
       if (m.transparent !== transparent) {
@@ -164,7 +167,10 @@ export class SceneManager {
       m.depthWrite = !transparent;
       e.mesh.renderOrder = transparent ? 1 : 0;
 
-      if (id === sel) {
+      if (id === st.wrongId) {
+        m.emissive.copy(WRONG);
+        m.emissiveIntensity = 0.6;
+      } else if (id === sel || hl.has(id)) {
         m.emissive.copy(HIGHLIGHT);
         m.emissiveIntensity = 0.55;
       } else if (id === st.hoveredId) {

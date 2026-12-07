@@ -28,6 +28,10 @@ interface AtlasState {
   history: string[];
   /** Modo identificación (cuestionario 3D): el clic responde en lugar de seleccionar. */
   pickHandler: ((id: string) => void) | null;
+  /** Resaltado adicional (recorridos, respuestas del cuestionario). */
+  highlighted: Set<string>;
+  /** Estructura marcada como respuesta incorrecta (rojo). */
+  wrongId: string | null;
 
   select(id: string | null, opts?: { focus?: boolean }): void;
   hover(id: string | null): void;
@@ -47,6 +51,7 @@ interface AtlasState {
   resetView(): void;
   resetAll(): void;
   setPickHandler(h: ((id: string) => void) | null): void;
+  setHighlight(ids: string[], wrongId?: string | null): void;
 }
 
 let nonce = 0;
@@ -68,6 +73,8 @@ export const useAtlas = create<AtlasState>((set, get) => ({
   camera: null,
   history: [],
   pickHandler: null,
+  highlighted: new Set(),
+  wrongId: null,
 
   select(id, opts) {
     const history = id ? [id, ...get().history.filter((h) => h !== id)].slice(0, 30) : get().history;
@@ -112,9 +119,12 @@ export const useAtlas = create<AtlasState>((set, get) => ({
       isolated: null,
       regionFilter: null,
       ghostOthers: false,
+      highlighted: new Set(),
+      wrongId: null,
       visibleSystems: defaultVisible(),
       systemOpacity: defaultOpacity(),
       camera: { kind: "reset", nonce: ++nonce },
     }),
   setPickHandler: (h) => set({ pickHandler: h }),
+  setHighlight: (ids, wrongId = null) => set({ highlighted: new Set(ids), wrongId }),
 }));
