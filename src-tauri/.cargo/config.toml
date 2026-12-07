@@ -1,0 +1,5 @@
+# Compilación cruzada opcional desde Linux hacia Windows (MinGW-w64).
+# En Windows nativo se usa el toolchain MSVC por defecto y este bloque no interviene.
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc"
+ar = "x86_64-w64-mingw32-ar"

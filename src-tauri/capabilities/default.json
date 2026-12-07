@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permisos mínimos de la ventana principal de CORPUS 3D",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

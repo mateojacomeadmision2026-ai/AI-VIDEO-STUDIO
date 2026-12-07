@@ -1,0 +1,555 @@
+# CORPUS 3D — Nomenclatura en español (Terminologia Anatomica, uso hispano)
+# Columnas: nombre inglés base (sin lateralidad, sin ", nsn") <TAB> nombre en español <TAB> género del sustantivo al que se aplica la lateralidad (m, f, mp, fp)
+# La lateralidad (derecho/izquierda...) se añade automáticamente al final según el género.
+# Fuente de referencia terminológica: Terminologia Anatomica (FIPAT, TA2 2019) y Latarjet-Ruiz Liard, Anatomía Humana, 5.ª ed.
+# Revisión: traducción realizada por el equipo de desarrollo; marcar errores en docs/CONTENT_GUIDE.md.
+abdominal part of pectoralis major	Porción abdominal del músculo pectoral mayor	m
+abductor digiti minimi of foot	Músculo abductor del dedo pequeño del pie	m
+abductor digiti minimi of hand	Músculo abductor del dedo meñique de la mano	f
+abductor hallucis	Músculo abductor del dedo gordo	m
+abductor pollicis brevis	Músculo abductor corto del pulgar	m
+abductor pollicis longus	Músculo abductor largo del pulgar	m
+accessory short gyrus	Giro corto accesorio de la ínsula	f
+acromial part of deltoid	Porción acromial del músculo deltoides	m
+adductor brevis	Músculo aductor corto	m
+adductor longus	Músculo aductor largo	m
+adductor magnus	Músculo aductor mayor	m
+adductor minimus	Músculo aductor mínimo	m
+adrenal gland	Glándula suprarrenal	f
+amygdala	Cuerpo amigdalino (amígdala cerebral)	m
+anconeus	Músculo ancóneo	m
+angular gyrus	Giro angular	m
+anterior belly of digastric	Vientre anterior del músculo digástrico	m
+anterior commissure	Comisura anterior	f
+anterior interventricular branch of coronary artery	Rama interventricular anterior de la arteria coronaria	f
+anterior limb of internal capsule	Brazo anterior de la cápsula interna	f
+anterior papillary muscle of ventricle	Músculo papilar anterior del ventrículo	m
+anterior part of superior temporal gyrus	Parte anterior del giro temporal superior	m
+aponeurosis of epicranius	Aponeurosis epicraneal (galea aponeurótica)	f
+appendix	Apéndice vermiforme	m
+arch of aorta	Arco de la aorta	m
+ascending aorta	Aorta ascendente	f
+ascending part of trapezius	Porción ascendente del músculo trapecio	m
+atlas	Atlas (primera vértebra cervical)	m
+axis	Axis (segunda vértebra cervical)	m
+body of sternum	Cuerpo del esternón	m
+brachialis	Músculo braquial	m
+brachiocephalic artery	Tronco braquiocefálico	m
+brachiocephalic vein	Vena braquiocefálica	f
+brachioradialis	Músculo braquiorradial	m
+brachium of inferior colliculus	Brazo del colículo inferior	m
+brachium of superior colliculus	Brazo del colículo superior	m
+bronchus	Bronquio principal	m
+buccinator	Músculo buccinador	m
+calcaneal tendon	Tendón calcáneo (de Aquiles)	m
+calcaneus	Calcáneo	m
+capitate	Hueso grande (capitado)	m
+caudate nucleus	Núcleo caudado	m
+celiac artery	Tronco celíaco	m
+central canal of spinal cord	Conducto central de la médula espinal	f
+cerebellum	Cerebelo	m
+cerebral aqueduct	Acueducto del mesencéfalo (de Silvio)	m
+cervical rotator	Músculos rotadores cervicales	mp
+choroid plexus of cerebral hemisphere	Plexo coroideo del hemisferio cerebral	m
+cingulate gyrus	Giro del cíngulo	m
+circumflex branch of coronary artery	Rama circunfleja de la arteria coronaria	f
+clavicle	Clavícula	f
+clavicular part of deltoid	Porción clavicular del músculo deltoides	m
+clavicular part of pectoralis major	Porción clavicular del músculo pectoral mayor	m
+coccygeus	Músculo coccígeo (isquiococcígeo)	m
+colon	Colon	m
+commissure of fornix of forebrain	Comisura del fórnix	f
+common carotid artery	Arteria carótida común	f
+common hepatic artery	Arteria hepática común	f
+common iliac artery	Arteria ilíaca común	f
+common iliac vein	Vena ilíaca común	f
+coracobrachialis	Músculo coracobraquial	m
+coronary sinus	Seno coronario	m
+corpus callosum	Cuerpo calloso	m
+corpus cavernosum of penis	Cuerpo cavernoso del pene	m
+corpus spongiosum of penis	Cuerpo esponjoso del pene	m
+corrugator supercilii	Músculo corrugador de la ceja	m
+costal cartilage	Cartílago costal	m
+cuboid bone	Hueso cuboides	m
+deep head of flexor pollicis brevis	Cabeza profunda del músculo flexor corto del pulgar	m
+deep part of masseter	Porción profunda del músculo masetero	m
+deferent duct	Conducto deferente	m
+depressor anguli oris	Músculo depresor del ángulo de la boca	m
+depressor labii inferioris	Músculo depresor del labio inferior	m
+depressor septi nasi	Músculo depresor del tabique nasal	m
+descending aorta	Aorta descendente	f
+descending part of trapezius	Porción descendente del músculo trapecio	m
+diaphragm	Diafragma	m
+distal phalanx of big toe	Falange distal del dedo gordo del pie	m
+distal phalanx of fourth toe	Falange distal del cuarto dedo del pie	m
+distal phalanx of index finger	Falange distal del dedo índice	m
+distal phalanx of little finger	Falange distal del dedo meñique	m
+distal phalanx of little toe	Falange distal del dedo pequeño del pie	m
+distal phalanx of middle finger	Falange distal del dedo medio	m
+distal phalanx of ring finger	Falange distal del dedo anular	m
+distal phalanx of second toe	Falange distal del segundo dedo del pie	m
+distal phalanx of third toe	Falange distal del tercer dedo del pie	m
+distal phalanx of thumb	Falange distal del pulgar	m
+duodenum	Duodeno	m
+ear	Oreja (pabellón auricular)	f
+eighth rib	Octava costilla	f
+eighth thoracic vertebra	Octava vértebra torácica	f
+eleventh rib	Undécima costilla	f
+eleventh thoracic vertebra	Undécima vértebra torácica	f
+epididymis	Epidídimo	m
+esophagus	Esófago	m
+ethmoid	Hueso etmoides	m
+extensor carpi radialis brevis	Músculo extensor radial corto del carpo	m
+extensor carpi radialis longus	Músculo extensor radial largo del carpo	m
+extensor digiti minimi	Músculo extensor del dedo meñique	m
+extensor digitorum	Músculo extensor de los dedos	m
+extensor digitorum brevis	Músculo extensor corto de los dedos	m
+extensor digitorum longus	Músculo extensor largo de los dedos	m
+extensor hallucis brevis	Músculo extensor corto del dedo gordo	m
+extensor hallucis longus	Músculo extensor largo del dedo gordo	m
+extensor indicis	Músculo extensor del índice	m
+extensor pollicis brevis	Músculo extensor corto del pulgar	m
+extensor pollicis longus	Músculo extensor largo del pulgar	m
+external anal sphincter	Músculo esfínter externo del ano	m
+external iliac artery	Arteria ilíaca externa	f
+external iliac vein	Vena ilíaca externa	f
+external intercostal muscle	Músculos intercostales externos	mp
+external oblique	Músculo oblicuo externo del abdomen	m
+eyeball	Globo ocular	m
+femur	Fémur	m
+fibula	Fíbula (peroné)	f
+fibularis brevis	Músculo fibular corto (peroneo corto)	m
+fibularis longus	Músculo fibular largo (peroneo largo)	m
+fibularis tertius	Músculo fibular tercero (peroneo anterior)	m
+fifth cervical vertebra	Quinta vértebra cervical	f
+fifth costal cartilage	Quinto cartílago costal	m
+fifth lumbar vertebra	Quinta vértebra lumbar	f
+fifth metacarpal bone	Quinto hueso metacarpiano	m
+fifth metatarsal bone	Quinto hueso metatarsiano	m
+fifth rib	Quinta costilla	f
+fifth thoracic vertebra	Quinta vértebra torácica	f
+first costal cartilage	Primer cartílago costal	m
+first lumbar vertebra	Primera vértebra lumbar	f
+first lumbrical of foot	Primer músculo lumbrical del pie	m
+first metacarpal bone	Primer hueso metacarpiano	m
+first metatarsal bone	Primer hueso metatarsiano	m
+first plantar interosseous of foot	Primer músculo interóseo plantar del pie	m
+first rib	Primera costilla	f
+first thoracic vertebra	Primera vértebra torácica	f
+flexor accessorius	Músculo cuadrado plantar (flexor accesorio)	m
+flexor carpi radialis	Músculo flexor radial del carpo	m
+flexor digiti minimi brevis of foot	Músculo flexor corto del dedo pequeño del pie	m
+flexor digiti minimi brevis of hand	Músculo flexor corto del dedo meñique de la mano	f
+flexor digitorum brevis	Músculo flexor corto de los dedos	m
+flexor digitorum longus	Músculo flexor largo de los dedos	m
+flexor digitorum profundus	Músculo flexor profundo de los dedos	m
+flexor hallucis longus	Músculo flexor largo del dedo gordo	m
+flexor pollicis longus	Músculo flexor largo del pulgar	m
+flexor retinaculum of wrist	Retináculo de los músculos flexores de la muñeca	f
+fornix of forebrain	Fórnix	m
+fourth cervical vertebra	Cuarta vértebra cervical	f
+fourth costal cartilage	Cuarto cartílago costal	m
+fourth lumbar vertebra	Cuarta vértebra lumbar	f
+fourth lumbrical of foot	Cuarto músculo lumbrical del pie	m
+fourth metacarpal bone	Cuarto hueso metacarpiano	m
+fourth metatarsal bone	Cuarto hueso metatarsiano	m
+fourth rib	Cuarta costilla	f
+fourth thoracic vertebra	Cuarta vértebra torácica	f
+fourth ventricle	Cuarto ventrículo	m
+free taenia	Tenia libre del colon	f
+frontal bone	Hueso frontal	m
+frontalis	Vientre frontal del músculo occipitofrontal	m
+fusiform gyrus	Giro fusiforme	m
+gallbladder	Vesícula biliar	f
+gastric artery	Arteria gástrica	f
+gemellus inferior	Músculo gemelo inferior	m
+gemellus superior	Músculo gemelo superior	m
+geniohyoid	Músculo genihioideo	m
+gingiva of lower jaw	Encía de la mandíbula	f
+gingiva of upper jaw	Encía del maxilar	f
+glans penis	Glande del pene	m
+globus pallidus	Globo pálido	m
+gluteus maximus	Músculo glúteo mayor	m
+gluteus medius	Músculo glúteo medio	m
+gluteus minimus	Músculo glúteo menor	m
+gracilis	Músculo grácil	m
+great cardiac vein	Vena cardíaca magna	f
+habenula	Habénula	f
+hamate	Hueso ganchoso	m
+hip bone	Hueso coxal	m
+hippocampus	Hipocampo	m
+humeral head of extensor carpi ulnaris	Cabeza humeral del músculo extensor cubital del carpo	m
+humeral head of flexor carpi ulnaris	Cabeza humeral del músculo flexor cubital del carpo	m
+humeral head of pronator teres	Cabeza humeral del músculo pronador redondo	m
+humeroulnar head of flexor digitorum superficialis	Cabeza humerocubital del músculo flexor superficial de los dedos	m
+humerus	Húmero	m
+hyoid bone	Hueso hioides	m
+hypothalamus	Hipotálamo	m
+ileum	Íleon	m
+iliacus	Músculo ilíaco	m
+iliococcygeus	Músculo iliococcígeo	m
+iliocostalis cervicis	Músculo iliocostal del cuello	m
+iliocostalis lumborum	Músculo iliocostal lumbar	m
+iliocostalis thoracis	Músculo iliocostal torácico	m
+iliotibial tract	Tracto iliotibial	m
+inferior colliculus	Colículo inferior	m
+inferior mesenteric artery	Arteria mesentérica inferior	f
+inferior nasal concha	Cornete nasal inferior	m
+inferior oblique part of longus colli	Porción oblicua inferior del músculo largo del cuello	m
+inferior temporal gyrus	Giro temporal inferior	m
+inferior vena cava	Vena cava inferior	f
+infraspinatus muscle	Músculo infraespinoso	m
+inguinal ligament	Ligamento inguinal	m
+innermost intercostal muscle	Músculos intercostales íntimos	mp
+insula	Ínsula	f
+intermediate cuneiform bone	Hueso cuneiforme intermedio	m
+intermediate tendon	Tendón intermedio del músculo digástrico	m
+internal iliac artery	Arteria ilíaca interna	f
+internal iliac vein	Vena ilíaca interna	f
+internal intercostal muscle	Músculos intercostales internos	mp
+internal jugular vein	Vena yugular interna	f
+internal oblique	Músculo oblicuo interno del abdomen	m
+interosseous membrane of forearm	Membrana interósea del antebrazo	m
+interosseous membrane of leg	Membrana interósea de la pierna	f
+interpeduncular fossa	Fosa interpeduncular	f
+interventricular foramen	Agujero interventricular (de Monro)	m
+intervertebral disk of axis	Disco intervertebral C2-C3	m
+intervertebral disk of eighth thoracic vertebra	Disco intervertebral T8-T9	m
+intervertebral disk of eleventh thoracic vertebra	Disco intervertebral T11-T12	m
+intervertebral disk of fifth cervical vertebra	Disco intervertebral C5-C6	m
+intervertebral disk of fifth lumbar vertebra	Disco intervertebral L5-S1	m
+intervertebral disk of fifth thoracic vertebra	Disco intervertebral T5-T6	m
+intervertebral disk of first lumbar vertebra	Disco intervertebral L1-L2	m
+intervertebral disk of first thoracic vertebra	Disco intervertebral T1-T2	m
+intervertebral disk of fourth cervical vertebra	Disco intervertebral C4-C5	m
+intervertebral disk of fourth lumbar vertebra	Disco intervertebral L4-L5	m
+intervertebral disk of fourth thoracic vertebra	Disco intervertebral T4-T5	m
+intervertebral disk of ninth thoracic vertebra	Disco intervertebral T9-T10	m
+intervertebral disk of second lumbar vertebra	Disco intervertebral L2-L3	m
+intervertebral disk of second thoracic vertebra	Disco intervertebral T2-T3	m
+intervertebral disk of seventh cervical vertebra	Disco intervertebral C7-T1	m
+intervertebral disk of seventh thoracic vertebra	Disco intervertebral T7-T8	m
+intervertebral disk of sixth cervical vertebra	Disco intervertebral C6-C7	m
+intervertebral disk of sixth thoracic vertebra	Disco intervertebral T6-T7	m
+intervertebral disk of tenth thoracic vertebra	Disco intervertebral T10-T11	m
+intervertebral disk of third cervical vertebra	Disco intervertebral C3-C4	m
+intervertebral disk of third lumbar vertebra	Disco intervertebral L3-L4	m
+intervertebral disk of third thoracic vertebra	Disco intervertebral T3-T4	m
+intervertebral disk of twelfth thoracic vertebra	Disco intervertebral T12-L1	m
+jejunum	Yeyuno	m
+kidney	Riñón	m
+labial part of mouth	Labios de la boca	mp
+lacrimal bone	Hueso lagrimal	m
+lamina terminalis	Lámina terminal	f
+lateral cuneiform bone	Hueso cuneiforme lateral	m
+lateral geniculate body	Cuerpo geniculado lateral	m
+lateral head of flexor hallucis brevis	Cabeza lateral del músculo flexor corto del dedo gordo	m
+lateral head of gastrocnemius	Cabeza lateral del músculo gastrocnemio	m
+lateral head of triceps brachii	Cabeza lateral del músculo tríceps braquial	m
+lateral ventricle	Ventrículo lateral	m
+latissimus dorsi	Músculo dorsal ancho	m
+levator anguli oris	Músculo elevador del ángulo de la boca	m
+levator labii superioris	Músculo elevador del labio superior	m
+levator labii superioris alaeque nasi	Músculo elevador del labio superior y del ala de la nariz	m
+levator scapulae	Músculo elevador de la escápula	m
+linea alba	Línea alba	f
+liver	Hígado	m
+lobe of thymus	Lóbulo del timo	m
+long head of biceps brachii	Cabeza larga del músculo bíceps braquial	m
+long head of biceps femoris	Cabeza larga del músculo bíceps femoral	m
+long head of triceps brachii	Cabeza larga del músculo tríceps braquial	m
+long plantar ligament	Ligamento plantar largo	m
+longissimus capitis	Músculo longísimo de la cabeza	m
+longissimus cervicis	Músculo longísimo del cuello	m
+longissimus thoracis	Músculo longísimo del tórax	m
+longus capitis	Músculo largo de la cabeza	m
+lower central secondary incisor tooth	Incisivo central inferior permanente	m
+lower first secondary molar tooth	Primer molar inferior permanente	m
+lower first secondary premolar tooth	Primer premolar inferior permanente	m
+lower head of lateral pterygoid	Cabeza inferior del músculo pterigoideo lateral	m
+lower lateral secondary incisor tooth	Incisivo lateral inferior permanente	m
+lower lobe of lung	Lóbulo inferior del pulmón	m
+lower second secondary molar tooth	Segundo molar inferior permanente	m
+lower second secondary premolar tooth	Segundo premolar inferior permanente	m
+lower secondary canine tooth	Canino inferior permanente	m
+lumbar rotator	Músculos rotadores lumbares	mp
+lunate	Hueso semilunar	m
+mammillary body	Cuerpo mamilar	m
+mandible	Mandíbula	f
+manubrium	Manubrio del esternón	m
+marginal branch of coronary artery	Rama marginal de la arteria coronaria	f
+maxilla	Maxilar	m
+medial cuneiform bone	Hueso cuneiforme medial	m
+medial geniculate body	Cuerpo geniculado medial	m
+medial head of flexor hallucis brevis	Cabeza medial del músculo flexor corto del dedo gordo	m
+medial head of gastrocnemius	Cabeza medial del músculo gastrocnemio	m
+medial head of triceps brachii	Cabeza medial del músculo tríceps braquial	m
+medial pterygoid	Músculo pterigoideo medial	m
+medulla oblongata	Bulbo raquídeo (médula oblongada)	m
+mentalis	Músculo mentoniano	m
+mesocolic taenia	Tenia mesocólica	f
+midbrain	Mesencéfalo	m
+middle cardiac vein	Vena cardíaca media	f
+middle frontal gyrus	Giro frontal medio	m
+middle lobe of lung	Lóbulo medio del pulmón	m
+middle phalanx of fourth toe	Falange media del cuarto dedo del pie	m
+middle phalanx of index finger	Falange media del dedo índice	m
+middle phalanx of little finger	Falange media del dedo meñique	m
+middle phalanx of little toe	Falange media del dedo pequeño del pie	m
+middle phalanx of middle finger	Falange media del dedo medio	m
+middle phalanx of ring finger	Falange media del dedo anular	m
+middle phalanx of second toe	Falange media del segundo dedo del pie	m
+middle phalanx of third toe	Falange media del tercer dedo del pie	m
+middle temporal gyrus	Giro temporal medio	m
+mitral valve	Válvula mitral	f
+multifidus	Músculo multífido	m
+mylohyoid	Músculo milohioideo	m
+nasal bone	Hueso nasal	m
+nasalis	Músculo nasal	m
+navicular bone of foot	Hueso navicular del pie	m
+ninth rib	Novena costilla	f
+ninth thoracic vertebra	Novena vértebra torácica	f
+oblique head of adductor hallucis	Cabeza oblicua del músculo aductor del dedo gordo	m
+oblique head of adductor pollicis	Cabeza oblicua del músculo aductor del pulgar	m
+obliquus capitis inferior	Músculo oblicuo inferior de la cabeza	m
+obliquus capitis superior	Músculo oblicuo superior de la cabeza	m
+obturator externus	Músculo obturador externo	m
+obturator internus	Músculo obturador interno	m
+occipital bone	Hueso occipital	m
+occipital lobe	Lóbulo occipital	m
+occipitalis	Vientre occipital del músculo occipitofrontal	m
+omental taenia	Tenia omental	f
+omohyoid	Músculo omohioideo	m
+opponens digiti minimi of foot	Músculo oponente del dedo pequeño del pie	m
+opponens digiti minimi of hand	Músculo oponente del dedo meñique de la mano	f
+opponens pollicis	Músculo oponente del pulgar	m
+optic chiasm	Quiasma óptico	m
+optic nerve	Nervio óptico	m
+optic tract	Tracto óptico	m
+orbicularis oris	Músculo orbicular de la boca	m
+orbital gyri straight gyrus	Giro recto (giros orbitarios)	m
+orbital part of orbicularis oculi	Porción orbitaria del músculo orbicular del ojo	m
+palatine bone	Hueso palatino	m
+palmaris longus	Músculo palmar largo	m
+palpebral part of orbicularis oculi	Porción palpebral del músculo orbicular del ojo	m
+pancreas	Páncreas	m
+pancreatic duct	Conducto pancreático	m
+papillary muscle of ventricle	Músculo papilar del ventrículo	m
+parahippocampal gyrus	Giro parahipocampal	m
+parietal bone	Hueso parietal	m
+patella	Rótula (patela)	f
+pectineus	Músculo pectíneo	m
+pectoralis minor	Músculo pectoral menor	m
+peduncle of midbrain	Pedúnculo cerebral	m
+pineal body	Glándula pineal	f
+piriformis	Músculo piriforme	m
+pisiform	Hueso pisiforme	m
+pituitary gland	Hipófisis	f
+plantaris	Músculo plantar	m
+platysma	Músculo platisma	m
+pons	Puente (protuberancia)	m
+popliteus	Músculo poplíteo	m
+postcentral gyrus	Giro poscentral	m
+posterior belly of digastric	Vientre posterior del músculo digástrico	m
+posterior commissure	Comisura posterior	f
+posterior interventricular branch of coronary artery	Rama interventricular posterior de la arteria coronaria	f
+posterior papillary muscle of ventricle	Músculo papilar posterior del ventrículo	m
+posterior part of superior temporal gyrus	Parte posterior del giro temporal superior	m
+posterolateral branch of coronary artery	Rama posterolateral de la arteria coronaria	f
+precentral gyrus	Giro precentral	m
+procerus	Músculo prócer	m
+pronator quadratus	Músculo pronador cuadrado	m
+prostate	Próstata	f
+proximal phalanx of big toe	Falange proximal del dedo gordo del pie	m
+proximal phalanx of fourth toe	Falange proximal del cuarto dedo del pie	m
+proximal phalanx of index finger	Falange proximal del dedo índice	m
+proximal phalanx of little finger	Falange proximal del dedo meñique	m
+proximal phalanx of little toe	Falange proximal del dedo pequeño del pie	m
+proximal phalanx of middle finger	Falange proximal del dedo medio	m
+proximal phalanx of ring finger	Falange proximal del dedo anular	m
+proximal phalanx of second toe	Falange proximal del segundo dedo del pie	m
+proximal phalanx of third toe	Falange proximal del tercer dedo del pie	m
+proximal phalanx of thumb	Falange proximal del pulgar	m
+psoas major	Músculo psoas mayor	m
+pubococcygeus	Músculo pubococcígeo	m
+puborectalis	Músculo puborrectal	m
+pulmonary artery	Arteria pulmonar	f
+pulmonary valve	Válvula pulmonar	f
+pulmonary vein	Vena pulmonar	f
+putamen	Putamen	m
+pyramidalis	Músculo piramidal del abdomen	m
+quadratus femoris	Músculo cuadrado femoral	m
+quadratus lumborum	Músculo cuadrado lumbar	m
+radial head of flexor digitorum superficialis	Cabeza radial del músculo flexor superficial de los dedos	m
+radius	Radio	m
+rectum	Recto	m
+rectus abdominis	Músculo recto del abdomen	m
+rectus capitis anterior	Músculo recto anterior de la cabeza	m
+rectus capitis lateralis	Músculo recto lateral de la cabeza	m
+rectus capitis posterior major	Músculo recto posterior mayor de la cabeza	m
+rectus capitis posterior minor	Músculo recto posterior menor de la cabeza	m
+rectus femoris	Músculo recto femoral	m
+renal artery	Arteria renal	f
+renal vein	Vena renal	f
+rhomboid major	Músculo romboides mayor	m
+rhomboid minor	Músculo romboides menor	m
+risorius	Músculo risorio	m
+sacrum	Sacro	m
+sartorius	Músculo sartorio	m
+scalenus anterior	Músculo escaleno anterior	m
+scalenus medius	Músculo escaleno medio	m
+scalenus posterior	Músculo escaleno posterior	m
+scaphoid	Hueso escafoides	m
+scapula	Escápula (omóplato)	f
+second costal cartilage	Segundo cartílago costal	m
+second lumbar vertebra	Segunda vértebra lumbar	f
+second lumbrical of foot	Segundo músculo lumbrical del pie	m
+second metacarpal bone	Segundo hueso metacarpiano	m
+second metatarsal bone	Segundo hueso metatarsiano	m
+second plantar interosseous of foot	Segundo músculo interóseo plantar del pie	m
+second rib	Segunda costilla	f
+second thoracic vertebra	Segunda vértebra torácica	f
+semimembranosus	Músculo semimembranoso	m
+seminal vesicle	Glándula vesicular (vesícula seminal)	f
+semispinalis capitis	Músculo semiespinoso de la cabeza	m
+semispinalis cervicis	Músculo semiespinoso del cuello	m
+semispinalis thoracis	Músculo semiespinoso del tórax	m
+semitendinosus	Músculo semitendinoso	m
+septal papillary muscle of ventricle	Músculo papilar septal del ventrículo	m
+septum pellucidum	Septo pelúcido	m
+serratus anterior	Músculo serrato anterior	m
+serratus posterior inferior	Músculo serrato posterior inferior	m
+serratus posterior superior	Músculo serrato posterior superior	m
+sesamoid bone of foot	Hueso sesamoideo del pie	m
+set of anterior cardiac veins	Venas cardíacas anteriores	fp
+set of anterior cervical intertransversarii	Músculos intertransversos anteriores del cuello	mp
+set of dorsal interossei of foot	Músculos interóseos dorsales del pie	m
+set of dorsal interossei of hand	Músculos interóseos dorsales de la mano	f
+set of interspinales cervicis	Músculos interespinosos del cuello	mp
+set of interspinales lumborum	Músculos interespinosos lumbares	mp
+set of interspinales thoracis	Músculos interespinosos torácicos	mp
+set of interventricular septal branches of coronary artery	Ramas interventriculares septales de la arteria coronaria	f
+set of lateral lumbar intertransversarius muscles	Músculos intertransversos laterales lumbares	mp
+set of levatores costarum breves	Músculos elevadores cortos de las costillas	mp
+set of levatores costarum longi	Músculos elevadores largos de las costillas	mp
+set of lumbricals of hand	Músculos lumbricales de la mano	f
+set of medial lumbar intertransversarius muscles	Músculos intertransversos mediales lumbares	mp
+set of nasal cartilages	Cartílagos nasales	mp
+set of palmar interossei of hand	Músculos interóseos palmares de la mano	f
+set of posterior cervical intertransversarii	Músculos intertransversos posteriores del cuello	mp
+set of posterior veins of ventricle	Venas posteriores del ventrículo	m
+seventh cervical vertebra	Séptima vértebra cervical (vértebra prominente)	f
+seventh costal cartilage	Séptimo cartílago costal	m
+seventh rib	Séptima costilla	f
+seventh thoracic vertebra	Séptima vértebra torácica	f
+short head of biceps brachii	Cabeza corta del músculo bíceps braquial	m
+short head of biceps femoris	Cabeza corta del músculo bíceps femoral	m
+sixth cervical vertebra	Sexta vértebra cervical	f
+sixth costal cartilage	Sexto cartílago costal	m
+sixth rib	Sexta costilla	f
+sixth thoracic vertebra	Sexta vértebra torácica	f
+skin	Piel	f
+soleus	Músculo sóleo	m
+sphenoid bone	Hueso esfenoides	m
+spinal part of deltoid	Porción espinal del músculo deltoides	m
+spinalis cervicis	Músculo espinoso del cuello	m
+spinalis thoracis	Músculo espinoso del tórax	m
+spleen	Bazo	m
+splenic artery	Arteria esplénica	f
+splenic vein	Vena esplénica	f
+splenius capitis	Músculo esplenio de la cabeza	m
+splenius cervicis	Músculo esplenio del cuello	m
+stem of coronary artery	Tronco de la arteria coronaria	f
+sternocleidomastoid	Músculo esternocleidomastoideo	m
+sternocostal part of pectoralis major	Porción esternocostal del músculo pectoral mayor	m
+sternohyoid	Músculo esternohioideo	m
+sternothyroid	Músculo esternotiroideo	m
+stomach	Estómago	m
+stria medullaris of thalamus	Estría medular del tálamo	m
+stria terminalis	Estría terminal	f
+stylohyoid	Músculo estilohioideo	m
+subclavian artery	Arteria subclavia	f
+subclavian vein	Vena subclavia	f
+subclavius	Músculo subclavio	m
+subscapularis	Músculo subescapular	m
+superficial head of flexor pollicis brevis	Cabeza superficial del músculo flexor corto del pulgar	m
+superficial part of masseter	Porción superficial del músculo masetero	m
+superior colliculus	Colículo superior	m
+superior frontal gyrus	Giro frontal superior	m
+superior mesenteric artery	Arteria mesentérica superior	f
+superior mesenteric vein	Vena mesentérica superior	f
+superior oblique part of longus colli	Porción oblicua superior del músculo largo del cuello	m
+superior parietal lobule precuneus	Lobulillo parietal superior y precúneo	m
+superior vena cava	Vena cava superior	f
+supinator	Músculo supinador	m
+supramarginal gyrus	Giro supramarginal	m
+supraspinatus	Músculo supraespinoso	m
+talus	Talus (astrágalo)	m
+temporal bone	Hueso temporal	m
+temporalis	Músculo temporal	m
+temporoparietalis	Músculo temporoparietal	m
+tendinous arch of levator ani	Arco tendinoso del músculo elevador del ano	m
+tensor fasciae latae	Músculo tensor de la fascia lata	m
+tenth rib	Décima costilla	f
+tenth thoracic vertebra	Décima vértebra torácica	f
+teres major	Músculo redondo mayor	m
+teres minor	Músculo redondo menor	m
+testis	Testículo	m
+thalamus	Tálamo	m
+third cervical vertebra	Tercera vértebra cervical	f
+third costal cartilage	Tercer cartílago costal	m
+third lumbar vertebra	Tercera vértebra lumbar	f
+third lumbrical of foot	Tercer músculo lumbrical del pie	m
+third metacarpal bone	Tercer hueso metacarpiano	m
+third metatarsal bone	Tercer hueso metatarsiano	m
+third plantar interosseous of foot	Tercer músculo interóseo plantar del pie	m
+third rib	Tercera costilla	f
+third thoracic vertebra	Tercera vértebra torácica	f
+third ventricle	Tercer ventrículo	m
+thoracic rotator	Músculos rotadores torácicos	mp
+thyrohyoid	Músculo tirohioideo	m
+thyroid cartilage	Cartílago tiroides	m
+tibia	Tibia	f
+tibialis anterior	Músculo tibial anterior	m
+tibialis posterior	Músculo tibial posterior	m
+trachea	Tráquea	f
+transverse head of adductor hallucis	Cabeza transversa del músculo aductor del dedo gordo	m
+transverse head of adductor pollicis	Cabeza transversa del músculo aductor del pulgar	m
+transverse part of trapezius	Porción transversa del músculo trapecio	m
+transversus abdominis	Músculo transverso del abdomen	m
+transversus thoracis	Músculo transverso del tórax	m
+trapezium	Hueso trapecio	m
+trapezoid	Hueso trapezoide	m
+tricuspid valve	Válvula tricúspide	f
+triquetral	Hueso piramidal	m
+trunk of coronary artery	Tronco de la arteria coronaria	f
+tuber cinereum	Túber cinereum	m
+twelfth rib	Duodécima costilla	f
+twelfth thoracic vertebra	Duodécima vértebra torácica	f
+ulna	Cúbito (ulna)	m
+ulnar head of extensor carpi ulnaris	Cabeza cubital del músculo extensor cubital del carpo	m
+ulnar head of flexor carpi ulnaris	Cabeza cubital del músculo flexor cubital del carpo	m
+ulnar head of pronator teres	Cabeza cubital del músculo pronador redondo	m
+upper central secondary incisor tooth	Incisivo central superior permanente	m
+upper first secondary molar tooth	Primer molar superior permanente	m
+upper first secondary premolar tooth	Primer premolar superior permanente	m
+upper head of lateral pterygoid	Cabeza superior del músculo pterigoideo lateral	m
+upper lateral secondary incisor tooth	Incisivo lateral superior permanente	m
+upper lobe of lung	Lóbulo superior del pulmón	m
+upper second secondary molar tooth	Segundo molar superior permanente	m
+upper second secondary premolar tooth	Segundo premolar superior permanente	m
+upper secondary canine tooth	Canino superior permanente	m
+ureter	Uréter	m
+urethra	Uretra	f
+urinary bladder	Vejiga urinaria	f
+vastus intermedius	Músculo vasto intermedio	m
+vastus lateralis	Músculo vasto lateral	m
+vastus medialis	Músculo vasto medial	m
+vertical intermediate part of longus colli	Porción vertical intermedia del músculo largo del cuello	m
+vomer	Vómer	m
+wall of heart	Pared del corazón (miocardio)	f
+white matter structure of cerebral hemisphere	Sustancia blanca del hemisferio cerebral	f
+xiphoid process	Apófisis xifoides	f
+zygomatic bone	Hueso cigomático	m
+zygomaticus major	Músculo cigomático mayor	m
+zygomaticus minor	Músculo cigomático menor	m

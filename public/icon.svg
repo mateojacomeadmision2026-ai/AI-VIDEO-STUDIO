@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16263b"/>
+      <stop offset="1" stop-color="#0a111c"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fe3d4"/>
+      <stop offset="1" stop-color="#3a8dde"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#bg)"/>
+  <!-- "C" de CORPUS como órbita de rotación 3D -->
+  <path d="M736 318 A300 300 0 1 0 736 706" fill="none" stroke="url(#ring)" stroke-width="64" stroke-linecap="round"/>
+  <ellipse cx="512" cy="512" rx="300" ry="96" fill="none" stroke="#7fe3d4" stroke-opacity="0.35" stroke-width="18" transform="rotate(-24 512 512)"/>
+  <!-- columna estilizada -->
+  <g fill="#e9f1f8">
+    <rect x="482" y="330" width="60" height="44" rx="16"/>
+    <rect x="476" y="392" width="72" height="48" rx="18"/>
+    <rect x="470" y="458" width="84" height="52" rx="20"/>
+    <rect x="466" y="528" width="92" height="56" rx="22"/>
+    <rect x="470" y="602" width="84" height="54" rx="22"/>
+  </g>
+  <circle cx="742" cy="318" r="30" fill="#7fe3d4"/>
+</svg>
