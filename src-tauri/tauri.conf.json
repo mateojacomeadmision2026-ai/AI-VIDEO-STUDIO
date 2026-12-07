@@ -28,7 +28,10 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis", "msi"],
+    "targets": [
+      "nsis",
+      "msi"
+    ],
     "publisher": "CORPUS 3D",
     "copyright": "Código: MIT. Modelos 3D: BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
     "category": "Education",
@@ -42,13 +45,25 @@
       "icons/icon.ico"
     ],
     "windows": {
-      "webviewInstallMode": { "type": "embedBootstrapper" },
+      "webviewInstallMode": {
+        "type": "embedBootstrapper"
+      },
       "nsis": {
-        "languages": ["Spanish", "English"],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
         "displayLanguageSelector": false,
         "installMode": "currentUser"
       },
-      "wix": { "language": "es-ES" }
-    }
+      "wix": {
+        "language": "es-ES"
+      }
+    },
+    "resources": {
+      "../ASSET_LICENSES.md": "ASSET_LICENSES.md",
+      "../LICENSE": "LICENSE.txt"
+    },
+    "license": "MIT"
   }
 }

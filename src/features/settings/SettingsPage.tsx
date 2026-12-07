@@ -1,6 +1,7 @@
 import { Cpu, Database, Keyboard, Monitor, RotateCcw, Trash2 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { catalog } from "@/core/catalog";
+import { BP3D_CREDIT, BP3D_LICENSE_URL } from "@/core/credits";
 import { ALL_CARDS, coveredStructureCount } from "@/content";
 import { repo, runningInDesktop } from "@/persistence";
 import { nativeDbInfo, type DbInfo } from "@/persistence/sqliteRepository";
@@ -144,7 +145,9 @@ export default function SettingsPage() {
               <dt>Tamaño</dt><dd>{(db.sizeBytes / 1024).toFixed(0)} KB · esquema v{db.schemaVersion}</dd>
               <dt>Versión</dt><dd>CORPUS 3D {db.appVersion}</dd>
             </>)}
-            <dt>Modelos 3D</dt><dd>{catalog.structures.length} estructuras de BodyParts3D 3.0 (CC BY-SA 2.1 JP)</dd>
+            <dt>Modelos 3D</dt><dd>{catalog.structures.length} estructuras de BodyParts3D 3.0, simplificadas y convertidas a GLB (obra derivada bajo CC BY-SA 2.1 JP)</dd>
+            <dt>Crédito</dt><dd>{BP3D_CREDIT} · {BP3D_LICENSE_URL}</dd>
+            <dt>Código</dt><dd>Licencia MIT. Tipografía Inter (OFL 1.1), iconos Lucide (ISC). Registro completo en ASSET_LICENSES.md y docs/DEPENDENCIES.md.</dd>
             <dt>Fichas</dt><dd>{ALL_CARDS.length} fichas que cubren {coveredStructureCount()} estructuras · {ALL_CARDS.filter((c) => c.review === "reviewed").length} revisadas</dd>
             <dt>Conexión</dt><dd>No se requiere internet, cuenta ni licencia.</dd>
           </dl>

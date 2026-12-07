@@ -12,6 +12,7 @@ import { useApp } from "@/state/appStore";
 import { useAtlas } from "@/state/atlasStore";
 import { openInAtlas } from "@/state/navigation";
 import { Stat } from "@/ui/controls";
+import { BP3D_CREDIT } from "@/core/credits";
 import { quizLaunch, studyLaunch } from "@/state/launch";
 
 function showSystem(id: SystemId) {
@@ -143,8 +144,8 @@ export function HomePage() {
         </div>
 
         <p className="faint small" style={{ marginTop: 30 }}>
-          Modelos anatómicos: BodyParts3D, © The Database Center for Life Science (DBCLS), licencia CC BY-SA 2.1 Japón. Ver «Licencias»
-          en la documentación incluida.
+          Modelos anatómicos: {BP3D_CREDIT}. Los modelos se han simplificado y convertido para esta aplicación (obra derivada,
+          misma licencia). Detalles en ASSET_LICENSES.md, instalado junto a la aplicación.
         </p>
       </div>
     </div>
