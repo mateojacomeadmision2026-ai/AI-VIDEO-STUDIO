@@ -1,3 +1,4 @@
+import { safeJSONStorage } from '@/lib/idbStorage';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { clampYear } from '@/domain/time/dates';
@@ -47,6 +48,6 @@ export const useTime = create<TimeState>()(
       setPlaying: (playing) => set({ playing }),
       setSpeed: (speed) => set({ speed }),
     }),
-    { name: 'timeatlas-time', version: 1, partialize: (s) => ({ year: s.year, zoom: s.zoom, speed: s.speed }) },
+    { name: 'timeatlas-time', version: 1, storage: safeJSONStorage, partialize: (s) => ({ year: s.year, zoom: s.zoom, speed: s.speed }) },
   ),
 );

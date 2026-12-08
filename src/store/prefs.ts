@@ -1,3 +1,4 @@
+import { safeJSONStorage } from '@/lib/idbStorage';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
@@ -31,7 +32,7 @@ export const usePrefs = create<PrefsState>()(
       setGlobeQuality: (globeQuality) => set({ globeQuality }),
       reset: () => set(DEFAULTS),
     }),
-    { name: 'timeatlas-prefs', version: 1 },
+    { name: 'timeatlas-prefs', version: 1, storage: safeJSONStorage },
   ),
 );
 

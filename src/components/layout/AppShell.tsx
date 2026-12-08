@@ -134,7 +134,7 @@ export function AppShell() {
   const effective = resolveTheme(theme);
   return (
     <MotionConfig reducedMotion={reducedMotion ? 'always' : 'user'}>
-      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[80] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-white">
+      <a href="#main" onClick={(e) => { e.preventDefault(); const m = document.getElementById('main'); m?.setAttribute('tabindex', '-1'); m?.focus(); }} className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[80] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-white">
         Saltar al contenido
       </a>
       <div className="ambient min-h-dvh lg:pl-64">

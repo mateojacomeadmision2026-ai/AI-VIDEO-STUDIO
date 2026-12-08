@@ -4,14 +4,30 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { fileURLToPath, URL } from 'node:url';
 
-export default defineConfig({
+/**
+ * Modo «artifact»: compilación para el visor de artefactos de Claude (marco aislado).
+ * Rutas relativas, enrutado por hash y sin service worker (el visor no los permite).
+ */
+export default defineConfig(({ mode }) => {
+  const artifact = mode === 'artifact';
+  return {
+  base: artifact ? './' : '/',
+  define: { 'import.meta.env.VITE_ARTIFACT': JSON.stringify(artifact) },
   resolve: {
-    alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
+      ...(artifact ? { 'virtual:pwa-register/react': fileURLToPath(new URL('./src/lib/pwaStub.ts', import.meta.url)) } : {}),
+    },
+  },
+  build: {
+    target: 'es2022',
+    chunkSizeWarningLimit: 1200,
+    outDir: artifact ? 'dist-artifact' : 'dist',
   },
   plugins: [
     react(),
     tailwindcss(),
-    VitePWA({
+    !artifact && VitePWA({
       registerType: 'prompt',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
@@ -41,8 +57,5 @@ export default defineConfig({
       devOptions: { enabled: false },
     }),
   ],
-  build: {
-    target: 'es2022',
-    chunkSizeWarningLimit: 1200,
-  },
+  };
 });

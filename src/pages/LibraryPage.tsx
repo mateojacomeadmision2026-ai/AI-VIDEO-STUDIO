@@ -25,12 +25,51 @@ function RefRow({ r, extra }: { r: EntityRef; extra?: React.ReactNode }) {
   );
 }
 
+/** Confirmación dentro de la página (el visor de artefactos bloquea window.confirm). */
+function ConfirmAction({ trigger, question, confirmLabel, onConfirm }: {
+  trigger: (open: () => void) => React.ReactNode;
+  question: string;
+  confirmLabel: string;
+  onConfirm: () => void;
+}) {
+  const [open, setOpen] = useState(false);
+  if (!open) return <>{trigger(() => setOpen(true))}</>;
+  return (
+    <div role="alertdialog" aria-label={question} className="flex flex-wrap items-center gap-2 rounded-2xl border border-danger/40 bg-danger/10 px-3 py-2">
+      <span className="text-sm text-ink">{question}</span>
+      <Button size="sm" variant="primary" onClick={() => { setOpen(false); onConfirm(); }}>{confirmLabel}</Button>
+      <Button size="sm" variant="ghost" onClick={() => setOpen(false)}>Cancelar</Button>
+    </div>
+  );
+}
+
+const IN_VIEWER = import.meta.env.VITE_ARTIFACT;
+
 export default function LibraryPage() {
   const lib = useLibrary();
   const [newName, setNewName] = useState('');
   const [editing, setEditing] = useState<string | null>(null);
   const [editName, setEditName] = useState('');
   const fileRef = useRef<HTMLInputElement>(null);
+  const [pending, setPending] = useState<string | null>(null);
+  const [pasteOpen, setPasteOpen] = useState(false);
+  const [pasted, setPasted] = useState('');
+
+  const copyBackup = async () => {
+    try {
+      await navigator.clipboard.writeText(lib.exportData());
+      toast('Respaldo copiado: pégalo en Notas o en un archivo para guardarlo', 'success');
+    } catch {
+      toast('No se pudo copiar al portapapeles', 'error');
+    }
+  };
+  const applyImport = (text: string) => {
+    const r = lib.importData(text);
+    toast(r.ok ? 'Respaldo importado' : `No se pudo importar: ${r.error}`, r.ok ? 'success' : 'error');
+    setPending(null);
+    setPasted('');
+    setPasteOpen(false);
+  };
 
   const doExport = () => {
     const blob = new Blob([lib.exportData()], { type: 'application/json' });
@@ -43,22 +82,32 @@ export default function LibraryPage() {
     toast('Respaldo descargado');
   };
 
-  const doImport = async (file: File) => {
-    const text = await file.text();
-    if (!window.confirm('Importar este respaldo reemplazará tus favoritos, colecciones, historial y progreso actuales. ¿Continuar?')) return;
-    const r = lib.importData(text);
-    toast(r.ok ? 'Respaldo importado' : `No se pudo importar: ${r.error}`, r.ok ? 'success' : 'error');
-  };
+  const doImport = async (file: File) => setPending(await file.text());
 
   return (
     <div className="space-y-10">
       <PageHeader eyebrow="Sin registro · guardado en este dispositivo" title="Mi biblioteca" subtitle="Favoritos, colecciones, historial y progreso. Puedes exportarlo todo a un archivo JSON e importarlo en otro navegador." >
         <div className="mt-4 flex flex-wrap gap-2">
-          <Button icon="download" onClick={doExport} data-testid="export">Exportar JSON</Button>
-          <Button icon="upload" onClick={() => fileRef.current?.click()}>Importar JSON</Button>
+          {!IN_VIEWER && <Button icon="download" onClick={doExport} data-testid="export">Exportar JSON</Button>}
+          <Button icon="check" onClick={() => void copyBackup()}>Copiar respaldo</Button>
+          <Button icon="upload" onClick={() => fileRef.current?.click()}>Importar archivo JSON</Button>
+          <Button icon="plus" variant="ghost" onClick={() => setPasteOpen((o) => !o)} aria-expanded={pasteOpen}>Pegar respaldo</Button>
           <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" data-testid="import-input"
             onChange={(e) => { const f = e.target.files?.[0]; if (f) void doImport(f); e.target.value = ''; }} />
         </div>
+        {pasteOpen && (
+          <div className="mt-3 space-y-2">
+            <textarea value={pasted} onChange={(e) => setPasted(e.target.value)} rows={5} aria-label="Pega aquí el texto del respaldo" placeholder="Pega aquí el texto copiado con «Copiar respaldo»" className={`${inputClass} h-auto w-full py-2 font-mono text-xs`} />
+            <Button size="sm" variant="primary" disabled={!pasted.trim()} onClick={() => setPending(pasted)}>Revisar e importar</Button>
+          </div>
+        )}
+        {pending !== null && (
+          <div role="alertdialog" aria-label="Confirmar importación" className="mt-3 flex flex-wrap items-center gap-2 rounded-2xl border border-danger/40 bg-danger/10 px-3 py-2">
+            <span className="text-sm text-ink">Importar reemplazará tus favoritos, colecciones, historial y progreso actuales.</span>
+            <Button size="sm" variant="primary" onClick={() => applyImport(pending)}>Importar</Button>
+            <Button size="sm" variant="ghost" onClick={() => setPending(null)}>Cancelar</Button>
+          </div>
+        )}
       </PageHeader>
 
       {lib.lastExploration && (
@@ -108,7 +157,8 @@ export default function LibraryPage() {
                     <h3 className="flex-1 font-display text-lg font-semibold text-ink">{c.name} <span className="text-sm font-normal text-muted">({c.items.length})</span></h3>
                   )}
                   {editing !== c.id && <Button size="sm" variant="ghost" onClick={() => { setEditing(c.id); setEditName(c.name); }}>Renombrar</Button>}
-                  <IconButton icon="trash" label={`Eliminar colección ${c.name}`} size={36} onClick={() => { if (window.confirm(`¿Eliminar la colección «${c.name}»?`)) lib.deleteCollection(c.id); }} />
+                  <ConfirmAction question={`¿Eliminar «${c.name}»?`} confirmLabel="Eliminar" onConfirm={() => lib.deleteCollection(c.id)}
+                    trigger={(open) => <IconButton icon="trash" label={`Eliminar colección ${c.name}`} size={36} onClick={open} />} />
                 </div>
                 {c.items.length === 0 ? <p className="text-sm text-muted">Colección vacía.</p> : (
                   <div className="flex flex-wrap gap-2">{c.items.map((it) => <EntityLink key={`${it.type}:${it.id}`} entity={it} />)}</div>
@@ -129,7 +179,10 @@ export default function LibraryPage() {
       <section className="card p-6">
         <h2 className="font-display text-lg font-semibold text-ink">Borrar todos los datos locales</h2>
         <p className="mt-1 text-sm text-muted">Elimina favoritos, colecciones, historial y progreso de aprendizaje de este dispositivo. Exporta antes un respaldo si quieres conservarlos.</p>
-        <Button className="mt-3" variant="ghost" icon="trash" onClick={() => { if (window.confirm('¿Borrar todos los datos de tu biblioteca? Esta acción no se puede deshacer.')) { lib.resetAll(); toast('Biblioteca vaciada'); } }}>Borrar biblioteca</Button>
+        <div className="mt-3">
+          <ConfirmAction question="¿Borrar todos los datos? No se puede deshacer." confirmLabel="Borrar todo" onConfirm={() => { lib.resetAll(); toast('Biblioteca vaciada'); }}
+            trigger={(open) => <Button variant="ghost" icon="trash" onClick={open}>Borrar biblioteca</Button>} />
+        </div>
       </section>
     </div>
   );

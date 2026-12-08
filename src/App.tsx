@@ -1,5 +1,5 @@
 import { lazy } from 'react';
-import { createBrowserRouter, RouterProvider } from 'react-router';
+import { createBrowserRouter, createHashRouter, RouterProvider } from 'react-router';
 import { AppShell } from '@/components/layout/AppShell';
 import HomePage from '@/pages/HomePage';
 
@@ -50,7 +50,8 @@ export const routes = [
   },
 ];
 
-const router = createBrowserRouter(routes);
+// En el visor de artefactos solo se permite el enrutado por hash.
+const router = import.meta.env.VITE_ARTIFACT ? createHashRouter(routes) : createBrowserRouter(routes);
 
 export default function App() {
   return <RouterProvider router={router} />;
