@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>TimeAtlas — El atlas vivo de la historia</title>
+    <meta name="description" content="Explora el pasado. Comprende el presente. Atlas histórico interactivo, gratuito y en español: mapa temporal, globo 3D, civilizaciones, personajes, acontecimientos y cuestionarios." />
+    <meta name="theme-color" content="#070b14" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TimeAtlas" />
+    <meta property="og:title" content="TimeAtlas — El atlas vivo de la historia" />
+    <meta property="og:description" content="Explora el pasado. Comprende el presente." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // Aplica tema y escala tipográfica antes del primer pintado (evita destellos).
+      (function () {
+        try {
+          var raw = localStorage.getItem('timeatlas-prefs');
+          var p = raw ? JSON.parse(raw).state || {} : {};
+          var theme = p.theme || 'system';
+          var dark = theme === 'dark' || (theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          if (p.fontScale) document.documentElement.style.fontSize = (p.fontScale * 100) + '%';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot" role="status" aria-live="polite">
+        <div class="boot-mark">TIMEATLAS</div>
+        <div class="boot-sub">Explora el pasado. Comprende el presente.</div>
+      </div>
+    </div>
+    <noscript>TimeAtlas necesita JavaScript para funcionar.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
