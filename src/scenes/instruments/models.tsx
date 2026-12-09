@@ -7,7 +7,7 @@ import { useEffect, useMemo, type ReactNode } from 'react';
 import { CatmullRomCurve3, ExtrudeGeometry, Shape, TorusGeometry, TubeGeometry, Vector3, type BufferGeometry } from 'three';
 import type { InstrumentModelKind } from '@/educational-content/instruments';
 
-export const STEEL = { color: '#cfd5dc', metalness: 1, roughness: 0.24 } as const;
+const STEEL = { color: '#cfd5dc', metalness: 1, roughness: 0.24 } as const;
 const STEEL_DARK = { color: '#9aa3ad', metalness: 1, roughness: 0.32 } as const;
 const GOLD = { color: '#d6b46a', metalness: 1, roughness: 0.28 } as const;
 
@@ -255,8 +255,3 @@ export function InstrumentModel({ kind, open = 0 }: { kind: InstrumentModelKind;
   }
 }
 
-/** Longitud aproximada (cm) para encuadrar cada modelo. */
-export const MODEL_LENGTH: Record<InstrumentModelKind, number> = {
-  scalpel: 13.7, needleHolder: 15, forcepsSmooth: 15, forcepsToothed: 12.5, kelly: 14, mosquito: 12.5,
-  mayoScissors: 15, metzenbaum: 18, farabeuf: 12, needle: 7,
-};

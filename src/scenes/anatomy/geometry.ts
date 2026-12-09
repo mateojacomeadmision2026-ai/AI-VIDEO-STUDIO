@@ -111,9 +111,9 @@ export function liverGeometry(detail = 48): BufferGeometry {
     // Lóbulo derecho voluminoso (−X) que se afila hacia el lóbulo izquierdo (+X).
     const side = (p.x + 1) / 2; // 0 derecha del paciente → 1 izquierda
     const thick = 1 - 0.62 * side;
-    let y = p.y * 0.62 * thick;
+    let y = p.y * 0.78 * thick;
     // Cara diafragmática convexa, cara visceral más plana e inclinada.
-    if (y < 0) y *= 0.55;
+    if (y < 0) y *= 0.6;
     const z = p.z * 0.78 * (0.8 + 0.2 * thick);
     pos.setXYZ(i, p.x * 1.18, y + 0.12 * (1 - side) * (p.z > 0 ? -0.2 : 0.2), z);
   }

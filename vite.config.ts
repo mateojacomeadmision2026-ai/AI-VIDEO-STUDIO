@@ -43,7 +43,7 @@ export default defineConfig({
     chunkSizeWarningLimit: 1200,
     rolldownOptions: {
       output: {
-        advancedChunks: {
+        codeSplitting: {
           groups: [
             { name: 'three', test: /node_modules[\\/]three[\\/]/ },
             { name: 'r3f', test: /node_modules[\\/](@react-three|three-stdlib|camera-controls|troika|maath)/ },

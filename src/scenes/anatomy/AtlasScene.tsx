@@ -1,28 +1,12 @@
 import { useEffect, useRef } from 'react';
 import { CameraControls, ContactShadows } from '@react-three/drei';
-import { useAtlas, type AtlasView } from '@/stores/atlasStore';
+import { useThree } from '@react-three/fiber';
+import { Vector3 } from 'three';
+import { useAtlas } from '@/stores/atlasStore';
+import { VIEWS } from './views';
 import { ORGAN_BY_ID } from '@/educational-content/organs';
 import { useSettings } from '@/stores/settingsStore';
 import { AbdomenModel } from './AbdomenModel';
-
-export const VIEW_LABEL: Record<AtlasView, string> = {
-  anterior: 'Anterior',
-  oblicua: 'Oblicua',
-  'lateral-derecha': 'Lateral der.',
-  'lateral-izquierda': 'Lateral izq.',
-  superior: 'Superior',
-  posterior: 'Posterior',
-};
-
-const VIEWS: Record<AtlasView, [number, number, number, number, number, number]> = {
-  anterior: [0, 0.3, 6.4, 0, 0.1, 0],
-  oblicua: [3.8, 2.4, 4.6, 0, 0.1, 0],
-  // Lado derecho del paciente en −X.
-  'lateral-derecha': [-6.4, 0.3, 0.2, 0, 0.1, 0],
-  'lateral-izquierda': [6.4, 0.3, 0.2, 0, 0.1, 0],
-  superior: [0, 6.8, 0.6, 0, 0, 0],
-  posterior: [0, 0.3, -6.4, 0, 0.1, 0],
-};
 
 export function AtlasScene({ onPick, detail, labels }: { onPick: (id: string) => void; detail: number; labels: boolean }) {
   const ref = useRef<CameraControls>(null);
@@ -45,10 +29,23 @@ export function AtlasScene({ onPick, detail, labels }: { onPick: (id: string) =>
     void ref.current?.setLookAt(x * 1.4, y + 0.4, back ? z - 3.2 : z + 3.4, x, y, z, !reduced);
   }, [focusNonce, reduced]);
 
+  // Gancho de pruebas E2E: proyecta el punto de anclaje de un órgano a coordenadas del lienzo.
+  const { camera, size } = useThree();
+  useEffect(() => {
+    const w = window as unknown as { __sxAtlasProject?: (id: string) => { x: number; y: number } | null };
+    w.__sxAtlasProject = (id) => {
+      const info = ORGAN_BY_ID[id];
+      if (!info) return null;
+      const p = new Vector3(...info.anchor).project(camera);
+      return { x: ((p.x + 1) / 2) * size.width, y: ((1 - p.y) / 2) * size.height };
+    };
+    return () => { delete w.__sxAtlasProject; };
+  }, [camera, size]);
+
   return (
     <>
       <color attach="background" args={['#0a0d12']} />
-      <fog attach="fog" args={['#0a0d12', 9, 22]} />
+      <fog attach="fog" args={['#0a0d12', 11, 26]} />
       <hemisphereLight args={['#dfe9ff', '#1b1f27', 0.55]} />
       <directionalLight position={[3, 5, 6]} intensity={1.6} castShadow shadow-mapSize={[1024, 1024]} />
       <directionalLight position={[-4, 2, -3]} intensity={0.5} color="#9cc7ff" />
@@ -58,7 +55,7 @@ export function AtlasScene({ onPick, detail, labels }: { onPick: (id: string) =>
         ref={ref}
         makeDefault
         minDistance={1.6}
-        maxDistance={11}
+        maxDistance={14}
         dollySpeed={0.6}
         smoothTime={reduced ? 0 : 0.35}
       />

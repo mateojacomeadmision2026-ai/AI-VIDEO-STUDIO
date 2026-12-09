@@ -103,7 +103,7 @@ export const ORGANS: OrganInfo[] = [
       answer: 1,
       explanation: 'La línea alba es la unión aponeurótica de los músculos anchos en la línea media, entre ambos rectos.',
     },
-    anchor: [0, 0.2, 0.98],
+    anchor: [1.25, -0.9, 0.62],
   },
   {
     id: 'peritoneum',
@@ -123,14 +123,14 @@ export const ORGANS: OrganInfo[] = [
       answer: 1,
       explanation: 'La aorta abdominal discurre por detrás del peritoneo parietal posterior. Estómago, yeyuno y colon transverso son intraperitoneales.',
     },
-    anchor: [0, 0.2, 0.9],
+    anchor: [-1.15, -1.0, 0.55],
   },
   {
     id: 'liver',
     name: 'Hígado',
     latin: 'Hepar',
     layer: 'viscera',
-    color: '#7a2e2a',
+    color: '#93403a',
     location: 'Cuadrante superior derecho, bajo la cúpula diafragmática derecha; se extiende hacia el epigastrio y el hipocondrio izquierdo.',
     relations: ['Superior: diafragma.', 'Cara visceral: vesícula biliar, estómago, duodeno, ángulo cólico derecho y riñón derecho.', 'Posterior: vena cava inferior.'],
     function: 'Metabolismo de nutrientes, producción de bilis, síntesis de proteínas plasmáticas (incluidos factores de coagulación), almacenamiento de glucógeno y biotransformación de sustancias.',
@@ -145,7 +145,7 @@ export const ORGANS: OrganInfo[] = [
       answer: 1,
       explanation: 'La vena porta aporta la mayor parte del flujo; la arteria hepática aporta sangre oxigenada. Las venas hepáticas son de drenaje.',
     },
-    anchor: [-0.75, 1.2, 0.2],
+    anchor: [-0.75, 1.45, 0.55],
   },
   {
     id: 'gallbladder',
@@ -250,7 +250,7 @@ export const ORGANS: OrganInfo[] = [
       answer: 2,
       explanation: 'La bifurcación aórtica suele situarse a la altura de L4, con variación individual.',
     },
-    anchor: [0.12, 0, -0.55],
+    anchor: [0.12, -0.75, -0.5],
   },
   {
     id: 'ivc',
@@ -270,7 +270,7 @@ export const ORGANS: OrganInfo[] = [
       answer: 1,
       explanation: 'La vena cava inferior asciende a la derecha de la aorta en el retroperitoneo.',
     },
-    anchor: [-0.25, 0, -0.55],
+    anchor: [-0.24, 0.35, -0.5],
   },
 ];
 

@@ -205,7 +205,8 @@ export default function SutureLabPage() {
     s.mode === 'suture' ? stepsCompleted(s.suture) / stepsTotal(s.suture) : s.mode === 'trajectory' ? s.trajectory.maxArc / s.trajectory.pathLength : s.precision.index / s.precision.targets.length,
   );
   const [showResults, setShowResults] = useState(false);
-  const [panelOpen, setPanelOpen] = useState(true);
+  const [panelOpen, setPanelOpen] = useState(() => typeof window === 'undefined' || window.innerWidth >= 768);
+  const currentStep = useSutureLab((s) => (s.suture.phase === 'finished' ? null : STEP_LABEL[s.suture.step]));
   const modeInfo = useMemo(() => MODES.find((m) => m.id === mode), [mode]);
 
   useEffect(() => {
@@ -246,8 +247,8 @@ export default function SutureLabPage() {
       {/* Cabecera */}
       <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-wrap items-start justify-between gap-3 p-4 pl-16 lg:pl-5">
         <div className="pointer-events-auto max-w-md">
-          <p className="eyebrow">Laboratorio de suturas · Módulo de práctica</p>
-          <h1 className="mt-1 text-xl font-semibold tracking-tight text-white md:text-2xl">{modeInfo?.label}</h1>
+          <p className="eyebrow hidden md:block">Laboratorio de suturas · Módulo de práctica</p>
+          <h1 className="mt-1.5 text-lg font-semibold tracking-tight text-white md:mt-1 md:text-2xl">{modeInfo?.label}</h1>
           <p className="mt-1 hidden text-[12.5px] text-ink-400 sm:block">{modeInfo?.desc}</p>
           <div className="mt-2 w-48"><ProgressBar value={progress} tone={finished ? 'green' : 'blue'} /></div>
         </div>
@@ -291,6 +292,13 @@ export default function SutureLabPage() {
         )}
       </AnimatePresence>
 
+      {/* Indicación compacta en móvil cuando el panel está oculto */}
+      {!panelOpen && mode === 'suture' && currentStep && (
+        <button type="button" onClick={() => setPanelOpen(true)} className="glass absolute inset-x-3 bottom-[4.25rem] z-10 flex items-center justify-between gap-2 rounded-2xl px-4 py-2.5 text-left text-[12.5px] text-ink-100 md:hidden">
+          <span><span className="text-ink-400">Paso actual · </span>{currentStep}</span>
+          <Icon name="info" size={16} className="shrink-0 text-clinical-400" />
+        </button>
+      )}
       {/* Barra inferior: instrumentos y controles */}
       <div className="absolute inset-x-0 bottom-3 flex justify-center px-3">
         <div className="glass no-scrollbar flex max-w-full items-center gap-1 overflow-x-auto rounded-full p-1">

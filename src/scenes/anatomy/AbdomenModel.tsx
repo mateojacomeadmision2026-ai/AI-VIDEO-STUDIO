@@ -1,4 +1,4 @@
-import { useEffect, useMemo, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { type ThreeEvent } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
 import { CanvasTexture, DoubleSide, RepeatWrapping, SRGBColorSpace, type BufferGeometry, type Texture } from 'three';
@@ -110,9 +110,9 @@ function Label({ id, children }: { id: string; children: ReactNode }) {
   const selected = useAtlas((s) => s.selectedId === id);
   if (!info || !visible) return null;
   return (
-    <Html position={info.anchor} center distanceFactor={7} zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
+    <Html position={info.anchor} center distanceFactor={4.2} zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
       <div
-        className={`whitespace-nowrap rounded-full px-2.5 py-1 text-[11px] font-medium shadow-lg backdrop-blur-md ${
+        className={`whitespace-nowrap rounded-full px-2 py-0.5 text-[10px] font-medium shadow-lg backdrop-blur-md ${
           selected ? 'bg-clinical-500/90 text-white' : 'bg-ink-900/75 text-ink-100 ring-1 ring-white/10'
         }`}
       >
@@ -120,6 +120,20 @@ function Label({ id, children }: { id: string; children: ReactNode }) {
       </div>
     </Html>
   );
+}
+
+/**
+ * Monta las etiquetas un frame después del modelo. Con drei <Html> y React 19,
+ * la primera etiqueta montada en el mismo commit que el Canvas podía perderse
+ * (raíz desmontada de forma síncrona). Diferir el montaje lo evita.
+ */
+function DeferredLabels({ children }: { children: ReactNode }) {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const id = requestAnimationFrame(() => setReady(true));
+    return () => cancelAnimationFrame(id);
+  }, []);
+  return ready ? <>{children}</> : null;
 }
 
 export interface AbdomenModelProps {
@@ -140,10 +154,10 @@ export function AbdomenModel({ interactive = true, showLabels = false, detail = 
     const radial = Math.max(36, Math.round(72 * detail));
     const vertical = Math.max(24, Math.round(48 * detail));
     return {
-      skin: torsoShell(1.0, w(1.05, -1.55, 1.65), radial, vertical),
-      sub: torsoShell(0.965, w(0.95, -1.45, 1.55), radial, vertical),
-      muscle: torsoShell(0.925, w(0.85, -1.35, 1.45), radial, vertical),
-      peritoneum: torsoShell(0.875, w(0.75, -1.25, 1.35), radial, vertical),
+      skin: torsoShell(1.0, w(1.05, -1.55, 1.9), radial, vertical),
+      sub: torsoShell(0.965, w(0.95, -1.45, 1.85), radial, vertical),
+      muscle: torsoShell(0.925, w(0.85, -1.35, 1.8), radial, vertical),
+      peritoneum: torsoShell(0.875, w(0.75, -1.25, 1.75), radial, vertical),
       liver: liverGeometry(Math.round(48 * detail)),
       gallbladder: gallbladderGeometry(),
       stomach: stomachGeometry(Math.round(96 * detail)),
@@ -191,8 +205,7 @@ export function AbdomenModel({ interactive = true, showLabels = false, detail = 
         ))}
       </group>
       {showLabels && (
-        <>
-          <Label id="liver">Hígado</Label>
+        <DeferredLabels>
           <Label id="gallbladder">Vesícula biliar</Label>
           <Label id="stomach">Estómago</Label>
           <Label id="small-intestine">Intestino delgado</Label>
@@ -201,7 +214,8 @@ export function AbdomenModel({ interactive = true, showLabels = false, detail = 
           <Label id="ivc">Vena cava inferior</Label>
           <Label id="peritoneum">Peritoneo</Label>
           <Label id="abdominal-wall-muscles">Músculos</Label>
-        </>
+          <Label id="liver">Hígado</Label>
+        </DeferredLabels>
       )}
     </group>
   );

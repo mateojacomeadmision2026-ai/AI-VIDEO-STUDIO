@@ -352,8 +352,12 @@ export function SutureScene() {
     const v = [...SUTURE_VIEWS[useSutureLab.getState().view]] as Six;
     // En escritorio el panel lateral ocupa la izquierda: se desplaza el encuadre.
     if (size.width >= 900) { v[0] -= 1.6; v[3] -= 1.6; }
+    // En pantallas verticales (móvil) se aleja la cámara para que quepa la almohadilla completa.
+    const aspect = size.width / Math.max(1, size.height);
+    const k = Math.min(2.2, Math.max(1, 0.95 / aspect));
+    if (k > 1) { for (let i = 0; i < 3; i++) v[i] = v[i + 3]! + (v[i]! - v[i + 3]!) * k; }
     void controls.current?.setLookAt(...v, !prefs.reducedMotion);
-  }, [viewNonce, prefs.reducedMotion, size.width]);
+  }, [viewNonce, prefs.reducedMotion, size.width, size.height]);
 
   // Gancho de pruebas E2E: proyecta un punto de la almohadilla a coordenadas de pantalla.
   useEffect(() => {

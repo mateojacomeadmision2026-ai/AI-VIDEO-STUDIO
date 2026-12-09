@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import { SceneCanvas } from '@/components/three/SceneCanvas';
-import { AtlasScene, VIEW_LABEL } from '@/scenes/anatomy/AtlasScene';
+import { AtlasScene } from '@/scenes/anatomy/AtlasScene';
+import { VIEW_LABEL } from '@/scenes/anatomy/views';
 import { Button, IconButton } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { Pill } from '@/components/ui/Panel';
@@ -233,18 +234,18 @@ export default function AtlasPage() {
       <section className="scene-bg relative min-w-0 flex-1">
         <SceneCanvas
           label="Modelo 3D esquemático del abdomen. Usa la lista de estructuras como alternativa accesible."
-          camera={{ position: [0, 0.3, 6.4], fov: 38, near: 0.05, far: 60 }}
+          camera={{ position: [0, 0.3, 8.6], fov: 38, near: 0.05, far: 60 }}
           onPointerMissed={() => mode === 'explore' && select(null)}
         >
           <AtlasScene onPick={onPick} detail={detail} labels={showLabels && mode !== 'identify'} />
         </SceneCanvas>
 
         {/* Cabecera flotante */}
-        <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-3 p-4 pl-16 lg:pl-5">
+        <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-4 pl-16 lg:pl-5">
           <div className="pointer-events-auto">
-            <p className="eyebrow">Atlas anatómico 3D · Región abdominal</p>
-            <h1 className="mt-1 text-xl font-semibold tracking-tight text-white md:text-2xl">Abdomen</h1>
-            <p className="mt-1 max-w-sm text-[12px] text-ink-400">Representación esquemática original: respeta la topografía general, no la forma exacta de los órganos.</p>
+            <p className="eyebrow hidden md:block">Atlas anatómico 3D · Región abdominal</p>
+            <h1 className="mt-1.5 text-lg font-semibold tracking-tight text-white md:mt-1 md:text-2xl">Abdomen</h1>
+            <p className="mt-1 hidden max-w-sm text-[12px] text-ink-400 md:block">Representación esquemática original: respeta la topografía general, no la forma exacta de los órganos.</p>
           </div>
           <div className="pointer-events-auto flex gap-1.5 rounded-full p-1 glass">
             {(['explore', 'tour', 'identify'] as Mode[]).map((m) => (
@@ -252,7 +253,7 @@ export default function AtlasPage() {
                 key={m}
                 type="button"
                 onClick={() => (m === 'identify' ? startIdentify() : (setMode(m), m === 'tour' ? setTourIndex(0) : setParams({})))}
-                className={`h-8 rounded-full px-3 text-[12.5px] font-medium ${mode === m ? 'bg-white/[0.12] text-white' : 'text-ink-300 hover:text-white'}`}
+                className={`h-8 rounded-full px-2.5 text-[12px] font-medium md:px-3 md:text-[12.5px] ${mode === m ? 'bg-white/[0.12] text-white' : 'text-ink-300 hover:text-white'}`}
               >
                 {m === 'explore' ? 'Explorar' : m === 'tour' ? 'Recorrido' : 'Identificar'}
               </button>
