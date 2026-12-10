@@ -4,6 +4,7 @@ name: Publicar en GitHub Pages
 #   /<repo>/              → SURGEON X (proyecto raíz)
 #   /<repo>/physioverse/  → PHYSIOVERSE Ω (carpeta physioverse/)
 #   /<repo>/pulmolab/     → PulmoLab (carpeta pulmolab/)
+#   /<repo>/diagnosis/    → PROJECT DIAGNOSIS (carpeta diagnosis/)
 on:
   push:
     branches: [main]
@@ -31,6 +32,7 @@ jobs:
             package-lock.json
             physioverse/package-lock.json
             pulmolab/package-lock.json
+            diagnosis/package-lock.json
       - name: SURGEON X — dependencias y verificación
         run: npm ci && npm run typecheck && npm run lint && npm run test
       - name: SURGEON X — compilación
@@ -48,10 +50,19 @@ jobs:
       - name: PulmoLab — dependencias, verificación y compilación
         working-directory: pulmolab
         run: npm ci && npm run model && npm test && npm run build
+      - name: PROJECT DIAGNOSIS — dependencias y verificación
+        working-directory: diagnosis
+        run: npm ci && npm run typecheck && npm run lint && npm run test
+      - name: PROJECT DIAGNOSIS — compilación
+        working-directory: diagnosis
+        run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/diagnosis/
       - name: Ensamblar el sitio
         run: |
           cp -r physioverse/dist dist/physioverse
           cp -r pulmolab/dist dist/pulmolab
+          cp -r diagnosis/dist dist/diagnosis
           # GitHub Pages no tiene reescrituras: 404.html = index de SURGEON X, con un desvío previo
           # para las rutas profundas de PHYSIOVERSE Ω.
           BASE="/${{ github.event.repository.name }}/physioverse/"
