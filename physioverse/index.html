@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es-419" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0f17" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PHYSIOVERSE" />
+    <meta name="description" content="PHYSIOVERSE Ω: atlas anatómico 3D, biomecánica, rehabilitación, ejercicios, casos clínicos ficticios y academia de fisioterapia. Uso educativo; no sustituye la valoración profesional." />
+    <meta property="og:title" content="PHYSIOVERSE Ω" />
+    <meta property="og:description" content="Universo educativo interactivo de fisioterapia y rehabilitación." />
+    <title>PHYSIOVERSE Ω</title>
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('pv-theme') || 'null');
+        var t = p === 'light' || p === 'dark' ? p : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>PHYSIOVERSE Ω necesita JavaScript. El contenido 3D requiere WebGL.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
