@@ -61,7 +61,7 @@ Abra la dirección publicada en **Safari**, pulse **Compartir → Añadir a pant
 - [docs/ANATOMY_MODEL.md](docs/ANATOMY_MODEL.md): cómo se construye el abdomen esquemático y qué no representa.
 - [docs/REFERENCES.md](docs/REFERENCES.md): fuentes bibliográficas.
 - [docs/ASSETS_AND_LICENSES.md](docs/ASSETS_AND_LICENSES.md): origen de los recursos y licencias de dependencias.
-- [docs/DEPLOY.md](docs/DEPLOY.md): despliegue en Vercel o Netlify.
+- [docs/DEPLOY.md](docs/DEPLOY.md): despliegue en GitHub Pages, Vercel, Netlify o Cloudflare Pages.
 - [docs/STATUS.md](docs/STATUS.md): inventario honesto de lo terminado, lo parcial y lo pendiente.
 
 ## Privacidad

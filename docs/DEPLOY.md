@@ -4,6 +4,16 @@ La app es un sitio estático: `npm run build` genera `dist/`. Como es una SPA co
 
 > Este repositorio **no se ha publicado** en ningún servicio. Los pasos siguientes debe ejecutarlos el titular con su propia cuenta.
 
+## GitHub Pages (automático)
+
+El workflow `.github/workflows/deploy-pages.yml` verifica la app (tipos, lint y pruebas), la compila con `BASE_PATH=/AI-VIDEO-STUDIO/` y la publica en `https://mateojacomeadmision2026-ai.github.io/AI-VIDEO-STUDIO/`.
+
+1. El repositorio debe ser público (o tener un plan que permita Pages en repositorios privados).
+2. En **Settings → Pages → Build and deployment → Source**, elegir **GitHub Actions** (una sola vez).
+3. Fusionar los cambios en `main`. Cada *push* a `main` vuelve a publicar la app. También se puede lanzar a mano desde **Actions → Publicar en GitHub Pages → Run workflow**.
+
+GitHub Pages no admite reescrituras, así que el workflow copia `index.html` como `404.html` para que rutas como `/AI-VIDEO-STUDIO/suturas` funcionen al recargar. La ruta base se aplica al router, al manifiesto y al service worker.
+
 ## Vercel
 
 1. Importe el repositorio en Vercel.

@@ -46,4 +46,4 @@ Inventario honesto de lo terminado, lo parcial y lo pendiente. Fecha: diciembre 
 - Traducciones a otros idiomas (la estructura del contenido lo permite, pero no hay i18n).
 - Pruebas en dispositivos reales y auditoría de accesibilidad con lector de pantalla (VoiceOver/NVDA).
 - Licencia del proyecto (pendiente de decisión del titular).
-- Publicación: no se ha desplegado en ningún servicio.
+- Publicación: workflow de GitHub Pages preparado; la primera publicación depende de activar Pages y fusionar en `main`.
