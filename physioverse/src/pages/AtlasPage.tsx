@@ -141,6 +141,11 @@ export default function AtlasPage() {
   }, [region]);
 
   const results = useMemo(() => (query ? searchStructures(query, 20) : []), [query]);
+  // Si la estructura seleccionada es profunda, los músculos y la piel se vuelven translúcidos para no taparla.
+  const viewLayers = useMemo(() => {
+    if (!selected || ['musculos-superficiales', 'musculos-profundos', 'piel', 'fascias'].includes(selected.layer)) return layers;
+    return { ...layers, piel: { ...layers.piel, visible: false }, 'musculos-superficiales': { ...layers['musculos-superficiales'], opacity: Math.min(0.2, layers['musculos-superficiales'].opacity) }, 'musculos-profundos': { ...layers['musculos-profundos'], opacity: Math.min(0.28, layers['musculos-profundos'].opacity) } };
+  }, [layers, selected]);
   const regionIds = useMemo(() => (region ? ALL_STRUCTURES.filter((s) => s.regions.includes(region)).map((s) => s.id) : null), [region]);
   const isolateList = isolate && selected ? [selected.id] : regionIds;
 
@@ -259,7 +264,7 @@ export default function AtlasPage() {
           onPhase={pb.onPhase}
           durationSec={2.6}
           focus={focus}
-          layers={layers}
+          layers={viewLayers}
           selected={selected?.id ?? null}
           onSelect={select}
           isolate={isolateList}

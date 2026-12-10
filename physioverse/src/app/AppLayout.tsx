@@ -5,6 +5,7 @@ import { IconButton } from '@/design-system/components';
 import { MODULES, MOBILE_TABS, SECONDARY } from './navigation';
 import { CommandPalette } from './CommandPalette';
 import { useSettings } from '@/stores/settingsStore';
+import { useT } from '@/i18n';
 
 function Brand() {
   return (
@@ -37,6 +38,7 @@ function NavItem({ to, icon, label, onClick }: { to: string; icon: string; label
 }
 
 function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
+  const t = useT();
   return (
     <nav aria-label="Navegación principal" className="flex h-full flex-col gap-1 overflow-y-auto p-3">
       <div className="mb-3 pt-1"><Brand /></div>
@@ -46,7 +48,7 @@ function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
       <p className="eyebrow mt-4 mb-1 px-3">Personal</p>
       {SECONDARY.map((s) => <NavItem key={s.path} to={s.path} icon={s.icon} label={s.title} onClick={onNavigate} />)}
       <div className="mt-auto px-3 pt-6 text-[11px] leading-snug text-fg-3">
-        Uso educativo. No sustituye la valoración profesional.
+        {t('disclaimer.short')}
       </div>
     </nav>
   );

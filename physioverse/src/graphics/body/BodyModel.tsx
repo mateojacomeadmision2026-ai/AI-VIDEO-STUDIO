@@ -159,8 +159,8 @@ export function BodyModel({ poseRef, layers, selected, hovered, highlight, isola
         const a = act[d.part.structureId] ?? 0;
         if (mat.userData.act !== a && !mat.userData.highlighted) {
           mat.userData.act = a;
-          mat.emissive.setRGB(0.9 * a, 0.35 * a, 0.08 * a);
-          mat.emissiveIntensity = a > 0 ? 0.9 : 0;
+          mat.emissive.setRGB(0.75 * a, 0.2 * a, 0.06 * a);
+          mat.emissiveIntensity = a > 0 ? 0.55 : 0;
         }
       }
     }

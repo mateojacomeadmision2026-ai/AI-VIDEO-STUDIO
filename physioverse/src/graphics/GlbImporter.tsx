@@ -16,7 +16,7 @@ import { Callout } from '@/design-system/components';
  * por activos profesionales con licencia adecuada (ver docs/ASSETS_AND_LICENSES.md).
  */
 function matchStructure(meshName: string) {
-  const n = norm(meshName).replace(/[_.\-]+/g, ' ').replace(/\b(l|r|left|right|izq|der)\b/g, '').trim();
+  const n = norm(meshName).replace(/[_.-]+/g, ' ').replace(/\b(l|r|left|right|izq|der)\b/g, '').trim();
   if (!n) return null;
   return ALL_STRUCTURES.find((s) => {
     const cands = [s.id.replace(/_/g, ' '), norm(s.name), s.latin ? norm(s.latin).replace(/^musculus /, '') : ''];

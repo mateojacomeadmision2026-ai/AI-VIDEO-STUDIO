@@ -101,7 +101,7 @@ function writePositions(pathPts: Vector3[], o: SweepOptions, pos: Float32Array) 
     const d0 = tmpP.subVectors(pathPts[0]!, pathPts[1]!).normalize().multiplyScalar(o.radius(0) * 0.6);
     pos[idx++] = p0.x + d0.x; pos[idx++] = p0.y + d0.y; pos[idx++] = p0.z + d0.z;
     const d1 = tmpP.subVectors(pathPts[rings - 1]!, pathPts[rings - 2]!).normalize().multiplyScalar(o.radius(1) * 0.6);
-    pos[idx++] = p1.x + d1.x; pos[idx++] = p1.y + d1.y; pos[idx++] = p1.z + d1.z;
+    pos[idx] = p1.x + d1.x; pos[idx + 1] = p1.y + d1.y; pos[idx + 2] = p1.z + d1.z;
   }
 }
 

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Icon } from '@/design-system/Icon';
-import { search } from '@/services/search';
+import type { SearchItem } from '@/services/search';
 import { useUser } from '@/stores/userStore';
 import { MODULES } from './navigation';
 
@@ -12,7 +12,9 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
   const navigate = useNavigate();
   const input = useRef<HTMLInputElement>(null);
   const history = useUser((s) => s.data.history);
-  const results = useMemo(() => search(q, 40), [q]);
+  const [engine, setEngine] = useState<((q: string, n: number) => SearchItem[]) | null>(null);
+  useEffect(() => { if (open && !engine) void import('@/services/search').then((m) => setEngine(() => m.search)); }, [open, engine]);
+  const results = useMemo(() => (engine ? engine(q, 40) : []), [q, engine]);
   const quick = useMemo(
     () => [
       ...history.slice(0, 5).map((h) => ({ title: h.title, subtitle: 'Reciente', path: h.path, icon: 'history' })),
