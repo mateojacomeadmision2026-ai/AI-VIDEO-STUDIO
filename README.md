@@ -80,3 +80,7 @@ Este repositorio contiene también **PHYSIOVERSE Ω**, una plataforma educativa 
 
 Aplicación educativa independiente y offline de anatomía pulmonar y ventilación (atlas 2D/3D, fichas, lecciones, laboratorios de ventilación, espirometría, difusión, transporte de gases, V/Q y ácido–base, flashcards, casos y tutor offline). Tiene su propio `package.json`: ver [pulmolab/README.md](pulmolab/README.md). El flujo de GitHub Pages la publica en `/<repo>/pulmolab/` al fusionar en `main`:
 <https://mateojacomeadmision2026-ai.github.io/AI-VIDEO-STUDIO/pulmolab/>
+
+## PROJECT DIAGNOSIS (carpeta `diagnosis/`)
+
+Simulador educativo, gratuito y offline de razonamiento clínico «Cada síntoma es una pista»: hospital virtual con 24 casos ficticios completos (10 urgencias tiempo-dependientes), pizarra de detective, laboratorio (ECG, gasometría, frotis, Gram), esquemas de imagen, atlas 3D/2D, aula con repetición espaciada, tutor local basado en reglas y carrera con rangos que exigen seguridad. Tiene su propio `package.json`: ver [diagnosis/README.md](diagnosis/README.md). El flujo de GitHub Pages la publica en `/<repo>/diagnosis/` al fusionar en `main` (todavía no publicada).

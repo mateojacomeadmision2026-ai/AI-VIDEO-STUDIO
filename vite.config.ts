@@ -38,8 +38,8 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
         navigateFallback: `${base}index.html`,
-        // No capturar las apps publicadas en subcarpetas (/physioverse/, /pulmolab/).
-        navigateFallbackDenylist: [/\/physioverse(\/|$)/, /\/pulmolab(\/|$)/],
+        // No capturar las apps publicadas en subcarpetas (/physioverse/, /pulmolab/, /diagnosis/).
+        navigateFallbackDenylist: [/\/physioverse(\/|$)/, /\/pulmolab(\/|$)/, /\/diagnosis(\/|$)/],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
     }),
