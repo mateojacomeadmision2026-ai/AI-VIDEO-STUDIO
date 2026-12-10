@@ -1,0 +1,64 @@
+{
+  "_nota": "Especificación del MODELO ESQUEMÁTICO procedural de PulmoLab. No procede de mallas anatómicas escaneadas: es un esquema didáctico generado por scripts/build-schematic-model.mjs. Coordenadas: Y arriba, X positivo = lado izquierdo del paciente, Z positivo = anterior. Unidades aproximadas en cm. Coordenadas 'normalizadas' del pulmón: x=+1 lateral, -1 medial; y=+1 vértice, -1 base; z=+1 anterior.",
+  "lungs": {
+    "derecho": { "center": [-7.4, -4.2, 0], "axes": [6.0, 9.0, 6.6], "side": -1 },
+    "izquierdo": { "center": [7.6, -4.6, 0], "axes": [5.6, 8.8, 6.4], "side": 1 }
+  },
+  "fissures": {
+    "oblicua": { "formula": "y = a + b*z", "a": -0.25, "b": -0.6 },
+    "horizontal": { "formula": "y = h (solo pulmón derecho, por delante de la oblicua)", "h": -0.15 }
+  },
+  "segments": {
+    "seg-d-1": { "lobe": "lobulo-superior-derecho", "c": [0.1, 0.85, 0.0] },
+    "seg-d-2": { "lobe": "lobulo-superior-derecho", "c": [0.3, 0.45, -0.6] },
+    "seg-d-3": { "lobe": "lobulo-superior-derecho", "c": [0.3, 0.35, 0.6] },
+    "seg-d-4": { "lobe": "lobulo-medio", "c": [0.6, -0.35, 0.45] },
+    "seg-d-5": { "lobe": "lobulo-medio", "c": [-0.1, -0.45, 0.7] },
+    "seg-d-6": { "lobe": "lobulo-inferior-derecho", "c": [0.2, 0.0, -0.8] },
+    "seg-d-7": { "lobe": "lobulo-inferior-derecho", "c": [-0.45, -0.75, 0.0] },
+    "seg-d-8": { "lobe": "lobulo-inferior-derecho", "c": [0.3, -0.75, 0.5] },
+    "seg-d-9": { "lobe": "lobulo-inferior-derecho", "c": [0.7, -0.7, -0.1] },
+    "seg-d-10": { "lobe": "lobulo-inferior-derecho", "c": [0.2, -0.75, -0.65] },
+    "seg-i-1-2": { "lobe": "lobulo-superior-izquierdo", "c": [0.2, 0.7, -0.3] },
+    "seg-i-3": { "lobe": "lobulo-superior-izquierdo", "c": [0.3, 0.3, 0.6] },
+    "seg-i-4": { "lobe": "lobulo-superior-izquierdo", "c": [0.4, -0.2, 0.7] },
+    "seg-i-5": { "lobe": "lobulo-superior-izquierdo", "c": [0.2, -0.55, 0.75] },
+    "seg-i-6": { "lobe": "lobulo-inferior-izquierdo", "c": [0.2, 0.0, -0.8] },
+    "seg-i-7-8": { "lobe": "lobulo-inferior-izquierdo", "c": [0.0, -0.75, 0.4] },
+    "seg-i-9": { "lobe": "lobulo-inferior-izquierdo", "c": [0.7, -0.7, -0.1] },
+    "seg-i-10": { "lobe": "lobulo-inferior-izquierdo", "c": [0.2, -0.75, -0.65] }
+  },
+  "airway": [
+    { "id": "laringe", "from": [0, 11.0, 0.6], "to": [0, 15.0, 0.9], "r": 1.7 },
+    { "id": "traquea", "from": [0, 0.3, 0], "to": [0, 11.0, 0.6], "r": 0.95 },
+    { "id": "bronq-principal-d", "from": [0, 0.3, 0], "to": [-1.5, -2.2, 0.1], "r": 0.78 },
+    { "id": "bronq-lobar-sup-d", "from": [-1.3, -1.8, 0.1], "to": [-3.4, -1.2, 0.1], "r": 0.5 },
+    { "id": "bronquio-intermedio", "from": [-1.5, -2.2, 0.1], "to": [-2.2, -4.6, 0.2], "r": 0.62 },
+    { "id": "bronq-lobar-medio", "from": [-2.0, -4.0, 0.3], "to": [-3.6, -5.6, 2.2], "r": 0.42 },
+    { "id": "bronq-lobar-inf-d", "from": [-2.2, -4.6, 0.2], "to": [-3.4, -7.4, 0.0], "r": 0.58 },
+    { "id": "bronq-principal-i", "from": [0, 0.3, 0], "to": [3.3, -3.3, 0.0], "r": 0.66 },
+    { "id": "bronq-lobar-sup-i", "from": [3.3, -3.3, 0.0], "to": [4.6, -2.4, 0.5], "r": 0.5 },
+    { "id": "bronq-lingular", "from": [4.4, -2.5, 0.5], "to": [5.4, -4.4, 2.0], "r": 0.38 },
+    { "id": "bronq-lobar-inf-i", "from": [3.3, -3.3, 0.0], "to": [4.6, -6.6, -0.3], "r": 0.55 }
+  ],
+  "segmentalParents": {
+    "seg-d-1": "bronq-lobar-sup-d", "seg-d-2": "bronq-lobar-sup-d", "seg-d-3": "bronq-lobar-sup-d",
+    "seg-d-4": "bronq-lobar-medio", "seg-d-5": "bronq-lobar-medio",
+    "seg-d-6": "bronq-lobar-inf-d", "seg-d-7": "bronq-lobar-inf-d", "seg-d-8": "bronq-lobar-inf-d", "seg-d-9": "bronq-lobar-inf-d", "seg-d-10": "bronq-lobar-inf-d",
+    "seg-i-1-2": "bronq-lobar-sup-i", "seg-i-3": "bronq-lobar-sup-i",
+    "seg-i-4": "bronq-lingular", "seg-i-5": "bronq-lingular",
+    "seg-i-6": "bronq-lobar-inf-i", "seg-i-7-8": "bronq-lobar-inf-i", "seg-i-9": "bronq-lobar-inf-i", "seg-i-10": "bronq-lobar-inf-i"
+  },
+  "vessels": [
+    { "id": "tronco-pulmonar", "layer": "vasos", "color": "#3b6fd8", "r": 1.1, "points": [[0.9, -7.2, 3.4], [1.2, -5.0, 3.0], [1.0, -3.4, 2.0]] },
+    { "id": "arteria-pulmonar-d", "layer": "vasos", "color": "#3b6fd8", "r": 0.75, "points": [[1.0, -3.4, 2.0], [-0.6, -2.9, 1.5], [-2.4, -2.6, 1.3], [-3.6, -2.9, 1.2]] },
+    { "id": "arteria-pulmonar-i", "layer": "vasos", "color": "#3b6fd8", "r": 0.7, "points": [[1.0, -3.4, 2.0], [2.2, -2.0, 1.1], [3.4, -1.9, 0.2], [4.4, -2.6, -0.6]] },
+    { "id": "venas-pulmonares-d", "layer": "vasos", "color": "#d8473b", "r": 0.5, "points": [[-3.4, -4.8, 1.0], [-2.0, -5.6, 0.0], [-0.4, -6.0, -1.6]] },
+    { "id": "venas-pulmonares-d", "layer": "vasos", "color": "#d8473b", "r": 0.5, "points": [[-3.2, -6.6, 0.4], [-1.8, -6.6, -0.6], [-0.4, -6.4, -1.8]] },
+    { "id": "venas-pulmonares-i", "layer": "vasos", "color": "#d8473b", "r": 0.5, "points": [[4.2, -4.4, 0.8], [2.8, -5.4, -0.4], [1.2, -6.0, -1.7]] },
+    { "id": "venas-pulmonares-i", "layer": "vasos", "color": "#d8473b", "r": 0.5, "points": [[4.0, -6.0, 0.3], [2.6, -6.4, -0.8], [1.2, -6.4, -1.9]] },
+    { "id": "arterias-bronquiales", "layer": "vasos", "color": "#e39a2d", "r": 0.18, "points": [[1.6, -4.0, -2.6], [0.8, -1.8, -1.0], [-0.6, -1.2, -0.6], [-1.8, -2.6, -0.5]] },
+    { "id": "arterias-bronquiales", "layer": "vasos", "color": "#e39a2d", "r": 0.18, "points": [[1.6, -4.0, -2.6], [2.2, -2.6, -0.9], [3.4, -3.6, -0.6]] }
+  ],
+  "diaphragm": { "id": "diafragma", "rightApexY": -10.4, "leftApexY": -11.0, "rimY": -15.0, "halfWidth": 13.5, "halfDepth": 8.5 }
+}

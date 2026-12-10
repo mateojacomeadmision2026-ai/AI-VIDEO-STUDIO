@@ -75,3 +75,8 @@ Sin analítica, cookies de terceros ni peticiones de red tras la carga. El progr
 ## PHYSIOVERSE Ω (carpeta `physioverse/`)
 
 Este repositorio contiene también **PHYSIOVERSE Ω**, una plataforma educativa independiente de fisioterapia, anatomía funcional, biomecánica y rehabilitación (atlas 3D, centro de rehabilitación, laboratorio de biomecánica, lesiones, evaluación, ejercicios, academia, casos ficticios y biblioteca científica). Tiene su propio `package.json`: ver [physioverse/README.md](physioverse/README.md). El flujo de GitHub Pages la publica en `/<repo>/physioverse/` al fusionar en `main`.
+
+## PulmoLab (carpeta `pulmolab/`)
+
+Aplicación educativa independiente y offline de anatomía pulmonar y ventilación (atlas 2D/3D, fichas, lecciones, laboratorios de ventilación, espirometría, difusión, transporte de gases, V/Q y ácido–base, flashcards, casos y tutor offline). Tiene su propio `package.json`: ver [pulmolab/README.md](pulmolab/README.md). El flujo de GitHub Pages la publica en `/<repo>/pulmolab/` al fusionar en `main`:
+<https://mateojacomeadmision2026-ai.github.io/AI-VIDEO-STUDIO/pulmolab/>
