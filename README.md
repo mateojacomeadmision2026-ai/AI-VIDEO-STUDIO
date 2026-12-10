@@ -1,5 +1,7 @@
 # SURGEON X
 
+**Usar la app:** <https://mateojacomeadmision2026-ai.github.io/AI-VIDEO-STUDIO/>
+
 Plataforma web **educativa** de anatomía quirúrgica introductoria, instrumental y práctica de suturas en 3D. Está en español, funciona sin conexión (PWA), no usa cuentas, servidores ni claves de IA, y guarda el progreso solo en el dispositivo.
 
 > **Aviso:** SURGEON X es material de apoyo al estudio. **No forma ni acredita cirujanos**, no sustituye la formación práctica supervisada ni el criterio clínico, y no ofrece recomendaciones para pacientes. Los modelos 3D son **esquemáticos y originales**: muestran la situación relativa de las estructuras, no su forma ni su tamaño exactos.
