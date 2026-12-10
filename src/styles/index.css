@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --color-ink-950: #06080b;
+  --color-ink-900: #0a0d12;
+  --color-ink-850: #0f131a;
+  --color-ink-800: #141922;
+  --color-ink-700: #1d2430;
+  --color-ink-600: #2a3342;
+  --color-ink-500: #3b4659;
+  --color-ink-400: #5d6a80;
+  --color-ink-300: #8b97ab;
+  --color-ink-200: #b9c2d0;
+  --color-ink-100: #e3e8ef;
+
+  --color-clinical-300: #9cc7ff;
+  --color-clinical-400: #6aa9ff;
+  --color-clinical-500: #3d8bff;
+  --color-clinical-600: #2a6fe0;
+
+  --color-signal-cyan: #4fe0e6;
+  --color-signal-red: #ff5a5f;
+  --color-signal-amber: #ffbf4d;
+  --color-signal-green: #4ade9a;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-ink-900 text-ink-100 font-sans antialiased;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: color-mix(in oklab, var(--color-clinical-500) 45%, transparent); }
+  :focus-visible { outline: 2px solid var(--color-clinical-400); outline-offset: 2px; border-radius: 8px; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  .glass {
+    background: linear-gradient(180deg, rgb(30 37 48 / 0.62), rgb(16 20 27 / 0.72));
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    border: 1px solid rgb(255 255 255 / 0.07);
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 24px 60px -20px rgb(0 0 0 / 0.6);
+  }
+  .glass-strong {
+    background: linear-gradient(180deg, rgb(26 32 42 / 0.9), rgb(14 18 24 / 0.94));
+    backdrop-filter: blur(28px) saturate(150%);
+    -webkit-backdrop-filter: blur(28px) saturate(150%);
+    border: 1px solid rgb(255 255 255 / 0.08);
+  }
+  .hairline { border-color: rgb(255 255 255 / 0.07); }
+  .eyebrow { @apply text-[11px] font-medium uppercase tracking-[0.18em] text-ink-300; }
+  .scene-bg {
+    background:
+      radial-gradient(1200px 700px at 70% 30%, rgb(61 139 255 / 0.10), transparent 60%),
+      radial-gradient(900px 600px at 10% 90%, rgb(79 224 230 / 0.05), transparent 60%),
+      var(--color-ink-900);
+  }
+  .tabular { font-variant-numeric: tabular-nums; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+.safe-top { padding-top: env(safe-area-inset-top); }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+canvas { touch-action: none; }
