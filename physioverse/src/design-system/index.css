@@ -70,17 +70,17 @@
   --pv-elevated: #ffffff;
   --pv-fg: #0d1320;
   --pv-fg-2: #3c4658;
-  --pv-fg-3: #5d687c;
+  --pv-fg-3: #545e70;
   --pv-line: rgb(13 19 32 / 0.09);
   --pv-line-strong: rgb(13 19 32 / 0.18);
-  --pv-accent: #0a72d1;
+  --pv-accent: #075bab;
   --pv-accent-2: #6a4ce0;
   --pv-accent-fg: #ffffff;
   --pv-accent-soft: rgb(10 114 209 / 0.1);
-  --pv-ok: #0f8a57;
-  --pv-warn: #a86400;
-  --pv-danger: #c8312f;
-  --pv-info: #2b5fd0;
+  --pv-ok: #0a6e45;
+  --pv-warn: #8a4f00;
+  --pv-danger: #b0282a;
+  --pv-info: #234fb0;
   --pv-shadow: 0 1px 0 rgb(255 255 255 / 0.8) inset, 0 18px 40px -22px rgb(20 30 60 / 0.28);
   --pv-scene: radial-gradient(1100px 700px at 65% 25%, rgb(10 114 209 / 0.10), transparent 60%),
     radial-gradient(800px 600px at 10% 95%, rgb(106 76 224 / 0.07), transparent 60%), #eef2f8;

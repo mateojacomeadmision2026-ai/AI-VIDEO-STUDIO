@@ -122,9 +122,9 @@ function SchematicMode() {
           <select id="gon-j" className="field mt-1 w-full" value={procId} onChange={(e) => { setProcId(e.target.value); reset(); }}>{PROCS.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}</select>
           <Slider label="Ángulo del modelo (oculto al practicar)" value={modelAngle} min={isAnkle ? -20 : 0} max={isAnkle ? 20 : 130} unit="°" onChange={(v) => { setModelAngle(v); setReveal(false); }} format={(v) => (reveal ? `${v}°` : '—')} />
           <dl className="mt-2 space-y-2 text-sm">
-            <div><dt className="font-semibold text-[#ff6b6b]">Fulcro</dt><dd className="text-fg-2">{proc.fulcrum}</dd></div>
-            <div><dt className="font-semibold text-[#4cc3ff]">Brazo fijo</dt><dd className="text-fg-2">{proc.fixed}</dd></div>
-            <div><dt className="font-semibold text-[#ffc24b]">Brazo móvil</dt><dd className="text-fg-2">{proc.moving}</dd></div>
+            <div><dt className="font-semibold text-danger">Fulcro</dt><dd className="text-fg-2">{proc.fulcrum}</dd></div>
+            <div><dt className="font-semibold text-accent">Brazo fijo</dt><dd className="text-fg-2">{proc.fixed}</dd></div>
+            <div><dt className="font-semibold text-warn">Brazo móvil</dt><dd className="text-fg-2">{proc.moving}</dd></div>
             <div><dt className="font-semibold">Posición</dt><dd className="text-fg-2">{proc.position}</dd></div>
             <div><dt className="font-semibold">Referencia</dt><dd className="text-fg-2">{proc.ref} (Norkin y White, 2016)</dd></div>
           </dl>

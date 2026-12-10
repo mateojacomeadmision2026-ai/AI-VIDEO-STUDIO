@@ -69,3 +69,9 @@ Abra la dirección publicada en **Safari**, pulse **Compartir → Añadir a pant
 ## Privacidad
 
 Sin analítica, cookies de terceros ni peticiones de red tras la carga. El progreso se guarda en IndexedDB del navegador y puede exportarse o borrarse desde Configuración.
+
+---
+
+## PHYSIOVERSE Ω (carpeta `physioverse/`)
+
+Este repositorio contiene también **PHYSIOVERSE Ω**, una plataforma educativa independiente de fisioterapia, anatomía funcional, biomecánica y rehabilitación (atlas 3D, centro de rehabilitación, laboratorio de biomecánica, lesiones, evaluación, ejercicios, academia, casos ficticios y biblioteca científica). Tiene su propio `package.json`: ver [physioverse/README.md](physioverse/README.md). El flujo de GitHub Pages la publica en `/<repo>/physioverse/` al fusionar en `main`.

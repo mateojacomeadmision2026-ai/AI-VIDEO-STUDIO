@@ -13,7 +13,14 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
   const input = useRef<HTMLInputElement>(null);
   const history = useUser((s) => s.data.history);
   const [engine, setEngine] = useState<((q: string, n: number) => SearchItem[]) | null>(null);
-  useEffect(() => { if (open && !engine) void import('@/services/search').then((m) => setEngine(() => m.search)); }, [open, engine]);
+  // Precarga el índice en segundo plano para que la primera búsqueda sea inmediata.
+  useEffect(() => {
+    if (engine) return;
+    const load = () => void import('@/services/search').then((m) => setEngine(() => m.search));
+    if (open) { load(); return; }
+    const id = setTimeout(load, 1200);
+    return () => clearTimeout(id);
+  }, [open, engine]);
   const results = useMemo(() => (engine ? engine(q, 40) : []), [q, engine]);
   const quick = useMemo(
     () => [

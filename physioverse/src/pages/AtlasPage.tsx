@@ -254,6 +254,7 @@ export default function AtlasPage() {
 
   return (
     <div className="relative flex h-[calc(100dvh-7.5rem)] min-h-0 flex-1 flex-col lg:h-[calc(100dvh-3.5rem)] lg:flex-row">
+      <h1 className="sr-only">Atlas anatómico 3D{selected ? `: ${selected.name}` : ''}</h1>
       <aside className="hidden w-80 shrink-0 border-r border-line bg-bg-2/50 lg:block" aria-label="Controles del atlas">{controls}</aside>
       <div className="relative min-h-0 flex-1">
         <BodyViewer

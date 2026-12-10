@@ -86,7 +86,7 @@ export default function QuizPage() {
   return (
     <div className="mx-auto max-w-3xl">
       <PageHeader eyebrow={`${mode === 'examen' ? 'Modo examen' : mode === 'repaso' ? 'Repaso de errores' : 'Modo estudio'} · ${title}`} icon="academy" title={`Pregunta ${i + 1} de ${questions.length}`} />
-      <div className="mb-4 h-1.5 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-valuenow={i + 1} aria-valuemin={1} aria-valuemax={questions.length}><div className="h-full bg-accent transition-all" style={{ width: `${((i + 1) / questions.length) * 100}%` }} /></div>
+      <div className="mb-4 h-1.5 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-label="Progreso del cuestionario" aria-valuenow={i + 1} aria-valuemin={1} aria-valuemax={questions.length}><div className="h-full bg-accent transition-all" style={{ width: `${((i + 1) / questions.length) * 100}%` }} /></div>
       <Card>
         <div className="mb-2 flex flex-wrap gap-1.5"><Badge>{SUBJECT_BY_ID[q!.subject]?.name}</Badge><Badge tone="accent">Dificultad {q!.difficulty}</Badge>{q!.id.startsWith('gen-') && <Badge>Generada de la ficha anatómica</Badge>}</div>
         <p className="text-lg font-medium leading-snug">{q!.prompt}</p>

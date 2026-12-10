@@ -64,7 +64,7 @@ export default function SettingsPage() {
           <div className="flex flex-wrap gap-2">
             <Button icon="download" onClick={exportAll}>Exportar datos (JSON)</Button>
             <Button icon="upload" onClick={() => file.current?.click()}>Importar datos</Button>
-            <input ref={file} type="file" accept="application/json,.json" className="sr-only" onChange={(e) => e.target.files?.[0] && importFile(e.target.files[0])} />
+            <input ref={file} aria-label="Archivo de datos para importar" type="file" accept="application/json,.json" className="sr-only" onChange={(e) => e.target.files?.[0] && importFile(e.target.files[0])} />
             <Button variant="danger" icon="trash" onClick={wipe}>Borrar todos los datos</Button>
           </div>
           <p className="text-xs text-fg-3">Las importaciones se validan campo por campo; cualquier dato no reconocido se descarta.</p>

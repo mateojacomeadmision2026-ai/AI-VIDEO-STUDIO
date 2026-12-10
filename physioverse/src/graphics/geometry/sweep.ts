@@ -1,4 +1,4 @@
-import { BufferAttribute, BufferGeometry, CatmullRomCurve3, Vector3 } from 'three';
+import { BufferAttribute, BufferGeometry, CatmullRomCurve3, Sphere, Vector3 } from 'three';
 
 /**
  * Geometría de barrido: una sección elíptica que recorre una trayectoria con un perfil de radios.
@@ -35,17 +35,20 @@ const tmpP = new Vector3();
 const prevT = new Vector3();
 const axis = new Vector3();
 
+const _curve = new CatmullRomCurve3([], false, 'centripetal', 0.5);
+
 function samplePath(points: Vector3[], rings: number, out: Vector3[]) {
   if (points.length === 2) {
     for (let i = 0; i < rings; i++) out[i]!.lerpVectors(points[0]!, points[1]!, i / (rings - 1));
     return;
   }
-  const curve = new CatmullRomCurve3(points, false, 'centripetal', 0.5);
-  for (let i = 0; i < rings; i++) curve.getPointAt(i / (rings - 1), out[i]!);
+  // getPoint (sin reparametrizar por longitud de arco) es mucho más barato que getPointAt.
+  _curve.points = points;
+  for (let i = 0; i < rings; i++) _curve.getPoint(i / (rings - 1), out[i]!);
 }
 
 /** Escribe las posiciones del barrido en el array dado. */
-function writePositions(pathPts: Vector3[], o: SweepOptions, pos: Float32Array) {
+function writePositions(pathPts: Vector3[], o: SweepOptions, pos: Float32Array, nor?: Float32Array) {
   const { rings, radial } = o;
   const flat = o.flatten ?? 1;
   const caps = !!o.caps;
@@ -90,6 +93,14 @@ function writePositions(pathPts: Vector3[], o: SweepOptions, pos: Float32Array) 
       const th = (j / radial) * Math.PI * 2;
       const cx = Math.cos(th) * r * flat;
       const cy = Math.sin(th) * r;
+      if (nor) {
+        // normal exterior de la elipse (se ignora la pendiente del perfil)
+        const nx = Math.cos(th) / flat, ny = Math.sin(th);
+        let ox = tmpN.x * nx + tmpB.x * ny, oy = tmpN.y * nx + tmpB.y * ny, oz = tmpN.z * nx + tmpB.z * ny;
+        const l = Math.hypot(ox, oy, oz) || 1;
+        ox /= l; oy /= l; oz /= l;
+        nor[idx] = ox; nor[idx + 1] = oy; nor[idx + 2] = oz;
+      }
       pos[idx++] = p.x + tmpN.x * cx + tmpB.x * cy;
       pos[idx++] = p.y + tmpN.y * cx + tmpB.y * cy;
       pos[idx++] = p.z + tmpN.z * cx + tmpB.z * cy;
@@ -98,9 +109,13 @@ function writePositions(pathPts: Vector3[], o: SweepOptions, pos: Float32Array) 
   if (caps) {
     const p0 = pathPts[0]!;
     const p1 = pathPts[rings - 1]!;
-    const d0 = tmpP.subVectors(pathPts[0]!, pathPts[1]!).normalize().multiplyScalar(o.radius(0) * 0.6);
+    const d0 = tmpP.subVectors(pathPts[0]!, pathPts[1]!).normalize();
+    if (nor) { nor[idx] = d0.x; nor[idx + 1] = d0.y; nor[idx + 2] = d0.z; }
+    d0.multiplyScalar(o.radius(0) * 0.6);
     pos[idx++] = p0.x + d0.x; pos[idx++] = p0.y + d0.y; pos[idx++] = p0.z + d0.z;
-    const d1 = tmpP.subVectors(pathPts[rings - 1]!, pathPts[rings - 2]!).normalize().multiplyScalar(o.radius(1) * 0.6);
+    const d1 = tmpP.subVectors(pathPts[rings - 1]!, pathPts[rings - 2]!).normalize();
+    if (nor) { nor[idx] = d1.x; nor[idx + 1] = d1.y; nor[idx + 2] = d1.z; }
+    d1.multiplyScalar(o.radius(1) * 0.6);
     pos[idx] = p1.x + d1.x; pos[idx + 1] = p1.y + d1.y; pos[idx + 2] = p1.z + d1.z;
   }
 }
@@ -135,7 +150,7 @@ export function createSweep(points: Vector3[], o: SweepOptions): SweepGeometry {
     for (let j = 0; j < radial; j++) {
       const a = i * (radial + 1) + j;
       const b = a + radial + 1;
-      idx.push(a, b, a + 1, b, b + 1, a + 1);
+      idx.push(a, a + 1, b, b, a + 1, b + 1);
     }
   }
   if (caps) {
@@ -143,8 +158,8 @@ export function createSweep(points: Vector3[], o: SweepOptions): SweepGeometry {
     const c1 = c0 + 1;
     const last = (rings - 1) * (radial + 1);
     for (let j = 0; j < radial; j++) {
-      idx.push(c0, j + 1, j);
-      idx.push(c1, last + j, last + j + 1);
+      idx.push(c0, j, j + 1);
+      idx.push(c1, last + j + 1, last + j);
     }
   }
   const g = new BufferGeometry() as SweepGeometry;
@@ -163,12 +178,20 @@ export function createSweep(points: Vector3[], o: SweepOptions): SweepGeometry {
 /** Actualiza en sitio un barrido existente con una nueva trayectoria (músculos que siguen el movimiento). */
 export function updateSweep(g: SweepGeometry, points: Vector3[], o: SweepOptions) {
   const attr = g.getAttribute('position') as BufferAttribute;
+  const nAttr = g.getAttribute('normal') as BufferAttribute;
   const path = pathBuffer(o.rings);
   samplePath(points, o.rings, path);
-  writePositions(path, o, attr.array as Float32Array);
+  writePositions(path, o, attr.array as Float32Array, nAttr.array as Float32Array);
   attr.needsUpdate = true;
-  g.computeVertexNormals();
-  g.computeBoundingSphere();
+  nAttr.needsUpdate = true;
+  // Esfera envolvente a partir de la trayectoria (necesaria para el raycasting).
+  const bs = (g.boundingSphere ??= new Sphere());
+  bs.center.set(0, 0, 0);
+  for (const p of path) bs.center.add(p);
+  bs.center.divideScalar(path.length);
+  let r = 0;
+  for (const p of path) r = Math.max(r, p.distanceTo(bs.center));
+  bs.radius = r + Math.max(o.radius(0.5), o.radius(0), o.radius(1)) * 1.2;
 }
 
 /** Añade un atributo de color por vértice que varía a lo largo (p. ej. vientre muscular → tendón). */

@@ -4,7 +4,7 @@ import { defineConfig, devices } from '@playwright/test';
  * Pruebas E2E. Usan el Chromium instalado por Playwright con SwiftShader (WebGL por software),
  * de modo que funcionan en CI sin GPU. No sustituyen la prueba en dispositivos reales.
  */
-const PORT = 4179;
+const PORT = 4189;
 const gpuArgs = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'];
 
 export default defineConfig({

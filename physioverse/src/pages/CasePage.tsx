@@ -104,7 +104,7 @@ export default function CasePage() {
       <PageHeader eyebrow={`Caso ficticio · ${c.level}`} icon="cases" title={c.title} subtitle={c.persona} />
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
         <div>
-          <div className="mb-3 h-1.5 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-valuenow={step + 1} aria-valuemax={totalSteps}><div className="h-full bg-accent transition-all" style={{ width: `${((step + 1) / totalSteps) * 100}%` }} /></div>
+          <div className="mb-3 h-1.5 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-label="Progreso del caso" aria-valuenow={step + 1} aria-valuemax={totalSteps}><div className="h-full bg-accent transition-all" style={{ width: `${((step + 1) / totalSteps) * 100}%` }} /></div>
           <Card className="min-h-72">{content}
             <div className="mt-6 flex justify-between">
               <Button icon="chevronLeft" disabled={step === 0} onClick={() => setStep(step - 1)}>Anterior</Button>

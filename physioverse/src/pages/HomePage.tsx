@@ -55,14 +55,14 @@ export default function HomePage() {
         <div className="order-2 flex flex-col gap-3 lg:order-1">
           <div className="hidden lg:block">
             <p className="eyebrow mb-2">The Ultimate Physiotherapy &amp; Rehabilitation Universe</p>
-            <h1 className="text-4xl font-semibold leading-[1.05] tracking-tight xl:text-5xl"><span className="gradient-text">PHYSIOVERSE Ω</span></h1>
+            <p aria-hidden="true" className="text-4xl font-semibold leading-[1.05] tracking-tight xl:text-5xl"><span className="gradient-text">PHYSIOVERSE Ω</span></p>
             <p className="mt-3 text-[15px] leading-relaxed text-fg-2">Estudia anatomía funcional, biomecánica, lesiones y rehabilitación en un laboratorio interactivo que funciona sin conexión y sin cuentas.</p>
           </div>
           {MODULES.slice(0, 5).map((m, i) => <ModuleTile key={m.id} m={m} i={i} />)}
         </div>
 
         <div className="order-1 lg:order-2">
-          <div className="lg:hidden mb-4">
+          <div className="mb-4 lg:sr-only">
             <h1 className="text-3xl font-semibold tracking-tight"><span className="gradient-text">PHYSIOVERSE Ω</span></h1>
             <p className="mt-1 text-sm text-fg-2">Universo educativo de fisioterapia y rehabilitación.</p>
           </div>

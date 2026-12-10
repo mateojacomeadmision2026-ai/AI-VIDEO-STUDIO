@@ -1,5 +1,8 @@
 name: Publicar en GitHub Pages
 
+# Publica dos aplicaciones en el mismo sitio:
+#   /<repo>/              → SURGEON X (proyecto raíz)
+#   /<repo>/physioverse/  → PHYSIOVERSE Ω (carpeta physioverse/)
 on:
   push:
     branches: [main]
@@ -23,14 +26,31 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm run typecheck && npm run lint && npm run test
-      - name: Compilar para GitHub Pages
+          cache-dependency-path: |
+            package-lock.json
+            physioverse/package-lock.json
+      - name: SURGEON X — dependencias y verificación
+        run: npm ci && npm run typecheck && npm run lint && npm run test
+      - name: SURGEON X — compilación
         run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
-      # GitHub Pages no tiene reescrituras: 404.html = index.html permite abrir rutas profundas (/suturas, /atlas...).
-      - run: cp dist/index.html dist/404.html && touch dist/.nojekyll
+      - name: PHYSIOVERSE Ω — dependencias y verificación
+        working-directory: physioverse
+        run: npm ci && npm run typecheck && npm run lint && npm run test
+      - name: PHYSIOVERSE Ω — compilación
+        working-directory: physioverse
+        run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/physioverse/
+      - name: Ensamblar el sitio
+        run: |
+          cp -r physioverse/dist dist/physioverse
+          # GitHub Pages no tiene reescrituras: 404.html = index de SURGEON X, con un desvío previo
+          # para las rutas profundas de PHYSIOVERSE Ω.
+          BASE="/${{ github.event.repository.name }}/physioverse/"
+          sed "s#<head>#<head><script>(function(){var b='${BASE}';var p=location.pathname;if(p.indexOf(b)===0){location.replace(b+'?redirect='+encodeURIComponent(p+location.search+location.hash));}})();</script>#" dist/index.html > dist/404.html
+          touch dist/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

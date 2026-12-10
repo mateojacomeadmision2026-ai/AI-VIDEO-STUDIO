@@ -42,7 +42,7 @@ export default function AcademyPage() {
                   <div className="min-w-0"><Link to={`/academia/${s.id}`} className="font-semibold hover:underline">{s.name}</Link><p className="mt-0.5 text-[13px] text-fg-2">{s.description}</p></div>
                 </div>
                 <div className="mt-3 flex flex-wrap gap-1.5"><Badge tone={LEVEL_TONE[s.level]}>{s.level}</Badge><Badge>{s.lessons.length} lecciones · {done} completadas</Badge><Badge>{st.total} preguntas</Badge></div>
-                <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-surface-2" aria-label={`Preguntas vistas: ${st.seen} de ${st.total}`}><div className="h-full bg-accent" style={{ width: `${st.total ? (st.seen / st.total) * 100 : 0}%` }} /></div>
+                <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-valuemin={0} aria-valuemax={st.total} aria-valuenow={st.seen} aria-label={`Preguntas vistas: ${st.seen} de ${st.total}`}><div className="h-full bg-accent" style={{ width: `${st.total ? (st.seen / st.total) * 100 : 0}%` }} /></div>
                 <div className="mt-auto flex gap-2 pt-3"><Link to={`/academia/${s.id}`}><Button size="sm">Lecciones</Button></Link><Link to={`/academia/quiz?subject=${s.id}`}><Button size="sm" variant="primary" disabled={!st.total}>Cuestionario</Button></Link></div>
               </Card>
             );

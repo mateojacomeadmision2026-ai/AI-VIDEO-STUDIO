@@ -219,7 +219,7 @@ export function RefList({ ids, title = 'Referencias' }: { ids: string[]; title?:
           return (
             <li key={r!.id} className="text-[13px] leading-snug text-fg-2">
               <span className="font-medium text-fg">{citeShort(r!)}.</span> {r!.title}. <span className="text-fg-3">{r!.source}.</span>{' '}
-              {href && <a className="text-accent underline-offset-2 hover:underline" href={href} target="_blank" rel="noreferrer">{r!.doi ? `doi:${r!.doi}` : 'enlace'}</a>}
+              {href && <a className="text-accent underline underline-offset-2" href={href} target="_blank" rel="noreferrer">{r!.doi ? `doi:${r!.doi}` : 'enlace'}</a>}
               {r!.verified === 'pendiente' && <span className="ml-1 text-warn">(identificador pendiente de verificación)</span>}
             </li>
           );

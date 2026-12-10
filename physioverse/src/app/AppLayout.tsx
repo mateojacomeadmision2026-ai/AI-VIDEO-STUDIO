@@ -9,13 +9,14 @@ import { useT } from '@/i18n';
 
 function Brand() {
   return (
-    <Link to="/" className="flex items-center gap-2.5 px-2" aria-label="PHYSIOVERSE Ω, inicio">
+    <Link to="/" className="flex items-center gap-2.5 px-2">
       <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-accent to-accent-2 text-accent-fg shadow-sm">
         <span className="text-lg font-bold leading-none">Ω</span>
       </span>
       <span className="leading-tight">
         <span className="block text-[15px] font-semibold tracking-tight">PHYSIOVERSE</span>
         <span className="block text-[10.5px] text-fg-3">Universo de fisioterapia</span>
+        <span className="sr-only"> (inicio)</span>
       </span>
     </Link>
   );
@@ -97,8 +98,8 @@ export function AppLayout() {
           <button
             onClick={() => setPaletteOpen(true)}
             className="ml-auto flex h-10 min-w-0 items-center gap-2 rounded-full border border-line bg-surface-2 px-3.5 text-[13px] text-fg-3 transition hover:border-line-strong sm:w-80 lg:ml-0"
-            aria-label="Búsqueda universal"
           >
+            <span className="sr-only sm:hidden">Búsqueda universal</span>
             <Icon name="search" size={16} />
             <span className="hidden truncate sm:inline">Buscar músculos, lesiones, ejercicios…</span>
             <kbd className="ml-auto hidden rounded-md border border-line px-1.5 text-[11px] sm:inline">⌘K</kbd>
